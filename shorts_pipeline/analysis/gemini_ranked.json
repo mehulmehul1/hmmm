@@ -1,0 +1,1351 @@
+{
+  "source_video": "C:/Users/mehul/OneDrive/Desktop/Studio/PROJECTS/vidswhop/shorts_pipeline/full_video.mp4",
+  "candidates_analyzed": 5,
+  "results": [
+    {
+      "start": 2050.0,
+      "end": 2080.0,
+      "duration": 30,
+      "text": "do you know who Johnny Faterio is? yes he's a buddy of mine oh really? he was a hero of mine when I was a kid he was incredible when I was kickboxing he was like my idol does he know that? I never talked to him I bought his book I started running stairs because of his book I remember that he was in one of his documentaries or something he said his kicks weren't strong enough so he would do stairs but I went and trained it as Dojo a few times",
+      "words": [
+        {
+          "word": " do",
+          "start": 2049.91,
+          "end": 2050.35
+        },
+        {
+          "word": " you",
+          "start": 2050.35,
+          "end": 2050.45
+        },
+        {
+          "word": " know",
+          "start": 2050.45,
+          "end": 2050.61
+        },
+        {
+          "word": " who",
+          "start": 2050.61,
+          "end": 2050.75
+        },
+        {
+          "word": " Johnny",
+          "start": 2050.75,
+          "end": 2050.97
+        },
+        {
+          "word": " Faterio",
+          "start": 2050.97,
+          "end": 2051.39
+        },
+        {
+          "word": " is?",
+          "start": 2051.39,
+          "end": 2051.71
+        },
+        {
+          "word": " yes",
+          "start": 2051.77,
+          "end": 2051.95
+        },
+        {
+          "word": " he's",
+          "start": 2051.95,
+          "end": 2052.17
+        },
+        {
+          "word": " a",
+          "start": 2052.17,
+          "end": 2052.23
+        },
+        {
+          "word": " buddy",
+          "start": 2052.23,
+          "end": 2052.35
+        },
+        {
+          "word": " of",
+          "start": 2052.35,
+          "end": 2052.45
+        },
+        {
+          "word": " mine",
+          "start": 2052.45,
+          "end": 2052.67
+        },
+        {
+          "word": " oh",
+          "start": 2052.67,
+          "end": 2052.91
+        },
+        {
+          "word": " really?",
+          "start": 2052.91,
+          "end": 2053.07
+        },
+        {
+          "word": " he",
+          "start": 2054.75,
+          "end": 2055.19
+        },
+        {
+          "word": " was",
+          "start": 2055.19,
+          "end": 2055.63
+        },
+        {
+          "word": " a",
+          "start": 2055.63,
+          "end": 2055.79
+        },
+        {
+          "word": " hero",
+          "start": 2055.79,
+          "end": 2056.03
+        },
+        {
+          "word": " of",
+          "start": 2056.03,
+          "end": 2056.23
+        },
+        {
+          "word": " mine",
+          "start": 2056.23,
+          "end": 2056.35
+        },
+        {
+          "word": " when",
+          "start": 2056.35,
+          "end": 2056.49
+        },
+        {
+          "word": " I",
+          "start": 2056.49,
+          "end": 2056.55
+        },
+        {
+          "word": " was",
+          "start": 2056.55,
+          "end": 2056.63
+        },
+        {
+          "word": " a",
+          "start": 2056.63,
+          "end": 2056.75
+        },
+        {
+          "word": " kid",
+          "start": 2056.75,
+          "end": 2056.95
+        },
+        {
+          "word": " he",
+          "start": 2056.95,
+          "end": 2057.41
+        },
+        {
+          "word": " was",
+          "start": 2057.41,
+          "end": 2057.73
+        },
+        {
+          "word": " incredible",
+          "start": 2057.73,
+          "end": 2058.07
+        },
+        {
+          "word": " when",
+          "start": 2058.07,
+          "end": 2058.39
+        },
+        {
+          "word": " I",
+          "start": 2058.39,
+          "end": 2058.51
+        },
+        {
+          "word": " was",
+          "start": 2058.51,
+          "end": 2058.65
+        },
+        {
+          "word": " kickboxing",
+          "start": 2058.65,
+          "end": 2059.19
+        },
+        {
+          "word": " he",
+          "start": 2059.19,
+          "end": 2059.57
+        },
+        {
+          "word": " was",
+          "start": 2059.57,
+          "end": 2059.77
+        },
+        {
+          "word": " like",
+          "start": 2059.77,
+          "end": 2060.03
+        },
+        {
+          "word": " my",
+          "start": 2060.03,
+          "end": 2060.43
+        },
+        {
+          "word": " idol",
+          "start": 2060.43,
+          "end": 2060.81
+        },
+        {
+          "word": " does",
+          "start": 2061.41,
+          "end": 2061.85
+        },
+        {
+          "word": " he",
+          "start": 2061.85,
+          "end": 2062.29
+        },
+        {
+          "word": " know",
+          "start": 2062.29,
+          "end": 2062.47
+        },
+        {
+          "word": " that?",
+          "start": 2062.47,
+          "end": 2062.83
+        },
+        {
+          "word": " I",
+          "start": 2063.79,
+          "end": 2063.81
+        },
+        {
+          "word": " never",
+          "start": 2063.81,
+          "end": 2063.93
+        },
+        {
+          "word": " talked",
+          "start": 2063.93,
+          "end": 2064.17
+        },
+        {
+          "word": " to",
+          "start": 2064.17,
+          "end": 2064.33
+        },
+        {
+          "word": " him",
+          "start": 2064.33,
+          "end": 2064.59
+        },
+        {
+          "word": " I",
+          "start": 2064.59,
+          "end": 2064.79
+        },
+        {
+          "word": " bought",
+          "start": 2064.79,
+          "end": 2065.55
+        },
+        {
+          "word": " his",
+          "start": 2065.55,
+          "end": 2065.73
+        },
+        {
+          "word": " book",
+          "start": 2065.73,
+          "end": 2065.93
+        },
+        {
+          "word": " I",
+          "start": 2065.93,
+          "end": 2066.81
+        },
+        {
+          "word": " started",
+          "start": 2066.81,
+          "end": 2067.81
+        },
+        {
+          "word": " running",
+          "start": 2067.81,
+          "end": 2068.15
+        },
+        {
+          "word": " stairs",
+          "start": 2068.15,
+          "end": 2068.51
+        },
+        {
+          "word": " because",
+          "start": 2068.51,
+          "end": 2069.01
+        },
+        {
+          "word": " of",
+          "start": 2069.01,
+          "end": 2069.15
+        },
+        {
+          "word": " his",
+          "start": 2069.15,
+          "end": 2069.27
+        },
+        {
+          "word": " book",
+          "start": 2069.27,
+          "end": 2069.63
+        },
+        {
+          "word": " I",
+          "start": 2069.63,
+          "end": 2070.13
+        },
+        {
+          "word": " remember",
+          "start": 2070.13,
+          "end": 2073.27
+        },
+        {
+          "word": " that",
+          "start": 2073.27,
+          "end": 2073.65
+        },
+        {
+          "word": " he",
+          "start": 2073.65,
+          "end": 2073.79
+        },
+        {
+          "word": " was",
+          "start": 2073.79,
+          "end": 2073.89
+        },
+        {
+          "word": " in",
+          "start": 2073.89,
+          "end": 2073.99
+        },
+        {
+          "word": " one",
+          "start": 2073.99,
+          "end": 2074.13
+        },
+        {
+          "word": " of",
+          "start": 2074.13,
+          "end": 2074.19
+        },
+        {
+          "word": " his",
+          "start": 2074.19,
+          "end": 2074.35
+        },
+        {
+          "word": " documentaries",
+          "start": 2074.35,
+          "end": 2074.73
+        },
+        {
+          "word": " or",
+          "start": 2074.73,
+          "end": 2075.05
+        },
+        {
+          "word": " something",
+          "start": 2075.05,
+          "end": 2075.41
+        },
+        {
+          "word": " he",
+          "start": 2075.41,
+          "end": 2075.61
+        },
+        {
+          "word": " said",
+          "start": 2075.61,
+          "end": 2075.77
+        },
+        {
+          "word": " his",
+          "start": 2075.77,
+          "end": 2075.93
+        },
+        {
+          "word": " kicks",
+          "start": 2075.93,
+          "end": 2076.07
+        },
+        {
+          "word": " weren't",
+          "start": 2076.07,
+          "end": 2076.35
+        },
+        {
+          "word": " strong",
+          "start": 2076.35,
+          "end": 2076.61
+        },
+        {
+          "word": " enough",
+          "start": 2076.61,
+          "end": 2076.87
+        },
+        {
+          "word": " so",
+          "start": 2076.87,
+          "end": 2077.07
+        },
+        {
+          "word": " he",
+          "start": 2077.07,
+          "end": 2077.19
+        },
+        {
+          "word": " would",
+          "start": 2077.19,
+          "end": 2077.31
+        },
+        {
+          "word": " do",
+          "start": 2077.31,
+          "end": 2077.43
+        },
+        {
+          "word": " stairs",
+          "start": 2077.43,
+          "end": 2077.79
+        },
+        {
+          "word": " but",
+          "start": 2077.79,
+          "end": 2078.43
+        },
+        {
+          "word": " I",
+          "start": 2078.43,
+          "end": 2078.55
+        },
+        {
+          "word": " went",
+          "start": 2078.55,
+          "end": 2078.65
+        },
+        {
+          "word": " and",
+          "start": 2078.65,
+          "end": 2078.79
+        },
+        {
+          "word": " trained",
+          "start": 2078.79,
+          "end": 2078.91
+        },
+        {
+          "word": " it",
+          "start": 2078.91,
+          "end": 2079.07
+        },
+        {
+          "word": " as",
+          "start": 2079.07,
+          "end": 2079.23
+        },
+        {
+          "word": " Dojo",
+          "start": 2079.23,
+          "end": 2079.51
+        },
+        {
+          "word": " a",
+          "start": 2079.51,
+          "end": 2079.65
+        },
+        {
+          "word": " few",
+          "start": 2079.65,
+          "end": 2079.75
+        },
+        {
+          "word": " times",
+          "start": 2079.75,
+          "end": 2080.07
+        }
+      ],
+      "hook_score": 63,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 50.0,
+      "sentiment_score": 24,
+      "question_density_score": 75.0,
+      "composite_score": 74.6,
+      "first_sentence": "do you know who Johnny Faterio is? yes he's a buddy of mine oh really? he was a hero of mine when I ",
+      "word_count": 94,
+      "wpm": 188.0,
+      "rank": 1,
+      "id": 1,
+      "gemini_analysis": {
+        "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\nPlease retry in 53.627819415s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '53s'}]}}"
+      },
+      "combined_score": 74.6
+    },
+    {
+      "start": 785.0,
+      "end": 795.0,
+      "duration": 10,
+      "text": "Like, who allowed that to happen? Who didn't counsel this young guy? Who didn't give him a hug? Who didn't tell him about diet and exercise and changing your surroundings and your lifestyle and just do something?",
+      "words": [
+        {
+          "word": " allowed",
+          "start": 784.16,
+          "end": 785.18
+        },
+        {
+          "word": " that",
+          "start": 785.18,
+          "end": 785.5
+        },
+        {
+          "word": " to",
+          "start": 785.5,
+          "end": 785.68
+        },
+        {
+          "word": " happen?",
+          "start": 785.68,
+          "end": 785.98
+        },
+        {
+          "word": " Who",
+          "start": 786.4,
+          "end": 786.5
+        },
+        {
+          "word": " didn't",
+          "start": 786.5,
+          "end": 786.66
+        },
+        {
+          "word": " counsel",
+          "start": 786.66,
+          "end": 787.04
+        },
+        {
+          "word": " this",
+          "start": 787.04,
+          "end": 787.26
+        },
+        {
+          "word": " young",
+          "start": 787.26,
+          "end": 787.42
+        },
+        {
+          "word": " guy?",
+          "start": 787.42,
+          "end": 787.72
+        },
+        {
+          "word": " Who",
+          "start": 787.9,
+          "end": 788.14
+        },
+        {
+          "word": " didn't",
+          "start": 788.14,
+          "end": 788.32
+        },
+        {
+          "word": " give",
+          "start": 788.32,
+          "end": 788.48
+        },
+        {
+          "word": " him",
+          "start": 788.48,
+          "end": 788.64
+        },
+        {
+          "word": " a",
+          "start": 788.64,
+          "end": 788.74
+        },
+        {
+          "word": " hug?",
+          "start": 788.74,
+          "end": 789.0
+        },
+        {
+          "word": " Who",
+          "start": 789.38,
+          "end": 789.46
+        },
+        {
+          "word": " didn't",
+          "start": 789.46,
+          "end": 789.76
+        },
+        {
+          "word": " tell",
+          "start": 789.76,
+          "end": 790.06
+        },
+        {
+          "word": " him",
+          "start": 790.06,
+          "end": 790.18
+        },
+        {
+          "word": " about",
+          "start": 790.18,
+          "end": 790.42
+        },
+        {
+          "word": " diet",
+          "start": 790.42,
+          "end": 790.82
+        },
+        {
+          "word": " and",
+          "start": 790.82,
+          "end": 790.96
+        },
+        {
+          "word": " exercise",
+          "start": 790.96,
+          "end": 791.36
+        },
+        {
+          "word": " and",
+          "start": 791.36,
+          "end": 791.84
+        },
+        {
+          "word": " changing",
+          "start": 791.84,
+          "end": 792.58
+        },
+        {
+          "word": " your",
+          "start": 792.58,
+          "end": 792.92
+        },
+        {
+          "word": " surroundings",
+          "start": 792.92,
+          "end": 793.54
+        },
+        {
+          "word": " and",
+          "start": 793.54,
+          "end": 793.92
+        },
+        {
+          "word": " your",
+          "start": 793.92,
+          "end": 794.0
+        },
+        {
+          "word": " lifestyle",
+          "start": 794.0,
+          "end": 794.52
+        },
+        {
+          "word": " and",
+          "start": 794.52,
+          "end": 794.92
+        },
+        {
+          "word": " just",
+          "start": 794.92,
+          "end": 795.08
+        }
+      ],
+      "hook_score": 55,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 52.5,
+      "sentiment_score": 40,
+      "question_density_score": 80.0,
+      "composite_score": 72.6,
+      "first_sentence": "Like, who allowed that to happen? Who didn't counsel this young guy? Who didn't give him a hug? Who ",
+      "word_count": 33,
+      "wpm": 198.0,
+      "rank": 2,
+      "id": 2,
+      "gemini_analysis": {
+        "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\nPlease retry in 45.072068505s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '45s'}]}}"
+      },
+      "combined_score": 72.6
+    },
+    {
+      "start": 3570.0,
+      "end": 3590.0,
+      "duration": 20,
+      "text": "How can a rational person vote for that? I mean, you're not saying anything that's restrictive. You're not saying anything that is in any way infringing on people's rights or liberties or it just sounds like it's just a 100% positive for Canada. That's what I think. That's my mission. And I think it will be possible. And I will get there. Canadians do things through evolution, not revolution.",
+      "words": [
+        {
+          "word": " rational",
+          "start": 3569.61,
+          "end": 3570.01
+        },
+        {
+          "word": " person",
+          "start": 3570.01,
+          "end": 3570.45
+        },
+        {
+          "word": " vote",
+          "start": 3570.45,
+          "end": 3570.79
+        },
+        {
+          "word": " for",
+          "start": 3570.79,
+          "end": 3571.11
+        },
+        {
+          "word": " that?",
+          "start": 3571.11,
+          "end": 3571.31
+        },
+        {
+          "word": " I",
+          "start": 3571.49,
+          "end": 3571.49
+        },
+        {
+          "word": " mean,",
+          "start": 3571.49,
+          "end": 3571.55
+        },
+        {
+          "word": " you're",
+          "start": 3571.65,
+          "end": 3571.69
+        },
+        {
+          "word": " not",
+          "start": 3571.69,
+          "end": 3571.77
+        },
+        {
+          "word": " saying",
+          "start": 3571.77,
+          "end": 3572.07
+        },
+        {
+          "word": " anything",
+          "start": 3572.07,
+          "end": 3572.55
+        },
+        {
+          "word": " that's",
+          "start": 3572.55,
+          "end": 3572.85
+        },
+        {
+          "word": " restrictive.",
+          "start": 3572.85,
+          "end": 3573.39
+        },
+        {
+          "word": " You're",
+          "start": 3574.01,
+          "end": 3574.09
+        },
+        {
+          "word": " not",
+          "start": 3574.09,
+          "end": 3574.23
+        },
+        {
+          "word": " saying",
+          "start": 3574.23,
+          "end": 3574.55
+        },
+        {
+          "word": " anything",
+          "start": 3574.55,
+          "end": 3575.09
+        },
+        {
+          "word": " that",
+          "start": 3575.09,
+          "end": 3575.63
+        },
+        {
+          "word": " is",
+          "start": 3575.63,
+          "end": 3575.95
+        },
+        {
+          "word": " in",
+          "start": 3575.95,
+          "end": 3576.09
+        },
+        {
+          "word": " any",
+          "start": 3576.09,
+          "end": 3576.25
+        },
+        {
+          "word": " way",
+          "start": 3576.25,
+          "end": 3576.49
+        },
+        {
+          "word": " infringing",
+          "start": 3576.49,
+          "end": 3577.35
+        },
+        {
+          "word": " on",
+          "start": 3577.35,
+          "end": 3577.41
+        },
+        {
+          "word": " people's",
+          "start": 3577.41,
+          "end": 3577.89
+        },
+        {
+          "word": " rights",
+          "start": 3577.89,
+          "end": 3578.33
+        },
+        {
+          "word": " or",
+          "start": 3578.33,
+          "end": 3578.61
+        },
+        {
+          "word": " liberties",
+          "start": 3578.61,
+          "end": 3579.05
+        },
+        {
+          "word": " or",
+          "start": 3579.05,
+          "end": 3579.59
+        },
+        {
+          "word": " it",
+          "start": 3579.59,
+          "end": 3580.17
+        },
+        {
+          "word": " just",
+          "start": 3580.17,
+          "end": 3580.27
+        },
+        {
+          "word": " sounds",
+          "start": 3580.27,
+          "end": 3580.45
+        },
+        {
+          "word": " like",
+          "start": 3580.45,
+          "end": 3580.61
+        },
+        {
+          "word": " it's",
+          "start": 3580.61,
+          "end": 3580.77
+        },
+        {
+          "word": " just",
+          "start": 3580.77,
+          "end": 3581.19
+        },
+        {
+          "word": " a",
+          "start": 3581.19,
+          "end": 3581.37
+        },
+        {
+          "word": " 100",
+          "start": 3581.37,
+          "end": 3581.59
+        },
+        {
+          "word": "%",
+          "start": 3581.59,
+          "end": 3581.93
+        },
+        {
+          "word": " positive",
+          "start": 3581.93,
+          "end": 3582.73
+        },
+        {
+          "word": " for",
+          "start": 3582.73,
+          "end": 3582.93
+        },
+        {
+          "word": " Canada.",
+          "start": 3582.93,
+          "end": 3583.23
+        },
+        {
+          "word": " That's",
+          "start": 3583.39,
+          "end": 3583.61
+        },
+        {
+          "word": " what",
+          "start": 3583.61,
+          "end": 3583.73
+        },
+        {
+          "word": " I",
+          "start": 3583.73,
+          "end": 3583.85
+        },
+        {
+          "word": " think.",
+          "start": 3583.85,
+          "end": 3584.11
+        },
+        {
+          "word": " That's",
+          "start": 3584.69,
+          "end": 3585.13
+        },
+        {
+          "word": " my",
+          "start": 3585.13,
+          "end": 3585.25
+        },
+        {
+          "word": " mission.",
+          "start": 3585.25,
+          "end": 3585.61
+        },
+        {
+          "word": " And",
+          "start": 3585.87,
+          "end": 3585.87
+        },
+        {
+          "word": " I",
+          "start": 3585.87,
+          "end": 3586.19
+        },
+        {
+          "word": " think",
+          "start": 3586.19,
+          "end": 3586.37
+        },
+        {
+          "word": " it",
+          "start": 3586.37,
+          "end": 3586.45
+        },
+        {
+          "word": " will",
+          "start": 3586.45,
+          "end": 3586.61
+        },
+        {
+          "word": " be",
+          "start": 3586.61,
+          "end": 3586.75
+        },
+        {
+          "word": " possible.",
+          "start": 3586.75,
+          "end": 3586.93
+        },
+        {
+          "word": " And",
+          "start": 3586.93,
+          "end": 3587.11
+        },
+        {
+          "word": " I",
+          "start": 3587.11,
+          "end": 3587.19
+        },
+        {
+          "word": " will",
+          "start": 3587.19,
+          "end": 3587.33
+        },
+        {
+          "word": " get",
+          "start": 3587.33,
+          "end": 3587.51
+        },
+        {
+          "word": " there.",
+          "start": 3587.51,
+          "end": 3587.79
+        },
+        {
+          "word": " Canadians",
+          "start": 3588.81,
+          "end": 3589.25
+        },
+        {
+          "word": " do",
+          "start": 3589.25,
+          "end": 3589.63
+        },
+        {
+          "word": " things",
+          "start": 3589.63,
+          "end": 3589.97
+        },
+        {
+          "word": " through",
+          "start": 3589.97,
+          "end": 3590.17
+        }
+      ],
+      "hook_score": 55,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 52.5,
+      "sentiment_score": 40,
+      "question_density_score": 11.1,
+      "composite_score": 68.5,
+      "first_sentence": "How can a rational person vote for that? I mean, you're not saying anything that's restrictive",
+      "word_count": 64,
+      "wpm": 192.0,
+      "rank": 3,
+      "id": 3,
+      "gemini_analysis": {
+        "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\nPlease retry in 36.674240795s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '36s'}]}}"
+      },
+      "combined_score": 68.5
+    },
+    {
+      "start": 3565.0,
+      "end": 3575.0,
+      "duration": 10,
+      "text": "How can a rational person vote for that? I mean, you're not saying anything that's restrictive. You're not saying anything that is in any way infringing on people's rights or liberties",
+      "words": [
+        {
+          "word": " How",
+          "start": 3568.91,
+          "end": 3569.35
+        },
+        {
+          "word": " can",
+          "start": 3569.35,
+          "end": 3569.49
+        },
+        {
+          "word": " a",
+          "start": 3569.49,
+          "end": 3569.61
+        },
+        {
+          "word": " rational",
+          "start": 3569.61,
+          "end": 3570.01
+        },
+        {
+          "word": " person",
+          "start": 3570.01,
+          "end": 3570.45
+        },
+        {
+          "word": " vote",
+          "start": 3570.45,
+          "end": 3570.79
+        },
+        {
+          "word": " for",
+          "start": 3570.79,
+          "end": 3571.11
+        },
+        {
+          "word": " that?",
+          "start": 3571.11,
+          "end": 3571.31
+        },
+        {
+          "word": " I",
+          "start": 3571.49,
+          "end": 3571.49
+        },
+        {
+          "word": " mean,",
+          "start": 3571.49,
+          "end": 3571.55
+        },
+        {
+          "word": " you're",
+          "start": 3571.65,
+          "end": 3571.69
+        },
+        {
+          "word": " not",
+          "start": 3571.69,
+          "end": 3571.77
+        },
+        {
+          "word": " saying",
+          "start": 3571.77,
+          "end": 3572.07
+        },
+        {
+          "word": " anything",
+          "start": 3572.07,
+          "end": 3572.55
+        },
+        {
+          "word": " that's",
+          "start": 3572.55,
+          "end": 3572.85
+        },
+        {
+          "word": " restrictive.",
+          "start": 3572.85,
+          "end": 3573.39
+        },
+        {
+          "word": " You're",
+          "start": 3574.01,
+          "end": 3574.09
+        },
+        {
+          "word": " not",
+          "start": 3574.09,
+          "end": 3574.23
+        },
+        {
+          "word": " saying",
+          "start": 3574.23,
+          "end": 3574.55
+        },
+        {
+          "word": " anything",
+          "start": 3574.55,
+          "end": 3575.09
+        }
+      ],
+      "hook_score": 55,
+      "energy_score": 80,
+      "self_containment_score": 100,
+      "quotability_score": 60.0,
+      "sentiment_score": 40,
+      "question_density_score": 33.3,
+      "composite_score": 67.3,
+      "first_sentence": "How can a rational person vote for that? I mean, you're not saying anything that's restrictive",
+      "word_count": 20,
+      "wpm": 120.0,
+      "rank": 4,
+      "id": 4,
+      "gemini_analysis": {
+        "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\nPlease retry in 25.124435697s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '25s'}]}}"
+      },
+      "combined_score": 67.3
+    },
+    {
+      "start": 6695.0,
+      "end": 6705.0,
+      "duration": 10,
+      "text": "And who do you like right now? Who do you think is the most interesting fighter to watch these days? Oh, there's so many. It's impossible to say the most interesting. There's a guy from Spain, Ilya, to Puriya, I really like to Puriya.",
+      "words": [
+        {
+          "word": " right",
+          "start": 6694.79,
+          "end": 6695.05
+        },
+        {
+          "word": " now?",
+          "start": 6695.05,
+          "end": 6695.31
+        },
+        {
+          "word": " Who",
+          "start": 6695.31,
+          "end": 6695.53
+        },
+        {
+          "word": " do",
+          "start": 6695.53,
+          "end": 6695.61
+        },
+        {
+          "word": " you",
+          "start": 6695.61,
+          "end": 6695.67
+        },
+        {
+          "word": " think",
+          "start": 6695.67,
+          "end": 6695.75
+        },
+        {
+          "word": " is",
+          "start": 6695.75,
+          "end": 6695.87
+        },
+        {
+          "word": " the",
+          "start": 6695.87,
+          "end": 6695.93
+        },
+        {
+          "word": " most",
+          "start": 6695.93,
+          "end": 6696.05
+        },
+        {
+          "word": " interesting",
+          "start": 6696.05,
+          "end": 6696.43
+        },
+        {
+          "word": " fighter",
+          "start": 6696.43,
+          "end": 6696.89
+        },
+        {
+          "word": " to",
+          "start": 6696.89,
+          "end": 6697.23
+        },
+        {
+          "word": " watch",
+          "start": 6697.23,
+          "end": 6697.45
+        },
+        {
+          "word": " these",
+          "start": 6697.45,
+          "end": 6697.65
+        },
+        {
+          "word": " days?",
+          "start": 6697.65,
+          "end": 6697.91
+        },
+        {
+          "word": " Oh,",
+          "start": 6698.01,
+          "end": 6698.15
+        },
+        {
+          "word": " there's",
+          "start": 6698.27,
+          "end": 6698.41
+        },
+        {
+          "word": " so",
+          "start": 6698.41,
+          "end": 6698.57
+        },
+        {
+          "word": " many.",
+          "start": 6698.57,
+          "end": 6698.87
+        },
+        {
+          "word": " It's",
+          "start": 6699.01,
+          "end": 6699.33
+        },
+        {
+          "word": " impossible",
+          "start": 6699.33,
+          "end": 6699.77
+        },
+        {
+          "word": " to",
+          "start": 6699.77,
+          "end": 6700.03
+        },
+        {
+          "word": " say",
+          "start": 6700.03,
+          "end": 6700.19
+        },
+        {
+          "word": " the",
+          "start": 6700.19,
+          "end": 6700.33
+        },
+        {
+          "word": " most",
+          "start": 6700.33,
+          "end": 6700.59
+        },
+        {
+          "word": " interesting.",
+          "start": 6700.59,
+          "end": 6701.25
+        },
+        {
+          "word": " There's",
+          "start": 6701.59,
+          "end": 6702.07
+        },
+        {
+          "word": " a",
+          "start": 6702.07,
+          "end": 6702.15
+        },
+        {
+          "word": " guy",
+          "start": 6702.15,
+          "end": 6702.37
+        },
+        {
+          "word": " from",
+          "start": 6702.37,
+          "end": 6702.97
+        },
+        {
+          "word": " Spain,",
+          "start": 6702.97,
+          "end": 6703.31
+        },
+        {
+          "word": " Ilya,",
+          "start": 6703.51,
+          "end": 6703.75
+        },
+        {
+          "word": " to",
+          "start": 6703.85,
+          "end": 6703.89
+        },
+        {
+          "word": " Puriya,",
+          "start": 6703.89,
+          "end": 6704.53
+        }
+      ],
+      "hook_score": 55,
+      "energy_score": 80,
+      "self_containment_score": 100,
+      "quotability_score": 60.0,
+      "sentiment_score": 40,
+      "question_density_score": 33.3,
+      "composite_score": 67.3,
+      "first_sentence": "And who do you like right now? Who do you think is the most interesting fighter to watch these days?",
+      "word_count": 34,
+      "wpm": 204.0,
+      "rank": 5,
+      "id": 5,
+      "gemini_analysis": {
+        "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\nPlease retry in 16.452320548s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '16s'}]}}"
+      },
+      "combined_score": 67.3
+    }
+  ]
+}

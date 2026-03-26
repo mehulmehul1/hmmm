@@ -1,0 +1,319 @@
+{
+  "id": "s05-semantic",
+  "duration": 15.28,
+  "videoFile": "clips/s05-semantic.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.54,
+      "text": " Why is that?",
+      "words": [
+        {
+          "word": " Why",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": " is",
+          "start": 0.18,
+          "end": 0.36
+        },
+        {
+          "word": " that?",
+          "start": 0.36,
+          "end": 0.54
+        }
+      ]
+    },
+    {
+      "start": 1.1,
+      "end": 5.8,
+      "text": " I think there's been a demand spike in the last couple of years.",
+      "words": [
+        {
+          "word": " I",
+          "start": 1.1,
+          "end": 1.28
+        },
+        {
+          "word": " think",
+          "start": 1.28,
+          "end": 2.06
+        },
+        {
+          "word": " there's",
+          "start": 2.06,
+          "end": 3.2
+        },
+        {
+          "word": " been",
+          "start": 3.2,
+          "end": 3.36
+        },
+        {
+          "word": " a",
+          "start": 3.36,
+          "end": 3.66
+        },
+        {
+          "word": " demand",
+          "start": 3.66,
+          "end": 4.0
+        },
+        {
+          "word": " spike",
+          "start": 4.0,
+          "end": 4.46
+        },
+        {
+          "word": " in",
+          "start": 4.46,
+          "end": 4.7
+        },
+        {
+          "word": " the",
+          "start": 4.7,
+          "end": 4.78
+        },
+        {
+          "word": " last",
+          "start": 4.78,
+          "end": 5.0
+        },
+        {
+          "word": " couple",
+          "start": 5.0,
+          "end": 5.34
+        },
+        {
+          "word": " of",
+          "start": 5.34,
+          "end": 5.5
+        },
+        {
+          "word": " years.",
+          "start": 5.5,
+          "end": 5.8
+        }
+      ]
+    },
+    {
+      "start": 6.56,
+      "end": 9.86,
+      "text": " Beef prices were low for long, so a lot of ranchers got out of it.",
+      "words": [
+        {
+          "word": " Beef",
+          "start": 6.56,
+          "end": 6.96
+        },
+        {
+          "word": " prices",
+          "start": 6.96,
+          "end": 7.32
+        },
+        {
+          "word": " were",
+          "start": 7.32,
+          "end": 7.54
+        },
+        {
+          "word": " low",
+          "start": 7.54,
+          "end": 7.8
+        },
+        {
+          "word": " for",
+          "start": 7.8,
+          "end": 8.02
+        },
+        {
+          "word": " long,",
+          "start": 8.02,
+          "end": 8.32
+        },
+        {
+          "word": " so",
+          "start": 8.52,
+          "end": 8.6
+        },
+        {
+          "word": " a",
+          "start": 8.6,
+          "end": 8.7
+        },
+        {
+          "word": " lot",
+          "start": 8.7,
+          "end": 8.84
+        },
+        {
+          "word": " of",
+          "start": 8.84,
+          "end": 9.0
+        },
+        {
+          "word": " ranchers",
+          "start": 9.0,
+          "end": 9.36
+        },
+        {
+          "word": " got",
+          "start": 9.36,
+          "end": 9.5
+        },
+        {
+          "word": " out",
+          "start": 9.5,
+          "end": 9.66
+        },
+        {
+          "word": " of",
+          "start": 9.66,
+          "end": 9.74
+        },
+        {
+          "word": " it.",
+          "start": 9.74,
+          "end": 9.86
+        }
+      ]
+    },
+    {
+      "start": 9.96,
+      "end": 12.86,
+      "text": " I just said, I can't stay in this business losing money every year.",
+      "words": [
+        {
+          "word": " I",
+          "start": 9.96,
+          "end": 10.06
+        },
+        {
+          "word": " just",
+          "start": 10.06,
+          "end": 10.14
+        },
+        {
+          "word": " said,",
+          "start": 10.14,
+          "end": 10.3
+        },
+        {
+          "word": " I",
+          "start": 10.36,
+          "end": 10.48
+        },
+        {
+          "word": " can't",
+          "start": 10.48,
+          "end": 11.02
+        },
+        {
+          "word": " stay",
+          "start": 11.02,
+          "end": 11.16
+        },
+        {
+          "word": " in",
+          "start": 11.16,
+          "end": 11.28
+        },
+        {
+          "word": " this",
+          "start": 11.28,
+          "end": 11.44
+        },
+        {
+          "word": " business",
+          "start": 11.44,
+          "end": 11.74
+        },
+        {
+          "word": " losing",
+          "start": 11.74,
+          "end": 12.02
+        },
+        {
+          "word": " money",
+          "start": 12.02,
+          "end": 12.36
+        },
+        {
+          "word": " every",
+          "start": 12.36,
+          "end": 12.56
+        },
+        {
+          "word": " year.",
+          "start": 12.56,
+          "end": 12.86
+        }
+      ]
+    },
+    {
+      "start": 13.26,
+      "end": 15.28,
+      "text": " And then all of a sudden, prices started to go up.",
+      "words": [
+        {
+          "word": " And",
+          "start": 13.26,
+          "end": 13.3
+        },
+        {
+          "word": " then",
+          "start": 13.3,
+          "end": 13.36
+        },
+        {
+          "word": " all",
+          "start": 13.36,
+          "end": 13.46
+        },
+        {
+          "word": " of",
+          "start": 13.46,
+          "end": 13.54
+        },
+        {
+          "word": " a",
+          "start": 13.54,
+          "end": 13.6
+        },
+        {
+          "word": " sudden,",
+          "start": 13.6,
+          "end": 13.78
+        },
+        {
+          "word": " prices",
+          "start": 13.94,
+          "end": 14.34
+        },
+        {
+          "word": " started",
+          "start": 14.34,
+          "end": 14.68
+        },
+        {
+          "word": " to",
+          "start": 14.68,
+          "end": 14.84
+        },
+        {
+          "word": " go",
+          "start": 14.84,
+          "end": 14.96
+        },
+        {
+          "word": " up.",
+          "start": 14.96,
+          "end": 15.28
+        }
+      ]
+    }
+  ],
+  "hook": "Why Beef Prices Are Going Up",
+  "quote": null
+}

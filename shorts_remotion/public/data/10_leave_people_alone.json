@@ -1,0 +1,1218 @@
+{
+  "id": "10_leave_people_alone",
+  "duration": 60.03,
+  "videoFile": "clips/10_leave_people_alone.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.1,
+      "text": "It's not like maybe you shouldn't do it if you have mental health problems, right?",
+      "words": [
+        {
+          "word": "It's",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "word": "not",
+          "start": 0.32,
+          "end": 0.54
+        },
+        {
+          "word": "like",
+          "start": 0.54,
+          "end": 0.9
+        },
+        {
+          "word": "maybe",
+          "start": 0.9,
+          "end": 1.96
+        },
+        {
+          "word": "you",
+          "start": 1.96,
+          "end": 2.14
+        },
+        {
+          "word": "shouldn't",
+          "start": 2.14,
+          "end": 2.34
+        },
+        {
+          "word": "do",
+          "start": 2.34,
+          "end": 2.46
+        },
+        {
+          "word": "it",
+          "start": 2.46,
+          "end": 2.56
+        },
+        {
+          "word": "if",
+          "start": 2.56,
+          "end": 2.64
+        },
+        {
+          "word": "you",
+          "start": 2.64,
+          "end": 2.7
+        },
+        {
+          "word": "have",
+          "start": 2.7,
+          "end": 2.8
+        },
+        {
+          "word": "mental",
+          "start": 2.8,
+          "end": 3.02
+        },
+        {
+          "word": "health",
+          "start": 3.02,
+          "end": 3.24
+        },
+        {
+          "word": "problems,",
+          "start": 3.24,
+          "end": 3.64
+        },
+        {
+          "word": "right?",
+          "start": 3.78,
+          "end": 4.1
+        }
+      ]
+    },
+    {
+      "start": 4.32,
+      "end": 9.04,
+      "text": "But there's a lot of people that just like take a pot gummy and go to bed and it makes them sleep better",
+      "words": [
+        {
+          "word": "But",
+          "start": 4.32,
+          "end": 4.42
+        },
+        {
+          "word": "there's",
+          "start": 4.42,
+          "end": 4.84
+        },
+        {
+          "word": "a",
+          "start": 4.84,
+          "end": 4.92
+        },
+        {
+          "word": "lot",
+          "start": 4.92,
+          "end": 5.06
+        },
+        {
+          "word": "of",
+          "start": 5.06,
+          "end": 5.16
+        },
+        {
+          "word": "people",
+          "start": 5.16,
+          "end": 5.36
+        },
+        {
+          "word": "that",
+          "start": 5.36,
+          "end": 5.56
+        },
+        {
+          "word": "just",
+          "start": 5.56,
+          "end": 5.72
+        },
+        {
+          "word": "like",
+          "start": 5.72,
+          "end": 5.9
+        },
+        {
+          "word": "take",
+          "start": 5.9,
+          "end": 6.12
+        },
+        {
+          "word": "a",
+          "start": 6.12,
+          "end": 6.28
+        },
+        {
+          "word": "pot",
+          "start": 6.28,
+          "end": 6.52
+        },
+        {
+          "word": "gummy",
+          "start": 6.52,
+          "end": 6.78
+        },
+        {
+          "word": "and",
+          "start": 6.78,
+          "end": 7.0
+        },
+        {
+          "word": "go",
+          "start": 7.0,
+          "end": 7.14
+        },
+        {
+          "word": "to",
+          "start": 7.14,
+          "end": 7.22
+        },
+        {
+          "word": "bed",
+          "start": 7.22,
+          "end": 7.44
+        },
+        {
+          "word": "and",
+          "start": 7.44,
+          "end": 8.08
+        },
+        {
+          "word": "it",
+          "start": 8.08,
+          "end": 8.34
+        },
+        {
+          "word": "makes",
+          "start": 8.34,
+          "end": 8.5
+        },
+        {
+          "word": "them",
+          "start": 8.5,
+          "end": 8.6
+        },
+        {
+          "word": "sleep",
+          "start": 8.6,
+          "end": 8.8
+        },
+        {
+          "word": "better",
+          "start": 8.8,
+          "end": 9.04
+        }
+      ]
+    },
+    {
+      "start": 9.04,
+      "end": 12.78,
+      "text": "Like leave them alone. Like leave people alone. Let let people have a glass of whiskey",
+      "words": [
+        {
+          "word": "Like",
+          "start": 9.04,
+          "end": 9.26
+        },
+        {
+          "word": "leave",
+          "start": 9.26,
+          "end": 9.52
+        },
+        {
+          "word": "them",
+          "start": 9.52,
+          "end": 9.66
+        },
+        {
+          "word": "alone.",
+          "start": 9.66,
+          "end": 9.9
+        },
+        {
+          "word": "Like",
+          "start": 10.02,
+          "end": 10.46
+        },
+        {
+          "word": "leave",
+          "start": 10.46,
+          "end": 10.68
+        },
+        {
+          "word": "people",
+          "start": 10.68,
+          "end": 10.98
+        },
+        {
+          "word": "alone.",
+          "start": 10.98,
+          "end": 11.26
+        },
+        {
+          "word": "Let",
+          "start": 11.32,
+          "end": 11.46
+        },
+        {
+          "word": "let",
+          "start": 11.46,
+          "end": 11.74
+        },
+        {
+          "word": "people",
+          "start": 11.74,
+          "end": 11.98
+        },
+        {
+          "word": "have",
+          "start": 11.98,
+          "end": 12.16
+        },
+        {
+          "word": "a",
+          "start": 12.16,
+          "end": 12.26
+        },
+        {
+          "word": "glass",
+          "start": 12.26,
+          "end": 12.42
+        },
+        {
+          "word": "of",
+          "start": 12.42,
+          "end": 12.6
+        },
+        {
+          "word": "whiskey",
+          "start": 12.6,
+          "end": 12.78
+        }
+      ]
+    },
+    {
+      "start": 12.78,
+      "end": 18.32,
+      "text": "Let people have a glass of wine with dinner leave them alone like stop that's coming up with laws",
+      "words": [
+        {
+          "word": "Let",
+          "start": 12.78,
+          "end": 13.3
+        },
+        {
+          "word": "people",
+          "start": 13.3,
+          "end": 13.56
+        },
+        {
+          "word": "have",
+          "start": 13.56,
+          "end": 13.78
+        },
+        {
+          "word": "a",
+          "start": 13.78,
+          "end": 13.92
+        },
+        {
+          "word": "glass",
+          "start": 13.92,
+          "end": 14.16
+        },
+        {
+          "word": "of",
+          "start": 14.16,
+          "end": 14.28
+        },
+        {
+          "word": "wine",
+          "start": 14.28,
+          "end": 14.46
+        },
+        {
+          "word": "with",
+          "start": 14.46,
+          "end": 14.64
+        },
+        {
+          "word": "dinner",
+          "start": 14.64,
+          "end": 14.86
+        },
+        {
+          "word": "leave",
+          "start": 14.86,
+          "end": 15.48
+        },
+        {
+          "word": "them",
+          "start": 15.48,
+          "end": 15.64
+        },
+        {
+          "word": "alone",
+          "start": 15.64,
+          "end": 15.88
+        },
+        {
+          "word": "like",
+          "start": 15.88,
+          "end": 16.5
+        },
+        {
+          "word": "stop",
+          "start": 16.5,
+          "end": 17.06
+        },
+        {
+          "word": "that's",
+          "start": 17.06,
+          "end": 17.34
+        },
+        {
+          "word": "coming",
+          "start": 17.34,
+          "end": 17.56
+        },
+        {
+          "word": "up",
+          "start": 17.56,
+          "end": 17.76
+        },
+        {
+          "word": "with",
+          "start": 17.76,
+          "end": 17.92
+        },
+        {
+          "word": "laws",
+          "start": 17.92,
+          "end": 18.32
+        }
+      ]
+    },
+    {
+      "start": 18.32,
+      "end": 24.24,
+      "text": "That's my laws impose your values and your morals and your judgments on other people",
+      "words": [
+        {
+          "word": "That's",
+          "start": 18.32,
+          "end": 18.7
+        },
+        {
+          "word": "my",
+          "start": 18.7,
+          "end": 18.84
+        },
+        {
+          "word": "laws",
+          "start": 18.84,
+          "end": 19.04
+        },
+        {
+          "word": "impose",
+          "start": 19.04,
+          "end": 19.8
+        },
+        {
+          "word": "your",
+          "start": 19.8,
+          "end": 20.72
+        },
+        {
+          "word": "values",
+          "start": 20.72,
+          "end": 21.44
+        },
+        {
+          "word": "and",
+          "start": 21.44,
+          "end": 21.76
+        },
+        {
+          "word": "your",
+          "start": 21.76,
+          "end": 22.06
+        },
+        {
+          "word": "morals",
+          "start": 22.06,
+          "end": 22.56
+        },
+        {
+          "word": "and",
+          "start": 22.56,
+          "end": 22.72
+        },
+        {
+          "word": "your",
+          "start": 22.72,
+          "end": 22.86
+        },
+        {
+          "word": "judgments",
+          "start": 22.86,
+          "end": 23.3
+        },
+        {
+          "word": "on",
+          "start": 23.3,
+          "end": 23.62
+        },
+        {
+          "word": "other",
+          "start": 23.62,
+          "end": 23.86
+        },
+        {
+          "word": "people",
+          "start": 23.86,
+          "end": 24.24
+        }
+      ]
+    },
+    {
+      "start": 24.24,
+      "end": 28.8,
+      "text": "Let them have make their own personal look if you want to eat a fucking cheeseburger eat a cheeseburger",
+      "words": [
+        {
+          "word": "Let",
+          "start": 24.24,
+          "end": 24.88
+        },
+        {
+          "word": "them",
+          "start": 24.88,
+          "end": 25.12
+        },
+        {
+          "word": "have",
+          "start": 25.12,
+          "end": 25.38
+        },
+        {
+          "word": "make",
+          "start": 25.38,
+          "end": 25.68
+        },
+        {
+          "word": "their",
+          "start": 25.68,
+          "end": 25.86
+        },
+        {
+          "word": "own",
+          "start": 25.86,
+          "end": 25.98
+        },
+        {
+          "word": "personal",
+          "start": 25.98,
+          "end": 26.24
+        },
+        {
+          "word": "look",
+          "start": 26.24,
+          "end": 26.52
+        },
+        {
+          "word": "if",
+          "start": 26.52,
+          "end": 26.62
+        },
+        {
+          "word": "you",
+          "start": 26.62,
+          "end": 26.7
+        },
+        {
+          "word": "want",
+          "start": 26.7,
+          "end": 26.82
+        },
+        {
+          "word": "to",
+          "start": 26.82,
+          "end": 26.86
+        },
+        {
+          "word": "eat",
+          "start": 26.86,
+          "end": 26.94
+        },
+        {
+          "word": "a",
+          "start": 26.94,
+          "end": 27.02
+        },
+        {
+          "word": "fucking",
+          "start": 27.02,
+          "end": 27.18
+        },
+        {
+          "word": "cheeseburger",
+          "start": 27.18,
+          "end": 27.72
+        },
+        {
+          "word": "eat",
+          "start": 27.72,
+          "end": 28.26
+        },
+        {
+          "word": "a",
+          "start": 28.26,
+          "end": 28.38
+        },
+        {
+          "word": "cheeseburger",
+          "start": 28.38,
+          "end": 28.8
+        }
+      ]
+    },
+    {
+      "start": 28.8,
+      "end": 33.64,
+      "text": "You know if you want to go and have five big Macs you should be able to I don't think you should do it",
+      "words": [
+        {
+          "word": "You",
+          "start": 28.8,
+          "end": 29.32
+        },
+        {
+          "word": "know",
+          "start": 29.32,
+          "end": 29.44
+        },
+        {
+          "word": "if",
+          "start": 29.44,
+          "end": 29.62
+        },
+        {
+          "word": "you",
+          "start": 29.62,
+          "end": 29.72
+        },
+        {
+          "word": "want",
+          "start": 29.72,
+          "end": 29.86
+        },
+        {
+          "word": "to",
+          "start": 29.86,
+          "end": 29.96
+        },
+        {
+          "word": "go",
+          "start": 29.96,
+          "end": 30.08
+        },
+        {
+          "word": "and",
+          "start": 30.08,
+          "end": 30.4
+        },
+        {
+          "word": "have",
+          "start": 30.4,
+          "end": 30.6
+        },
+        {
+          "word": "five",
+          "start": 30.6,
+          "end": 30.86
+        },
+        {
+          "word": "big",
+          "start": 30.86,
+          "end": 31.14
+        },
+        {
+          "word": "Macs",
+          "start": 31.14,
+          "end": 31.62
+        },
+        {
+          "word": "you",
+          "start": 31.62,
+          "end": 31.96
+        },
+        {
+          "word": "should",
+          "start": 31.96,
+          "end": 32.12
+        },
+        {
+          "word": "be",
+          "start": 32.12,
+          "end": 32.24
+        },
+        {
+          "word": "able",
+          "start": 32.24,
+          "end": 32.38
+        },
+        {
+          "word": "to",
+          "start": 32.38,
+          "end": 32.5
+        },
+        {
+          "word": "I",
+          "start": 32.5,
+          "end": 32.74
+        },
+        {
+          "word": "don't",
+          "start": 32.74,
+          "end": 32.86
+        },
+        {
+          "word": "think",
+          "start": 32.86,
+          "end": 33.0
+        },
+        {
+          "word": "you",
+          "start": 33.0,
+          "end": 33.1
+        },
+        {
+          "word": "should",
+          "start": 33.1,
+          "end": 33.22
+        },
+        {
+          "word": "do",
+          "start": 33.22,
+          "end": 33.42
+        },
+        {
+          "word": "it",
+          "start": 33.42,
+          "end": 33.64
+        }
+      ]
+    },
+    {
+      "start": 33.64,
+      "end": 39.7,
+      "text": "But I don't think there should be a law stopping you and I think that's that should apply to a lot of things in life",
+      "words": [
+        {
+          "word": "But",
+          "start": 33.64,
+          "end": 34.12
+        },
+        {
+          "word": "I",
+          "start": 34.12,
+          "end": 34.4
+        },
+        {
+          "word": "don't",
+          "start": 34.4,
+          "end": 34.58
+        },
+        {
+          "word": "think",
+          "start": 34.58,
+          "end": 34.78
+        },
+        {
+          "word": "there",
+          "start": 34.78,
+          "end": 34.96
+        },
+        {
+          "word": "should",
+          "start": 34.96,
+          "end": 35.0
+        },
+        {
+          "word": "be",
+          "start": 35.0,
+          "end": 35.16
+        },
+        {
+          "word": "a",
+          "start": 35.16,
+          "end": 35.26
+        },
+        {
+          "word": "law",
+          "start": 35.26,
+          "end": 35.5
+        },
+        {
+          "word": "stopping",
+          "start": 35.5,
+          "end": 35.92
+        },
+        {
+          "word": "you",
+          "start": 35.92,
+          "end": 36.16
+        },
+        {
+          "word": "and",
+          "start": 36.16,
+          "end": 36.52
+        },
+        {
+          "word": "I",
+          "start": 36.52,
+          "end": 36.64
+        },
+        {
+          "word": "think",
+          "start": 36.64,
+          "end": 36.84
+        },
+        {
+          "word": "that's",
+          "start": 36.84,
+          "end": 37.36
+        },
+        {
+          "word": "that",
+          "start": 37.36,
+          "end": 37.58
+        },
+        {
+          "word": "should",
+          "start": 37.58,
+          "end": 37.78
+        },
+        {
+          "word": "apply",
+          "start": 37.78,
+          "end": 38.18
+        },
+        {
+          "word": "to",
+          "start": 38.18,
+          "end": 38.48
+        },
+        {
+          "word": "a",
+          "start": 38.48,
+          "end": 38.6
+        },
+        {
+          "word": "lot",
+          "start": 38.6,
+          "end": 38.9
+        },
+        {
+          "word": "of",
+          "start": 38.9,
+          "end": 39.02
+        },
+        {
+          "word": "things",
+          "start": 39.02,
+          "end": 39.24
+        },
+        {
+          "word": "in",
+          "start": 39.24,
+          "end": 39.42
+        },
+        {
+          "word": "life",
+          "start": 39.42,
+          "end": 39.7
+        }
+      ]
+    },
+    {
+      "start": 39.7,
+      "end": 45.26,
+      "text": "And we'd be a lot better off the the bottom line is is if you cannot trust a man to govern himself",
+      "words": [
+        {
+          "word": "And",
+          "start": 39.7,
+          "end": 40.1
+        },
+        {
+          "word": "we'd",
+          "start": 40.1,
+          "end": 40.32
+        },
+        {
+          "word": "be",
+          "start": 40.32,
+          "end": 40.4
+        },
+        {
+          "word": "a",
+          "start": 40.4,
+          "end": 40.5
+        },
+        {
+          "word": "lot",
+          "start": 40.5,
+          "end": 40.7
+        },
+        {
+          "word": "better",
+          "start": 40.7,
+          "end": 40.9
+        },
+        {
+          "word": "off",
+          "start": 40.9,
+          "end": 41.1
+        },
+        {
+          "word": "the",
+          "start": 41.1,
+          "end": 41.64
+        },
+        {
+          "word": "the",
+          "start": 41.64,
+          "end": 42.24
+        },
+        {
+          "word": "bottom",
+          "start": 42.24,
+          "end": 42.52
+        },
+        {
+          "word": "line",
+          "start": 42.52,
+          "end": 42.72
+        },
+        {
+          "word": "is",
+          "start": 42.72,
+          "end": 42.86
+        },
+        {
+          "word": "is",
+          "start": 42.86,
+          "end": 42.98
+        },
+        {
+          "word": "if",
+          "start": 42.98,
+          "end": 43.16
+        },
+        {
+          "word": "you",
+          "start": 43.16,
+          "end": 43.34
+        },
+        {
+          "word": "cannot",
+          "start": 43.34,
+          "end": 43.66
+        },
+        {
+          "word": "trust",
+          "start": 43.66,
+          "end": 44.06
+        },
+        {
+          "word": "a",
+          "start": 44.06,
+          "end": 44.2
+        },
+        {
+          "word": "man",
+          "start": 44.2,
+          "end": 44.42
+        },
+        {
+          "word": "to",
+          "start": 44.42,
+          "end": 44.6
+        },
+        {
+          "word": "govern",
+          "start": 44.6,
+          "end": 44.86
+        },
+        {
+          "word": "himself",
+          "start": 44.86,
+          "end": 45.26
+        }
+      ]
+    },
+    {
+      "start": 45.26,
+      "end": 52.1,
+      "text": "How can you trust him to govern for others? Like if you think if you think that a human nature is so flawed that",
+      "words": [
+        {
+          "word": "How",
+          "start": 45.26,
+          "end": 45.52
+        },
+        {
+          "word": "can",
+          "start": 45.52,
+          "end": 45.7
+        },
+        {
+          "word": "you",
+          "start": 45.7,
+          "end": 45.78
+        },
+        {
+          "word": "trust",
+          "start": 45.78,
+          "end": 46.06
+        },
+        {
+          "word": "him",
+          "start": 46.06,
+          "end": 46.24
+        },
+        {
+          "word": "to",
+          "start": 46.24,
+          "end": 46.34
+        },
+        {
+          "word": "govern",
+          "start": 46.34,
+          "end": 46.58
+        },
+        {
+          "word": "for",
+          "start": 46.58,
+          "end": 46.92
+        },
+        {
+          "word": "others?",
+          "start": 46.92,
+          "end": 47.36
+        },
+        {
+          "word": "Like",
+          "start": 47.84,
+          "end": 47.96
+        },
+        {
+          "word": "if",
+          "start": 47.96,
+          "end": 48.18
+        },
+        {
+          "word": "you",
+          "start": 48.18,
+          "end": 48.64
+        },
+        {
+          "word": "think",
+          "start": 48.64,
+          "end": 48.96
+        },
+        {
+          "word": "if",
+          "start": 48.96,
+          "end": 49.16
+        },
+        {
+          "word": "you",
+          "start": 49.16,
+          "end": 49.42
+        },
+        {
+          "word": "think",
+          "start": 49.42,
+          "end": 49.64
+        },
+        {
+          "word": "that",
+          "start": 49.64,
+          "end": 49.92
+        },
+        {
+          "word": "a",
+          "start": 49.92,
+          "end": 50.58
+        },
+        {
+          "word": "human",
+          "start": 50.58,
+          "end": 50.78
+        },
+        {
+          "word": "nature",
+          "start": 50.78,
+          "end": 51.08
+        },
+        {
+          "word": "is",
+          "start": 51.08,
+          "end": 51.3
+        },
+        {
+          "word": "so",
+          "start": 51.3,
+          "end": 51.46
+        },
+        {
+          "word": "flawed",
+          "start": 51.46,
+          "end": 51.86
+        },
+        {
+          "word": "that",
+          "start": 51.86,
+          "end": 52.1
+        }
+      ]
+    },
+    {
+      "start": 52.1,
+      "end": 54.18,
+      "text": "People cannot make decisions for themselves",
+      "words": [
+        {
+          "word": "People",
+          "start": 52.1,
+          "end": 52.38
+        },
+        {
+          "word": "cannot",
+          "start": 52.38,
+          "end": 52.76
+        },
+        {
+          "word": "make",
+          "start": 52.76,
+          "end": 53.04
+        },
+        {
+          "word": "decisions",
+          "start": 53.04,
+          "end": 53.4
+        },
+        {
+          "word": "for",
+          "start": 53.4,
+          "end": 53.7
+        },
+        {
+          "word": "themselves",
+          "start": 53.7,
+          "end": 54.18
+        }
+      ]
+    },
+    {
+      "start": 54.18,
+      "end": 59.86,
+      "text": "Then how could you possibly trust human nature to make decisions for other people to impose decision?",
+      "words": [
+        {
+          "word": "Then",
+          "start": 54.18,
+          "end": 55.06
+        },
+        {
+          "word": "how",
+          "start": 55.06,
+          "end": 55.26
+        },
+        {
+          "word": "could",
+          "start": 55.26,
+          "end": 55.42
+        },
+        {
+          "word": "you",
+          "start": 55.42,
+          "end": 55.54
+        },
+        {
+          "word": "possibly",
+          "start": 55.54,
+          "end": 56.08
+        },
+        {
+          "word": "trust",
+          "start": 56.08,
+          "end": 56.46
+        },
+        {
+          "word": "human",
+          "start": 56.46,
+          "end": 56.74
+        },
+        {
+          "word": "nature",
+          "start": 56.74,
+          "end": 57.02
+        },
+        {
+          "word": "to",
+          "start": 57.02,
+          "end": 57.18
+        },
+        {
+          "word": "make",
+          "start": 57.18,
+          "end": 57.34
+        },
+        {
+          "word": "decisions",
+          "start": 57.34,
+          "end": 57.72
+        },
+        {
+          "word": "for",
+          "start": 57.72,
+          "end": 58.22
+        },
+        {
+          "word": "other",
+          "start": 58.22,
+          "end": 58.56
+        },
+        {
+          "word": "people",
+          "start": 58.56,
+          "end": 58.96
+        },
+        {
+          "word": "to",
+          "start": 58.96,
+          "end": 59.22
+        },
+        {
+          "word": "impose",
+          "start": 59.22,
+          "end": 59.6
+        },
+        {
+          "word": "decision?",
+          "start": 59.6,
+          "end": 59.86
+        }
+      ]
+    }
+  ],
+  "hook": null,
+  "quote": "Leave People Alone"
+}

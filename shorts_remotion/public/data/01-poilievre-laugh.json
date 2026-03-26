@@ -1,0 +1,125 @@
+{
+  "id": "01-poilievre-laugh",
+  "duration": 10.01,
+  "videoFile": "clips/01_poilievre_laugh_vertical.mp4",
+  "segments": [
+    {
+      "start": 3.91,
+      "end": 6.31,
+      "text": " How can a rational person vote for that?",
+      "words": [
+        {
+          "word": " How",
+          "start": 3.91,
+          "end": 4.35
+        },
+        {
+          "word": " can",
+          "start": 4.35,
+          "end": 4.49
+        },
+        {
+          "word": " a",
+          "start": 4.49,
+          "end": 4.61
+        },
+        {
+          "word": " rational",
+          "start": 4.61,
+          "end": 5.01
+        },
+        {
+          "word": " person",
+          "start": 5.01,
+          "end": 5.45
+        },
+        {
+          "word": " vote",
+          "start": 5.45,
+          "end": 5.79
+        },
+        {
+          "word": " for",
+          "start": 5.79,
+          "end": 6.11
+        },
+        {
+          "word": " that?",
+          "start": 6.11,
+          "end": 6.31
+        }
+      ]
+    },
+    {
+      "start": 6.49,
+      "end": 8.39,
+      "text": " I mean, you're not saying anything that's restrictive.",
+      "words": [
+        {
+          "word": " I",
+          "start": 6.49,
+          "end": 6.49
+        },
+        {
+          "word": " mean,",
+          "start": 6.49,
+          "end": 6.55
+        },
+        {
+          "word": " you're",
+          "start": 6.65,
+          "end": 6.69
+        },
+        {
+          "word": " not",
+          "start": 6.69,
+          "end": 6.77
+        },
+        {
+          "word": " saying",
+          "start": 6.77,
+          "end": 7.07
+        },
+        {
+          "word": " anything",
+          "start": 7.07,
+          "end": 7.55
+        },
+        {
+          "word": " that's",
+          "start": 7.55,
+          "end": 7.85
+        },
+        {
+          "word": " restrictive.",
+          "start": 7.85,
+          "end": 8.39
+        }
+      ]
+    },
+    {
+      "start": 9.01,
+      "end": 14.05,
+      "text": " You're not saying anything that is in any way infringing on people's rights or liberties",
+      "words": [
+        {
+          "word": " You're",
+          "start": 9.01,
+          "end": 9.09
+        },
+        {
+          "word": " not",
+          "start": 9.09,
+          "end": 9.23
+        },
+        {
+          "word": " saying",
+          "start": 9.23,
+          "end": 9.55
+        }
+      ]
+    }
+  ],
+  "hook": "Poilievre CACKLES on JRE",
+  "quote": "How can a rational person vote for that?"
+}

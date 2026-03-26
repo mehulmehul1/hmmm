@@ -1,0 +1,236 @@
+{
+  "id": "s01-semantic",
+  "duration": 11.88,
+  "videoFile": "clips/s01-semantic.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.18,
+      "text": " Like, who allowed that to happen?",
+      "words": [
+        {
+          "word": " Like,",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "word": " who",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": " allowed",
+          "start": 0.36,
+          "end": 1.38
+        },
+        {
+          "word": " that",
+          "start": 1.38,
+          "end": 1.7
+        },
+        {
+          "word": " to",
+          "start": 1.7,
+          "end": 1.88
+        },
+        {
+          "word": " happen?",
+          "start": 1.88,
+          "end": 2.18
+        }
+      ]
+    },
+    {
+      "start": 2.6,
+      "end": 3.92,
+      "text": " Who didn't counsel this young guy?",
+      "words": [
+        {
+          "word": " Who",
+          "start": 2.6,
+          "end": 2.7
+        },
+        {
+          "word": " didn't",
+          "start": 2.7,
+          "end": 2.86
+        },
+        {
+          "word": " counsel",
+          "start": 2.86,
+          "end": 3.24
+        },
+        {
+          "word": " this",
+          "start": 3.24,
+          "end": 3.46
+        },
+        {
+          "word": " young",
+          "start": 3.46,
+          "end": 3.62
+        },
+        {
+          "word": " guy?",
+          "start": 3.62,
+          "end": 3.92
+        }
+      ]
+    },
+    {
+      "start": 4.1,
+      "end": 5.2,
+      "text": " Who didn't give him a hug?",
+      "words": [
+        {
+          "word": " Who",
+          "start": 4.1,
+          "end": 4.34
+        },
+        {
+          "word": " didn't",
+          "start": 4.34,
+          "end": 4.52
+        },
+        {
+          "word": " give",
+          "start": 4.52,
+          "end": 4.68
+        },
+        {
+          "word": " him",
+          "start": 4.68,
+          "end": 4.84
+        },
+        {
+          "word": " a",
+          "start": 4.84,
+          "end": 4.94
+        },
+        {
+          "word": " hug?",
+          "start": 4.94,
+          "end": 5.2
+        }
+      ]
+    },
+    {
+      "start": 5.58,
+      "end": 7.56,
+      "text": " Who didn't tell him about diet and exercise",
+      "words": [
+        {
+          "word": " Who",
+          "start": 5.58,
+          "end": 5.66
+        },
+        {
+          "word": " didn't",
+          "start": 5.66,
+          "end": 5.96
+        },
+        {
+          "word": " tell",
+          "start": 5.96,
+          "end": 6.26
+        },
+        {
+          "word": " him",
+          "start": 6.26,
+          "end": 6.38
+        },
+        {
+          "word": " about",
+          "start": 6.38,
+          "end": 6.62
+        },
+        {
+          "word": " diet",
+          "start": 6.62,
+          "end": 7.02
+        },
+        {
+          "word": " and",
+          "start": 7.02,
+          "end": 7.16
+        },
+        {
+          "word": " exercise",
+          "start": 7.16,
+          "end": 7.56
+        }
+      ]
+    },
+    {
+      "start": 7.56,
+      "end": 10.72,
+      "text": " and changing your surroundings and your lifestyle",
+      "words": [
+        {
+          "word": " and",
+          "start": 7.56,
+          "end": 8.04
+        },
+        {
+          "word": " changing",
+          "start": 8.04,
+          "end": 8.78
+        },
+        {
+          "word": " your",
+          "start": 8.78,
+          "end": 9.12
+        },
+        {
+          "word": " surroundings",
+          "start": 9.12,
+          "end": 9.74
+        },
+        {
+          "word": " and",
+          "start": 9.74,
+          "end": 10.12
+        },
+        {
+          "word": " your",
+          "start": 10.12,
+          "end": 10.2
+        },
+        {
+          "word": " lifestyle",
+          "start": 10.2,
+          "end": 10.72
+        }
+      ]
+    },
+    {
+      "start": 10.72,
+      "end": 11.88,
+      "text": " and just do something?",
+      "words": [
+        {
+          "word": " and",
+          "start": 10.72,
+          "end": 11.12
+        },
+        {
+          "word": " just",
+          "start": 11.12,
+          "end": 11.28
+        },
+        {
+          "word": " do",
+          "start": 11.28,
+          "end": 11.42
+        },
+        {
+          "word": " something?",
+          "start": 11.42,
+          "end": 11.88
+        }
+      ]
+    }
+  ],
+  "hook": "Who Didn't Give Him A Hug?",
+  "quote": null
+}

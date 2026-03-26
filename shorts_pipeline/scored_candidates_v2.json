@@ -1,0 +1,5759 @@
+{
+  "source": "C:/Users/mehul/OneDrive/Desktop/Studio/PROJECTS/vidswhop/shorts_pipeline/clips/full_video_transcript.json",
+  "total_segments": 3614,
+  "total_candidates": 862,
+  "after_dedup": 215,
+  "returned": 20,
+  "clips": [
+    {
+      "start": 783.8,
+      "end": 795.68,
+      "duration": 11.88,
+      "text": "Like, who allowed that to happen? Who didn't counsel this young guy? Who didn't give him a hug? Who didn't tell him about diet and exercise and changing your surroundings and your lifestyle and just do something?",
+      "words": [
+        {
+          "word": " Like,",
+          "start": 783.8,
+          "end": 783.8
+        },
+        {
+          "word": " who",
+          "start": 783.8,
+          "end": 784.16
+        },
+        {
+          "word": " allowed",
+          "start": 784.16,
+          "end": 785.18
+        },
+        {
+          "word": " that",
+          "start": 785.18,
+          "end": 785.5
+        },
+        {
+          "word": " to",
+          "start": 785.5,
+          "end": 785.68
+        },
+        {
+          "word": " happen?",
+          "start": 785.68,
+          "end": 785.98
+        },
+        {
+          "word": " Who",
+          "start": 786.4,
+          "end": 786.5
+        },
+        {
+          "word": " didn't",
+          "start": 786.5,
+          "end": 786.66
+        },
+        {
+          "word": " counsel",
+          "start": 786.66,
+          "end": 787.04
+        },
+        {
+          "word": " this",
+          "start": 787.04,
+          "end": 787.26
+        },
+        {
+          "word": " young",
+          "start": 787.26,
+          "end": 787.42
+        },
+        {
+          "word": " guy?",
+          "start": 787.42,
+          "end": 787.72
+        },
+        {
+          "word": " Who",
+          "start": 787.9,
+          "end": 788.14
+        },
+        {
+          "word": " didn't",
+          "start": 788.14,
+          "end": 788.32
+        },
+        {
+          "word": " give",
+          "start": 788.32,
+          "end": 788.48
+        },
+        {
+          "word": " him",
+          "start": 788.48,
+          "end": 788.64
+        },
+        {
+          "word": " a",
+          "start": 788.64,
+          "end": 788.74
+        },
+        {
+          "word": " hug?",
+          "start": 788.74,
+          "end": 789.0
+        },
+        {
+          "word": " Who",
+          "start": 789.38,
+          "end": 789.46
+        },
+        {
+          "word": " didn't",
+          "start": 789.46,
+          "end": 789.76
+        },
+        {
+          "word": " tell",
+          "start": 789.76,
+          "end": 790.06
+        },
+        {
+          "word": " him",
+          "start": 790.06,
+          "end": 790.18
+        },
+        {
+          "word": " about",
+          "start": 790.18,
+          "end": 790.42
+        },
+        {
+          "word": " diet",
+          "start": 790.42,
+          "end": 790.82
+        },
+        {
+          "word": " and",
+          "start": 790.82,
+          "end": 790.96
+        },
+        {
+          "word": " exercise",
+          "start": 790.96,
+          "end": 791.36
+        },
+        {
+          "word": " and",
+          "start": 791.36,
+          "end": 791.84
+        },
+        {
+          "word": " changing",
+          "start": 791.84,
+          "end": 792.58
+        },
+        {
+          "word": " your",
+          "start": 792.58,
+          "end": 792.92
+        },
+        {
+          "word": " surroundings",
+          "start": 792.92,
+          "end": 793.54
+        },
+        {
+          "word": " and",
+          "start": 793.54,
+          "end": 793.92
+        },
+        {
+          "word": " your",
+          "start": 793.92,
+          "end": 794.0
+        },
+        {
+          "word": " lifestyle",
+          "start": 794.0,
+          "end": 794.52
+        },
+        {
+          "word": " and",
+          "start": 794.52,
+          "end": 794.92
+        },
+        {
+          "word": " just",
+          "start": 794.92,
+          "end": 795.08
+        },
+        {
+          "word": " do",
+          "start": 795.08,
+          "end": 795.22
+        },
+        {
+          "word": " something?",
+          "start": 795.22,
+          "end": 795.68
+        }
+      ],
+      "sentence_count": 4,
+      "starts_with_hook": true,
+      "id": 83,
+      "hook_score": 60,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 52.5,
+      "sentiment_score": 40,
+      "question_density_score": 100.0,
+      "composite_score": 79.8,
+      "first_sentence": "Like, who allowed that to happen? Who didn't counsel this young guy? Who didn't give him a hug? Who ",
+      "word_count": 37,
+      "wpm": 186.9,
+      "rank": 1
+    },
+    {
+      "start": 6694.01,
+      "end": 6712.65,
+      "duration": 18.64,
+      "text": "And who do you like right now? Who do you think is the most interesting fighter to watch these days? Oh, there's so many. It's impossible to say the most interesting. There's a guy from Spain, Ilya, to Puriya, I really like to Puriya. He's what David Goggins calls uncommon amongst uncommon men.",
+      "words": [
+        {
+          "word": " And",
+          "start": 6694.01,
+          "end": 6694.07
+        },
+        {
+          "word": " who",
+          "start": 6694.07,
+          "end": 6694.23
+        },
+        {
+          "word": " do",
+          "start": 6694.23,
+          "end": 6694.57
+        },
+        {
+          "word": " you",
+          "start": 6694.57,
+          "end": 6694.67
+        },
+        {
+          "word": " like",
+          "start": 6694.67,
+          "end": 6694.79
+        },
+        {
+          "word": " right",
+          "start": 6694.79,
+          "end": 6695.05
+        },
+        {
+          "word": " now?",
+          "start": 6695.05,
+          "end": 6695.31
+        },
+        {
+          "word": " Who",
+          "start": 6695.31,
+          "end": 6695.53
+        },
+        {
+          "word": " do",
+          "start": 6695.53,
+          "end": 6695.61
+        },
+        {
+          "word": " you",
+          "start": 6695.61,
+          "end": 6695.67
+        },
+        {
+          "word": " think",
+          "start": 6695.67,
+          "end": 6695.75
+        },
+        {
+          "word": " is",
+          "start": 6695.75,
+          "end": 6695.87
+        },
+        {
+          "word": " the",
+          "start": 6695.87,
+          "end": 6695.93
+        },
+        {
+          "word": " most",
+          "start": 6695.93,
+          "end": 6696.05
+        },
+        {
+          "word": " interesting",
+          "start": 6696.05,
+          "end": 6696.43
+        },
+        {
+          "word": " fighter",
+          "start": 6696.43,
+          "end": 6696.89
+        },
+        {
+          "word": " to",
+          "start": 6696.89,
+          "end": 6697.23
+        },
+        {
+          "word": " watch",
+          "start": 6697.23,
+          "end": 6697.45
+        },
+        {
+          "word": " these",
+          "start": 6697.45,
+          "end": 6697.65
+        },
+        {
+          "word": " days?",
+          "start": 6697.65,
+          "end": 6697.91
+        },
+        {
+          "word": " Oh,",
+          "start": 6698.01,
+          "end": 6698.15
+        },
+        {
+          "word": " there's",
+          "start": 6698.27,
+          "end": 6698.41
+        },
+        {
+          "word": " so",
+          "start": 6698.41,
+          "end": 6698.57
+        },
+        {
+          "word": " many.",
+          "start": 6698.57,
+          "end": 6698.87
+        },
+        {
+          "word": " It's",
+          "start": 6699.01,
+          "end": 6699.33
+        },
+        {
+          "word": " impossible",
+          "start": 6699.33,
+          "end": 6699.77
+        },
+        {
+          "word": " to",
+          "start": 6699.77,
+          "end": 6700.03
+        },
+        {
+          "word": " say",
+          "start": 6700.03,
+          "end": 6700.19
+        },
+        {
+          "word": " the",
+          "start": 6700.19,
+          "end": 6700.33
+        },
+        {
+          "word": " most",
+          "start": 6700.33,
+          "end": 6700.59
+        },
+        {
+          "word": " interesting.",
+          "start": 6700.59,
+          "end": 6701.25
+        },
+        {
+          "word": " There's",
+          "start": 6701.59,
+          "end": 6702.07
+        },
+        {
+          "word": " a",
+          "start": 6702.07,
+          "end": 6702.15
+        },
+        {
+          "word": " guy",
+          "start": 6702.15,
+          "end": 6702.37
+        },
+        {
+          "word": " from",
+          "start": 6702.37,
+          "end": 6702.97
+        },
+        {
+          "word": " Spain,",
+          "start": 6702.97,
+          "end": 6703.31
+        },
+        {
+          "word": " Ilya,",
+          "start": 6703.51,
+          "end": 6703.75
+        },
+        {
+          "word": " to",
+          "start": 6703.85,
+          "end": 6703.89
+        },
+        {
+          "word": " Puriya,",
+          "start": 6703.89,
+          "end": 6704.53
+        },
+        {
+          "word": " I",
+          "start": 6705.01,
+          "end": 6705.13
+        },
+        {
+          "word": " really",
+          "start": 6705.13,
+          "end": 6705.27
+        },
+        {
+          "word": " like",
+          "start": 6705.27,
+          "end": 6705.49
+        },
+        {
+          "word": " to",
+          "start": 6705.49,
+          "end": 6705.65
+        },
+        {
+          "word": " Puriya.",
+          "start": 6705.65,
+          "end": 6706.13
+        },
+        {
+          "word": " He's",
+          "start": 6706.45,
+          "end": 6706.87
+        },
+        {
+          "word": " what",
+          "start": 6706.87,
+          "end": 6708.39
+        },
+        {
+          "word": " David",
+          "start": 6708.39,
+          "end": 6709.15
+        },
+        {
+          "word": " Goggins",
+          "start": 6709.15,
+          "end": 6709.69
+        },
+        {
+          "word": " calls",
+          "start": 6709.69,
+          "end": 6710.07
+        },
+        {
+          "word": " uncommon",
+          "start": 6710.07,
+          "end": 6710.89
+        },
+        {
+          "word": " amongst",
+          "start": 6710.89,
+          "end": 6711.51
+        },
+        {
+          "word": " uncommon",
+          "start": 6711.51,
+          "end": 6712.15
+        },
+        {
+          "word": " men.",
+          "start": 6712.15,
+          "end": 6712.65
+        }
+      ],
+      "sentence_count": 6,
+      "starts_with_hook": true,
+      "id": 651,
+      "hook_score": 60,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 60.0,
+      "sentiment_score": 40,
+      "question_density_score": 33.3,
+      "composite_score": 77.2,
+      "first_sentence": "And who do you like right now? Who do you think is the most interesting fighter to watch these days?",
+      "word_count": 53,
+      "wpm": 170.6,
+      "rank": 2
+    },
+    {
+      "start": 6653.67,
+      "end": 6665.45,
+      "duration": 11.78,
+      "text": "I'm like, what are you doing, man? So if you were starting from scratch and you wanted to be a MMA, would you do like, you go to a Thailand and do a, do like a two months there and then go to Dagestan to learn how to wrestle?",
+      "words": [
+        {
+          "word": " I'm",
+          "start": 6653.67,
+          "end": 6653.79
+        },
+        {
+          "word": " like,",
+          "start": 6653.79,
+          "end": 6653.85
+        },
+        {
+          "word": " what",
+          "start": 6653.87,
+          "end": 6653.99
+        },
+        {
+          "word": " are",
+          "start": 6653.99,
+          "end": 6654.07
+        },
+        {
+          "word": " you",
+          "start": 6654.07,
+          "end": 6654.07
+        },
+        {
+          "word": " doing,",
+          "start": 6654.07,
+          "end": 6654.35
+        },
+        {
+          "word": " man?",
+          "start": 6654.35,
+          "end": 6654.53
+        },
+        {
+          "word": " So",
+          "start": 6654.77,
+          "end": 6654.91
+        },
+        {
+          "word": " if",
+          "start": 6654.91,
+          "end": 6655.01
+        },
+        {
+          "word": " you",
+          "start": 6655.01,
+          "end": 6655.07
+        },
+        {
+          "word": " were",
+          "start": 6655.07,
+          "end": 6655.17
+        },
+        {
+          "word": " starting",
+          "start": 6655.17,
+          "end": 6655.45
+        },
+        {
+          "word": " from",
+          "start": 6655.45,
+          "end": 6655.65
+        },
+        {
+          "word": " scratch",
+          "start": 6655.65,
+          "end": 6655.91
+        },
+        {
+          "word": " and",
+          "start": 6655.91,
+          "end": 6656.43
+        },
+        {
+          "word": " you",
+          "start": 6656.43,
+          "end": 6656.59
+        },
+        {
+          "word": " wanted",
+          "start": 6656.59,
+          "end": 6656.75
+        },
+        {
+          "word": " to",
+          "start": 6656.75,
+          "end": 6656.93
+        },
+        {
+          "word": " be",
+          "start": 6656.93,
+          "end": 6657.07
+        },
+        {
+          "word": " a",
+          "start": 6657.07,
+          "end": 6657.33
+        },
+        {
+          "word": " MMA,",
+          "start": 6657.33,
+          "end": 6657.81
+        },
+        {
+          "word": " would",
+          "start": 6658.15,
+          "end": 6658.37
+        },
+        {
+          "word": " you",
+          "start": 6658.37,
+          "end": 6658.53
+        },
+        {
+          "word": " do",
+          "start": 6658.53,
+          "end": 6658.69
+        },
+        {
+          "word": " like,",
+          "start": 6658.69,
+          "end": 6658.97
+        },
+        {
+          "word": " you",
+          "start": 6659.09,
+          "end": 6659.53
+        },
+        {
+          "word": " go",
+          "start": 6659.53,
+          "end": 6659.71
+        },
+        {
+          "word": " to",
+          "start": 6659.71,
+          "end": 6660.01
+        },
+        {
+          "word": " a",
+          "start": 6660.01,
+          "end": 6660.37
+        },
+        {
+          "word": " Thailand",
+          "start": 6660.37,
+          "end": 6661.25
+        },
+        {
+          "word": " and",
+          "start": 6661.25,
+          "end": 6661.53
+        },
+        {
+          "word": " do",
+          "start": 6661.53,
+          "end": 6661.69
+        },
+        {
+          "word": " a,",
+          "start": 6661.69,
+          "end": 6661.89
+        },
+        {
+          "word": " do",
+          "start": 6661.89,
+          "end": 6662.21
+        },
+        {
+          "word": " like",
+          "start": 6662.21,
+          "end": 6662.39
+        },
+        {
+          "word": " a",
+          "start": 6662.39,
+          "end": 6662.49
+        },
+        {
+          "word": " two",
+          "start": 6662.49,
+          "end": 6662.91
+        },
+        {
+          "word": " months",
+          "start": 6662.91,
+          "end": 6663.17
+        },
+        {
+          "word": " there",
+          "start": 6663.17,
+          "end": 6663.45
+        },
+        {
+          "word": " and",
+          "start": 6663.45,
+          "end": 6663.63
+        },
+        {
+          "word": " then",
+          "start": 6663.63,
+          "end": 6663.73
+        },
+        {
+          "word": " go",
+          "start": 6663.73,
+          "end": 6663.89
+        },
+        {
+          "word": " to",
+          "start": 6663.89,
+          "end": 6664.01
+        },
+        {
+          "word": " Dagestan",
+          "start": 6664.01,
+          "end": 6664.61
+        },
+        {
+          "word": " to",
+          "start": 6664.61,
+          "end": 6664.81
+        },
+        {
+          "word": " learn",
+          "start": 6664.81,
+          "end": 6664.93
+        },
+        {
+          "word": " how",
+          "start": 6664.93,
+          "end": 6665.09
+        },
+        {
+          "word": " to",
+          "start": 6665.09,
+          "end": 6665.15
+        },
+        {
+          "word": " wrestle?",
+          "start": 6665.15,
+          "end": 6665.45
+        }
+      ],
+      "sentence_count": 2,
+      "starts_with_hook": true,
+      "id": 636,
+      "hook_score": 60,
+      "energy_score": 80,
+      "self_containment_score": 100,
+      "quotability_score": 45.0,
+      "sentiment_score": 40,
+      "question_density_score": 100.0,
+      "composite_score": 76.9,
+      "first_sentence": "I'm like, what are you doing, man? So if you were starting from scratch and you wanted to be a MMA, ",
+      "word_count": 49,
+      "wpm": 249.6,
+      "rank": 3
+    },
+    {
+      "start": 8291.41,
+      "end": 8313.81,
+      "duration": 22.4,
+      "text": "Well, the bottom line is that if you cannot trust a man to govern himself, how can you trust him to govern for others? Like if you think that human nature is so flawed that people cannot make decisions for themselves, then how could you possibly trust human nature to make decisions for other people to impose decisions on their lives? And who watches the Watchmen?",
+      "words": [
+        {
+          "word": " Well,",
+          "start": 8291.41,
+          "end": 8291.41
+        },
+        {
+          "word": " the",
+          "start": 8291.41,
+          "end": 8291.69
+        },
+        {
+          "word": " bottom",
+          "start": 8291.69,
+          "end": 8292.49
+        },
+        {
+          "word": " line",
+          "start": 8292.49,
+          "end": 8292.69
+        },
+        {
+          "word": " is",
+          "start": 8292.69,
+          "end": 8292.87
+        },
+        {
+          "word": " that",
+          "start": 8292.87,
+          "end": 8293.05
+        },
+        {
+          "word": " if",
+          "start": 8293.05,
+          "end": 8293.21
+        },
+        {
+          "word": " you",
+          "start": 8293.21,
+          "end": 8293.35
+        },
+        {
+          "word": " cannot",
+          "start": 8293.35,
+          "end": 8293.67
+        },
+        {
+          "word": " trust",
+          "start": 8293.67,
+          "end": 8293.99
+        },
+        {
+          "word": " a",
+          "start": 8293.99,
+          "end": 8294.19
+        },
+        {
+          "word": " man",
+          "start": 8294.19,
+          "end": 8294.39
+        },
+        {
+          "word": " to",
+          "start": 8294.39,
+          "end": 8294.59
+        },
+        {
+          "word": " govern",
+          "start": 8294.59,
+          "end": 8294.81
+        },
+        {
+          "word": " himself,",
+          "start": 8294.81,
+          "end": 8295.23
+        },
+        {
+          "word": " how",
+          "start": 8295.43,
+          "end": 8295.53
+        },
+        {
+          "word": " can",
+          "start": 8295.53,
+          "end": 8295.69
+        },
+        {
+          "word": " you",
+          "start": 8295.69,
+          "end": 8295.77
+        },
+        {
+          "word": " trust",
+          "start": 8295.77,
+          "end": 8296.03
+        },
+        {
+          "word": " him",
+          "start": 8296.03,
+          "end": 8296.23
+        },
+        {
+          "word": " to",
+          "start": 8296.23,
+          "end": 8296.33
+        },
+        {
+          "word": " govern",
+          "start": 8296.33,
+          "end": 8296.57
+        },
+        {
+          "word": " for",
+          "start": 8296.57,
+          "end": 8296.89
+        },
+        {
+          "word": " others?",
+          "start": 8296.89,
+          "end": 8297.25
+        },
+        {
+          "word": " Like",
+          "start": 8297.85,
+          "end": 8297.93
+        },
+        {
+          "word": " if",
+          "start": 8297.93,
+          "end": 8298.19
+        },
+        {
+          "word": " you",
+          "start": 8298.19,
+          "end": 8298.65
+        },
+        {
+          "word": " think",
+          "start": 8298.65,
+          "end": 8298.87
+        },
+        {
+          "word": " that",
+          "start": 8298.87,
+          "end": 8299.85
+        },
+        {
+          "word": " human",
+          "start": 8299.85,
+          "end": 8300.73
+        },
+        {
+          "word": " nature",
+          "start": 8300.73,
+          "end": 8301.09
+        },
+        {
+          "word": " is",
+          "start": 8301.09,
+          "end": 8301.27
+        },
+        {
+          "word": " so",
+          "start": 8301.27,
+          "end": 8301.45
+        },
+        {
+          "word": " flawed",
+          "start": 8301.45,
+          "end": 8301.85
+        },
+        {
+          "word": " that",
+          "start": 8301.85,
+          "end": 8302.09
+        },
+        {
+          "word": " people",
+          "start": 8302.09,
+          "end": 8302.39
+        },
+        {
+          "word": " cannot",
+          "start": 8302.39,
+          "end": 8302.77
+        },
+        {
+          "word": " make",
+          "start": 8302.77,
+          "end": 8303.01
+        },
+        {
+          "word": " decisions",
+          "start": 8303.01,
+          "end": 8303.43
+        },
+        {
+          "word": " for",
+          "start": 8303.43,
+          "end": 8303.69
+        },
+        {
+          "word": " themselves,",
+          "start": 8303.69,
+          "end": 8304.09
+        },
+        {
+          "word": " then",
+          "start": 8304.63,
+          "end": 8305.07
+        },
+        {
+          "word": " how",
+          "start": 8305.07,
+          "end": 8305.27
+        },
+        {
+          "word": " could",
+          "start": 8305.27,
+          "end": 8305.41
+        },
+        {
+          "word": " you",
+          "start": 8305.41,
+          "end": 8305.53
+        },
+        {
+          "word": " possibly",
+          "start": 8305.53,
+          "end": 8306.03
+        },
+        {
+          "word": " trust",
+          "start": 8306.03,
+          "end": 8306.47
+        },
+        {
+          "word": " human",
+          "start": 8306.47,
+          "end": 8306.75
+        },
+        {
+          "word": " nature",
+          "start": 8306.75,
+          "end": 8307.01
+        },
+        {
+          "word": " to",
+          "start": 8307.01,
+          "end": 8307.17
+        },
+        {
+          "word": " make",
+          "start": 8307.17,
+          "end": 8307.31
+        },
+        {
+          "word": " decisions",
+          "start": 8307.31,
+          "end": 8307.75
+        },
+        {
+          "word": " for",
+          "start": 8307.75,
+          "end": 8308.19
+        },
+        {
+          "word": " other",
+          "start": 8308.19,
+          "end": 8308.57
+        },
+        {
+          "word": " people",
+          "start": 8308.57,
+          "end": 8308.97
+        },
+        {
+          "word": " to",
+          "start": 8308.97,
+          "end": 8309.21
+        },
+        {
+          "word": " impose",
+          "start": 8309.21,
+          "end": 8309.51
+        },
+        {
+          "word": " decisions",
+          "start": 8309.51,
+          "end": 8310.07
+        },
+        {
+          "word": " on",
+          "start": 8310.07,
+          "end": 8310.41
+        },
+        {
+          "word": " their",
+          "start": 8310.41,
+          "end": 8310.59
+        },
+        {
+          "word": " lives?",
+          "start": 8310.59,
+          "end": 8310.97
+        },
+        {
+          "word": " And",
+          "start": 8312.01,
+          "end": 8312.45
+        },
+        {
+          "word": " who",
+          "start": 8312.45,
+          "end": 8312.89
+        },
+        {
+          "word": " watches",
+          "start": 8312.89,
+          "end": 8313.21
+        },
+        {
+          "word": " the",
+          "start": 8313.21,
+          "end": 8313.37
+        },
+        {
+          "word": " Watchmen?",
+          "start": 8313.37,
+          "end": 8313.81
+        }
+      ],
+      "sentence_count": 3,
+      "starts_with_hook": true,
+      "id": 834,
+      "hook_score": 35,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 50.0,
+      "sentiment_score": 40,
+      "question_density_score": 100.0,
+      "composite_score": 75.9,
+      "first_sentence": "Well, the bottom line is that if you cannot trust a man to govern himself, how can you trust him to ",
+      "word_count": 66,
+      "wpm": 176.8,
+      "rank": 4
+    },
+    {
+      "start": 4872.77,
+      "end": 4888.05,
+      "duration": 15.28,
+      "text": "Why is that? I think there's been a demand spike in the last couple of years. Beef prices were low for long, so a lot of ranchers got out of it. I just said, I can't stay in this business losing money every year. And then all of a sudden, prices started to go up.",
+      "words": [
+        {
+          "word": " Why",
+          "start": 4872.77,
+          "end": 4872.95
+        },
+        {
+          "word": " is",
+          "start": 4872.95,
+          "end": 4873.13
+        },
+        {
+          "word": " that?",
+          "start": 4873.13,
+          "end": 4873.31
+        },
+        {
+          "word": " I",
+          "start": 4873.87,
+          "end": 4874.05
+        },
+        {
+          "word": " think",
+          "start": 4874.05,
+          "end": 4874.83
+        },
+        {
+          "word": " there's",
+          "start": 4874.83,
+          "end": 4875.97
+        },
+        {
+          "word": " been",
+          "start": 4875.97,
+          "end": 4876.13
+        },
+        {
+          "word": " a",
+          "start": 4876.13,
+          "end": 4876.43
+        },
+        {
+          "word": " demand",
+          "start": 4876.43,
+          "end": 4876.77
+        },
+        {
+          "word": " spike",
+          "start": 4876.77,
+          "end": 4877.23
+        },
+        {
+          "word": " in",
+          "start": 4877.23,
+          "end": 4877.47
+        },
+        {
+          "word": " the",
+          "start": 4877.47,
+          "end": 4877.55
+        },
+        {
+          "word": " last",
+          "start": 4877.55,
+          "end": 4877.77
+        },
+        {
+          "word": " couple",
+          "start": 4877.77,
+          "end": 4878.11
+        },
+        {
+          "word": " of",
+          "start": 4878.11,
+          "end": 4878.27
+        },
+        {
+          "word": " years.",
+          "start": 4878.27,
+          "end": 4878.57
+        },
+        {
+          "word": " Beef",
+          "start": 4879.33,
+          "end": 4879.73
+        },
+        {
+          "word": " prices",
+          "start": 4879.73,
+          "end": 4880.09
+        },
+        {
+          "word": " were",
+          "start": 4880.09,
+          "end": 4880.31
+        },
+        {
+          "word": " low",
+          "start": 4880.31,
+          "end": 4880.57
+        },
+        {
+          "word": " for",
+          "start": 4880.57,
+          "end": 4880.79
+        },
+        {
+          "word": " long,",
+          "start": 4880.79,
+          "end": 4881.09
+        },
+        {
+          "word": " so",
+          "start": 4881.29,
+          "end": 4881.37
+        },
+        {
+          "word": " a",
+          "start": 4881.37,
+          "end": 4881.47
+        },
+        {
+          "word": " lot",
+          "start": 4881.47,
+          "end": 4881.61
+        },
+        {
+          "word": " of",
+          "start": 4881.61,
+          "end": 4881.77
+        },
+        {
+          "word": " ranchers",
+          "start": 4881.77,
+          "end": 4882.13
+        },
+        {
+          "word": " got",
+          "start": 4882.13,
+          "end": 4882.27
+        },
+        {
+          "word": " out",
+          "start": 4882.27,
+          "end": 4882.43
+        },
+        {
+          "word": " of",
+          "start": 4882.43,
+          "end": 4882.51
+        },
+        {
+          "word": " it.",
+          "start": 4882.51,
+          "end": 4882.63
+        },
+        {
+          "word": " I",
+          "start": 4882.73,
+          "end": 4882.83
+        },
+        {
+          "word": " just",
+          "start": 4882.83,
+          "end": 4882.91
+        },
+        {
+          "word": " said,",
+          "start": 4882.91,
+          "end": 4883.07
+        },
+        {
+          "word": " I",
+          "start": 4883.13,
+          "end": 4883.25
+        },
+        {
+          "word": " can't",
+          "start": 4883.25,
+          "end": 4883.79
+        },
+        {
+          "word": " stay",
+          "start": 4883.79,
+          "end": 4883.93
+        },
+        {
+          "word": " in",
+          "start": 4883.93,
+          "end": 4884.05
+        },
+        {
+          "word": " this",
+          "start": 4884.05,
+          "end": 4884.21
+        },
+        {
+          "word": " business",
+          "start": 4884.21,
+          "end": 4884.51
+        },
+        {
+          "word": " losing",
+          "start": 4884.51,
+          "end": 4884.79
+        },
+        {
+          "word": " money",
+          "start": 4884.79,
+          "end": 4885.13
+        },
+        {
+          "word": " every",
+          "start": 4885.13,
+          "end": 4885.33
+        },
+        {
+          "word": " year.",
+          "start": 4885.33,
+          "end": 4885.63
+        },
+        {
+          "word": " And",
+          "start": 4886.03,
+          "end": 4886.07
+        },
+        {
+          "word": " then",
+          "start": 4886.07,
+          "end": 4886.13
+        },
+        {
+          "word": " all",
+          "start": 4886.13,
+          "end": 4886.23
+        },
+        {
+          "word": " of",
+          "start": 4886.23,
+          "end": 4886.31
+        },
+        {
+          "word": " a",
+          "start": 4886.31,
+          "end": 4886.37
+        },
+        {
+          "word": " sudden,",
+          "start": 4886.37,
+          "end": 4886.55
+        },
+        {
+          "word": " prices",
+          "start": 4886.71,
+          "end": 4887.11
+        },
+        {
+          "word": " started",
+          "start": 4887.11,
+          "end": 4887.45
+        },
+        {
+          "word": " to",
+          "start": 4887.45,
+          "end": 4887.61
+        },
+        {
+          "word": " go",
+          "start": 4887.61,
+          "end": 4887.73
+        },
+        {
+          "word": " up.",
+          "start": 4887.73,
+          "end": 4888.05
+        }
+      ],
+      "sentence_count": 5,
+      "starts_with_hook": true,
+      "id": 455,
+      "hook_score": 68,
+      "energy_score": 80,
+      "self_containment_score": 100,
+      "quotability_score": 54.0,
+      "sentiment_score": 40,
+      "question_density_score": 20.0,
+      "composite_score": 75.2,
+      "first_sentence": "Why is that? I think there's been a demand spike in the last couple of years",
+      "word_count": 55,
+      "wpm": 216.0,
+      "rank": 5
+    },
+    {
+      "start": 3568.91,
+      "end": 3584.11,
+      "duration": 15.2,
+      "text": "How can a rational person vote for that? I mean, you're not saying anything that's restrictive. You're not saying anything that is in any way infringing on people's rights or liberties or it just sounds like it's just a 100 % positive for Canada. That's what I think.",
+      "words": [
+        {
+          "word": " How",
+          "start": 3568.91,
+          "end": 3569.35
+        },
+        {
+          "word": " can",
+          "start": 3569.35,
+          "end": 3569.49
+        },
+        {
+          "word": " a",
+          "start": 3569.49,
+          "end": 3569.61
+        },
+        {
+          "word": " rational",
+          "start": 3569.61,
+          "end": 3570.01
+        },
+        {
+          "word": " person",
+          "start": 3570.01,
+          "end": 3570.45
+        },
+        {
+          "word": " vote",
+          "start": 3570.45,
+          "end": 3570.79
+        },
+        {
+          "word": " for",
+          "start": 3570.79,
+          "end": 3571.11
+        },
+        {
+          "word": " that?",
+          "start": 3571.11,
+          "end": 3571.31
+        },
+        {
+          "word": " I",
+          "start": 3571.49,
+          "end": 3571.49
+        },
+        {
+          "word": " mean,",
+          "start": 3571.49,
+          "end": 3571.55
+        },
+        {
+          "word": " you're",
+          "start": 3571.65,
+          "end": 3571.69
+        },
+        {
+          "word": " not",
+          "start": 3571.69,
+          "end": 3571.77
+        },
+        {
+          "word": " saying",
+          "start": 3571.77,
+          "end": 3572.07
+        },
+        {
+          "word": " anything",
+          "start": 3572.07,
+          "end": 3572.55
+        },
+        {
+          "word": " that's",
+          "start": 3572.55,
+          "end": 3572.85
+        },
+        {
+          "word": " restrictive.",
+          "start": 3572.85,
+          "end": 3573.39
+        },
+        {
+          "word": " You're",
+          "start": 3574.01,
+          "end": 3574.09
+        },
+        {
+          "word": " not",
+          "start": 3574.09,
+          "end": 3574.23
+        },
+        {
+          "word": " saying",
+          "start": 3574.23,
+          "end": 3574.55
+        },
+        {
+          "word": " anything",
+          "start": 3574.55,
+          "end": 3575.09
+        },
+        {
+          "word": " that",
+          "start": 3575.09,
+          "end": 3575.63
+        },
+        {
+          "word": " is",
+          "start": 3575.63,
+          "end": 3575.95
+        },
+        {
+          "word": " in",
+          "start": 3575.95,
+          "end": 3576.09
+        },
+        {
+          "word": " any",
+          "start": 3576.09,
+          "end": 3576.25
+        },
+        {
+          "word": " way",
+          "start": 3576.25,
+          "end": 3576.49
+        },
+        {
+          "word": " infringing",
+          "start": 3576.49,
+          "end": 3577.35
+        },
+        {
+          "word": " on",
+          "start": 3577.35,
+          "end": 3577.41
+        },
+        {
+          "word": " people's",
+          "start": 3577.41,
+          "end": 3577.89
+        },
+        {
+          "word": " rights",
+          "start": 3577.89,
+          "end": 3578.33
+        },
+        {
+          "word": " or",
+          "start": 3578.33,
+          "end": 3578.61
+        },
+        {
+          "word": " liberties",
+          "start": 3578.61,
+          "end": 3579.05
+        },
+        {
+          "word": " or",
+          "start": 3579.05,
+          "end": 3579.59
+        },
+        {
+          "word": " it",
+          "start": 3579.59,
+          "end": 3580.17
+        },
+        {
+          "word": " just",
+          "start": 3580.17,
+          "end": 3580.27
+        },
+        {
+          "word": " sounds",
+          "start": 3580.27,
+          "end": 3580.45
+        },
+        {
+          "word": " like",
+          "start": 3580.45,
+          "end": 3580.61
+        },
+        {
+          "word": " it's",
+          "start": 3580.61,
+          "end": 3580.77
+        },
+        {
+          "word": " just",
+          "start": 3580.77,
+          "end": 3581.19
+        },
+        {
+          "word": " a",
+          "start": 3581.19,
+          "end": 3581.37
+        },
+        {
+          "word": " 100",
+          "start": 3581.37,
+          "end": 3581.59
+        },
+        {
+          "word": "%",
+          "start": 3581.59,
+          "end": 3581.93
+        },
+        {
+          "word": " positive",
+          "start": 3581.93,
+          "end": 3582.73
+        },
+        {
+          "word": " for",
+          "start": 3582.73,
+          "end": 3582.93
+        },
+        {
+          "word": " Canada.",
+          "start": 3582.93,
+          "end": 3583.23
+        },
+        {
+          "word": " That's",
+          "start": 3583.39,
+          "end": 3583.61
+        },
+        {
+          "word": " what",
+          "start": 3583.61,
+          "end": 3583.73
+        },
+        {
+          "word": " I",
+          "start": 3583.73,
+          "end": 3583.85
+        },
+        {
+          "word": " think.",
+          "start": 3583.85,
+          "end": 3584.11
+        }
+      ],
+      "sentence_count": 4,
+      "starts_with_hook": true,
+      "id": 287,
+      "hook_score": 60,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 52.5,
+      "sentiment_score": 40,
+      "question_density_score": 25.0,
+      "composite_score": 74.9,
+      "first_sentence": "How can a rational person vote for that? I mean, you're not saying anything that's restrictive",
+      "word_count": 48,
+      "wpm": 189.5,
+      "rank": 6
+    },
+    {
+      "start": 3245.33,
+      "end": 3255.33,
+      "duration": 10.0,
+      "text": "How are they doing this? They're not actually endangered in their home country. So they've come to be declared themselves as students, and then wanting to stay declaring a refugee status.",
+      "words": [
+        {
+          "word": " How",
+          "start": 3245.33,
+          "end": 3245.39
+        },
+        {
+          "word": " are",
+          "start": 3245.39,
+          "end": 3245.55
+        },
+        {
+          "word": " they",
+          "start": 3245.55,
+          "end": 3245.55
+        },
+        {
+          "word": " doing",
+          "start": 3245.55,
+          "end": 3245.77
+        },
+        {
+          "word": " this?",
+          "start": 3245.77,
+          "end": 3245.91
+        },
+        {
+          "word": " They're",
+          "start": 3245.91,
+          "end": 3246.11
+        },
+        {
+          "word": " not",
+          "start": 3246.11,
+          "end": 3246.23
+        },
+        {
+          "word": " actually",
+          "start": 3246.23,
+          "end": 3246.53
+        },
+        {
+          "word": " endangered",
+          "start": 3246.53,
+          "end": 3246.93
+        },
+        {
+          "word": " in",
+          "start": 3246.93,
+          "end": 3247.15
+        },
+        {
+          "word": " their",
+          "start": 3247.15,
+          "end": 3247.25
+        },
+        {
+          "word": " home",
+          "start": 3247.25,
+          "end": 3247.39
+        },
+        {
+          "word": " country.",
+          "start": 3247.39,
+          "end": 3247.83
+        },
+        {
+          "word": " So",
+          "start": 3248.29,
+          "end": 3248.41
+        },
+        {
+          "word": " they've",
+          "start": 3248.41,
+          "end": 3248.69
+        },
+        {
+          "word": " come",
+          "start": 3248.69,
+          "end": 3248.87
+        },
+        {
+          "word": " to",
+          "start": 3248.87,
+          "end": 3249.25
+        },
+        {
+          "word": " be",
+          "start": 3249.25,
+          "end": 3249.47
+        },
+        {
+          "word": " declared",
+          "start": 3249.47,
+          "end": 3250.21
+        },
+        {
+          "word": " themselves",
+          "start": 3250.21,
+          "end": 3250.55
+        },
+        {
+          "word": " as",
+          "start": 3250.55,
+          "end": 3251.05
+        },
+        {
+          "word": " students,",
+          "start": 3251.05,
+          "end": 3252.03
+        },
+        {
+          "word": " and",
+          "start": 3252.25,
+          "end": 3252.79
+        },
+        {
+          "word": " then",
+          "start": 3252.79,
+          "end": 3252.93
+        },
+        {
+          "word": " wanting",
+          "start": 3252.93,
+          "end": 3253.51
+        },
+        {
+          "word": " to",
+          "start": 3253.51,
+          "end": 3253.67
+        },
+        {
+          "word": " stay",
+          "start": 3253.67,
+          "end": 3253.91
+        },
+        {
+          "word": " declaring",
+          "start": 3253.91,
+          "end": 3254.47
+        },
+        {
+          "word": " a",
+          "start": 3254.47,
+          "end": 3254.61
+        },
+        {
+          "word": " refugee",
+          "start": 3254.61,
+          "end": 3254.89
+        },
+        {
+          "word": " status.",
+          "start": 3254.89,
+          "end": 3255.33
+        }
+      ],
+      "sentence_count": 3,
+      "starts_with_hook": true,
+      "id": 218,
+      "hook_score": 70,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 50.0,
+      "sentiment_score": 40,
+      "question_density_score": 33.3,
+      "composite_score": 74.8,
+      "first_sentence": "How are they doing this? They're not actually endangered in their home country",
+      "word_count": 31,
+      "wpm": 186.0,
+      "rank": 7
+    },
+    {
+      "start": 4312.99,
+      "end": 4328.05,
+      "duration": 15.06,
+      "text": "Is that, no, you know, what are the, what do you think are the dietary habits that are making people in the Western world sick right now? Like, is it the dyes, is it the sugars, is it the carbs, what's getting people in them?",
+      "words": [
+        {
+          "word": " Is",
+          "start": 4312.99,
+          "end": 4313.23
+        },
+        {
+          "word": " that,",
+          "start": 4313.23,
+          "end": 4313.35
+        },
+        {
+          "word": " no,",
+          "start": 4313.49,
+          "end": 4313.57
+        },
+        {
+          "word": " you",
+          "start": 4313.71,
+          "end": 4313.73
+        },
+        {
+          "word": " know,",
+          "start": 4313.73,
+          "end": 4313.81
+        },
+        {
+          "word": " what",
+          "start": 4313.99,
+          "end": 4314.33
+        },
+        {
+          "word": " are",
+          "start": 4314.33,
+          "end": 4314.45
+        },
+        {
+          "word": " the,",
+          "start": 4314.45,
+          "end": 4314.69
+        },
+        {
+          "word": " what",
+          "start": 4314.95,
+          "end": 4315.47
+        },
+        {
+          "word": " do",
+          "start": 4315.47,
+          "end": 4315.59
+        },
+        {
+          "word": " you",
+          "start": 4315.59,
+          "end": 4315.71
+        },
+        {
+          "word": " think",
+          "start": 4315.71,
+          "end": 4315.91
+        },
+        {
+          "word": " are",
+          "start": 4315.91,
+          "end": 4316.25
+        },
+        {
+          "word": " the",
+          "start": 4316.25,
+          "end": 4316.63
+        },
+        {
+          "word": " dietary",
+          "start": 4316.63,
+          "end": 4317.65
+        },
+        {
+          "word": " habits",
+          "start": 4317.65,
+          "end": 4318.53
+        },
+        {
+          "word": " that",
+          "start": 4318.53,
+          "end": 4319.51
+        },
+        {
+          "word": " are",
+          "start": 4319.51,
+          "end": 4319.67
+        },
+        {
+          "word": " making",
+          "start": 4319.67,
+          "end": 4320.01
+        },
+        {
+          "word": " people",
+          "start": 4320.01,
+          "end": 4320.77
+        },
+        {
+          "word": " in",
+          "start": 4320.77,
+          "end": 4321.13
+        },
+        {
+          "word": " the",
+          "start": 4321.13,
+          "end": 4321.37
+        },
+        {
+          "word": " Western",
+          "start": 4321.37,
+          "end": 4321.69
+        },
+        {
+          "word": " world",
+          "start": 4321.69,
+          "end": 4321.99
+        },
+        {
+          "word": " sick",
+          "start": 4321.99,
+          "end": 4322.37
+        },
+        {
+          "word": " right",
+          "start": 4322.37,
+          "end": 4322.73
+        },
+        {
+          "word": " now?",
+          "start": 4322.73,
+          "end": 4322.97
+        },
+        {
+          "word": " Like,",
+          "start": 4323.23,
+          "end": 4323.25
+        },
+        {
+          "word": " is",
+          "start": 4323.35,
+          "end": 4323.55
+        },
+        {
+          "word": " it",
+          "start": 4323.55,
+          "end": 4323.65
+        },
+        {
+          "word": " the",
+          "start": 4323.65,
+          "end": 4323.79
+        },
+        {
+          "word": " dyes,",
+          "start": 4323.79,
+          "end": 4324.19
+        },
+        {
+          "word": " is",
+          "start": 4324.31,
+          "end": 4324.35
+        },
+        {
+          "word": " it",
+          "start": 4324.35,
+          "end": 4324.51
+        },
+        {
+          "word": " the",
+          "start": 4324.51,
+          "end": 4324.67
+        },
+        {
+          "word": " sugars,",
+          "start": 4324.67,
+          "end": 4325.01
+        },
+        {
+          "word": " is",
+          "start": 4325.01,
+          "end": 4325.35
+        },
+        {
+          "word": " it",
+          "start": 4325.35,
+          "end": 4325.57
+        },
+        {
+          "word": " the",
+          "start": 4325.57,
+          "end": 4325.81
+        },
+        {
+          "word": " carbs,",
+          "start": 4325.81,
+          "end": 4326.29
+        },
+        {
+          "word": " what's",
+          "start": 4326.29,
+          "end": 4327.09
+        },
+        {
+          "word": " getting",
+          "start": 4327.09,
+          "end": 4327.27
+        },
+        {
+          "word": " people",
+          "start": 4327.27,
+          "end": 4327.69
+        },
+        {
+          "word": " in",
+          "start": 4327.69,
+          "end": 4328.05
+        },
+        {
+          "word": " them?",
+          "start": 4328.05,
+          "end": 4328.05
+        }
+      ],
+      "sentence_count": 2,
+      "starts_with_hook": true,
+      "id": 387,
+      "hook_score": 43,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 30.0,
+      "sentiment_score": 40,
+      "question_density_score": 100.0,
+      "composite_score": 74.8,
+      "first_sentence": "Is that, no, you know, what are the, what do you think are the dietary habits that are making people",
+      "word_count": 45,
+      "wpm": 179.3,
+      "rank": 8
+    },
+    {
+      "start": 5081.85,
+      "end": 5104.79,
+      "duration": 22.94,
+      "text": "But how can that be good? They did a test of California wines and what was the number? It was like some preposterous number of California wines tested positive for glyphosate. Is there right? In the high 90s, I think, which is just nuts. Yeah, I don't know anything about glyphosate.",
+      "words": [
+        {
+          "word": " But",
+          "start": 5081.85,
+          "end": 5082.23
+        },
+        {
+          "word": " how",
+          "start": 5082.23,
+          "end": 5083.15
+        },
+        {
+          "word": " can",
+          "start": 5083.15,
+          "end": 5084.17
+        },
+        {
+          "word": " that",
+          "start": 5084.17,
+          "end": 5084.35
+        },
+        {
+          "word": " be",
+          "start": 5084.35,
+          "end": 5084.53
+        },
+        {
+          "word": " good?",
+          "start": 5084.53,
+          "end": 5084.85
+        },
+        {
+          "word": " They",
+          "start": 5087.12,
+          "end": 5087.43
+        },
+        {
+          "word": " did",
+          "start": 5087.43,
+          "end": 5088.05
+        },
+        {
+          "word": " a",
+          "start": 5088.05,
+          "end": 5088.19
+        },
+        {
+          "word": " test",
+          "start": 5088.19,
+          "end": 5088.49
+        },
+        {
+          "word": " of",
+          "start": 5088.49,
+          "end": 5088.83
+        },
+        {
+          "word": " California",
+          "start": 5088.83,
+          "end": 5089.91
+        },
+        {
+          "word": " wines",
+          "start": 5089.91,
+          "end": 5090.51
+        },
+        {
+          "word": " and",
+          "start": 5090.51,
+          "end": 5091.65
+        },
+        {
+          "word": " what",
+          "start": 5091.65,
+          "end": 5091.91
+        },
+        {
+          "word": " was",
+          "start": 5091.91,
+          "end": 5092.07
+        },
+        {
+          "word": " the",
+          "start": 5092.07,
+          "end": 5092.21
+        },
+        {
+          "word": " number?",
+          "start": 5092.21,
+          "end": 5092.63
+        },
+        {
+          "word": " It",
+          "start": 5093.23,
+          "end": 5093.33
+        },
+        {
+          "word": " was",
+          "start": 5093.33,
+          "end": 5093.45
+        },
+        {
+          "word": " like",
+          "start": 5093.45,
+          "end": 5093.71
+        },
+        {
+          "word": " some",
+          "start": 5093.71,
+          "end": 5094.21
+        },
+        {
+          "word": " preposterous",
+          "start": 5094.21,
+          "end": 5095.29
+        },
+        {
+          "word": " number",
+          "start": 5095.29,
+          "end": 5095.67
+        },
+        {
+          "word": " of",
+          "start": 5095.67,
+          "end": 5096.15
+        },
+        {
+          "word": " California",
+          "start": 5096.15,
+          "end": 5096.63
+        },
+        {
+          "word": " wines",
+          "start": 5096.63,
+          "end": 5097.11
+        },
+        {
+          "word": " tested",
+          "start": 5097.11,
+          "end": 5097.45
+        },
+        {
+          "word": " positive",
+          "start": 5097.45,
+          "end": 5097.97
+        },
+        {
+          "word": " for",
+          "start": 5097.97,
+          "end": 5098.11
+        },
+        {
+          "word": " glyphosate.",
+          "start": 5098.11,
+          "end": 5098.81
+        },
+        {
+          "word": " Is",
+          "start": 5099.09,
+          "end": 5099.21
+        },
+        {
+          "word": " there",
+          "start": 5099.21,
+          "end": 5099.31
+        },
+        {
+          "word": " right?",
+          "start": 5099.31,
+          "end": 5099.47
+        },
+        {
+          "word": " In",
+          "start": 5099.53,
+          "end": 5099.55
+        },
+        {
+          "word": " the",
+          "start": 5099.55,
+          "end": 5099.65
+        },
+        {
+          "word": " high",
+          "start": 5099.65,
+          "end": 5099.85
+        },
+        {
+          "word": " 90s,",
+          "start": 5099.85,
+          "end": 5100.47
+        },
+        {
+          "word": " I",
+          "start": 5100.51,
+          "end": 5100.57
+        },
+        {
+          "word": " think,",
+          "start": 5100.57,
+          "end": 5100.85
+        },
+        {
+          "word": " which",
+          "start": 5101.03,
+          "end": 5101.77
+        },
+        {
+          "word": " is",
+          "start": 5101.77,
+          "end": 5101.93
+        },
+        {
+          "word": " just",
+          "start": 5101.93,
+          "end": 5102.17
+        },
+        {
+          "word": " nuts.",
+          "start": 5102.17,
+          "end": 5102.61
+        },
+        {
+          "word": " Yeah,",
+          "start": 5103.2,
+          "end": 5103.45
+        },
+        {
+          "word": " I",
+          "start": 5103.57,
+          "end": 5103.57
+        },
+        {
+          "word": " don't",
+          "start": 5103.57,
+          "end": 5103.69
+        },
+        {
+          "word": " know",
+          "start": 5103.69,
+          "end": 5103.81
+        },
+        {
+          "word": " anything",
+          "start": 5103.81,
+          "end": 5104.07
+        },
+        {
+          "word": " about",
+          "start": 5104.07,
+          "end": 5104.29
+        },
+        {
+          "word": " glyphosate.",
+          "start": 5104.29,
+          "end": 5104.79
+        }
+      ],
+      "sentence_count": 6,
+      "starts_with_hook": true,
+      "id": 475,
+      "hook_score": 60,
+      "energy_score": 70,
+      "self_containment_score": 100,
+      "quotability_score": 55.0,
+      "sentiment_score": 40,
+      "question_density_score": 50.0,
+      "composite_score": 74.8,
+      "first_sentence": "But how can that be good? They did a test of California wines and what was the number? It was like s",
+      "word_count": 51,
+      "wpm": 133.4,
+      "rank": 9
+    },
+    {
+      "start": 1539.52,
+      "end": 1566.26,
+      "duration": 26.74,
+      "text": "no, I believe in the rule of one prime minister at a time so I thought like hell the win I didn't win we came very close so I've said listen I'll leave it to the prime minister to do the negotiating and I've said I'll support him anyway I can't even to my visit down here I'm sending him text messages to tell him what's going on to try and support his work because what we want, we both want what's best for Canada where are your elections now? when do you have the next elections?",
+      "words": [
+        {
+          "word": " no,",
+          "start": 1539.52,
+          "end": 1539.68
+        },
+        {
+          "word": " I",
+          "start": 1539.96,
+          "end": 1540.68
+        },
+        {
+          "word": " believe",
+          "start": 1540.68,
+          "end": 1541.04
+        },
+        {
+          "word": " in",
+          "start": 1541.04,
+          "end": 1541.18
+        },
+        {
+          "word": " the",
+          "start": 1541.18,
+          "end": 1541.24
+        },
+        {
+          "word": " rule",
+          "start": 1541.24,
+          "end": 1541.44
+        },
+        {
+          "word": " of",
+          "start": 1541.44,
+          "end": 1541.8
+        },
+        {
+          "word": " one",
+          "start": 1541.8,
+          "end": 1542.2
+        },
+        {
+          "word": " prime",
+          "start": 1542.2,
+          "end": 1542.48
+        },
+        {
+          "word": " minister",
+          "start": 1542.48,
+          "end": 1542.78
+        },
+        {
+          "word": " at",
+          "start": 1542.78,
+          "end": 1542.96
+        },
+        {
+          "word": " a",
+          "start": 1542.96,
+          "end": 1543.0
+        },
+        {
+          "word": " time",
+          "start": 1543.0,
+          "end": 1543.3
+        },
+        {
+          "word": " so",
+          "start": 1543.3,
+          "end": 1544.08
+        },
+        {
+          "word": " I",
+          "start": 1544.08,
+          "end": 1544.2
+        },
+        {
+          "word": " thought",
+          "start": 1544.2,
+          "end": 1544.36
+        },
+        {
+          "word": " like",
+          "start": 1544.36,
+          "end": 1544.56
+        },
+        {
+          "word": " hell",
+          "start": 1544.56,
+          "end": 1544.74
+        },
+        {
+          "word": " the",
+          "start": 1544.74,
+          "end": 1544.9
+        },
+        {
+          "word": " win",
+          "start": 1544.9,
+          "end": 1545.04
+        },
+        {
+          "word": " I",
+          "start": 1545.04,
+          "end": 1545.2
+        },
+        {
+          "word": " didn't",
+          "start": 1545.2,
+          "end": 1545.44
+        },
+        {
+          "word": " win",
+          "start": 1545.44,
+          "end": 1545.64
+        },
+        {
+          "word": " we",
+          "start": 1545.64,
+          "end": 1545.88
+        },
+        {
+          "word": " came",
+          "start": 1545.88,
+          "end": 1546.02
+        },
+        {
+          "word": " very",
+          "start": 1546.02,
+          "end": 1546.22
+        },
+        {
+          "word": " close",
+          "start": 1546.22,
+          "end": 1546.58
+        },
+        {
+          "word": " so",
+          "start": 1547.54,
+          "end": 1547.94
+        },
+        {
+          "word": " I've",
+          "start": 1547.94,
+          "end": 1548.34
+        },
+        {
+          "word": " said",
+          "start": 1548.34,
+          "end": 1548.48
+        },
+        {
+          "word": " listen",
+          "start": 1548.48,
+          "end": 1548.78
+        },
+        {
+          "word": " I'll",
+          "start": 1548.78,
+          "end": 1548.92
+        },
+        {
+          "word": " leave",
+          "start": 1548.92,
+          "end": 1549.04
+        },
+        {
+          "word": " it",
+          "start": 1549.04,
+          "end": 1549.14
+        },
+        {
+          "word": " to",
+          "start": 1549.14,
+          "end": 1549.22
+        },
+        {
+          "word": " the",
+          "start": 1549.22,
+          "end": 1549.32
+        },
+        {
+          "word": " prime",
+          "start": 1549.32,
+          "end": 1549.52
+        },
+        {
+          "word": " minister",
+          "start": 1549.52,
+          "end": 1549.9
+        },
+        {
+          "word": " to",
+          "start": 1549.9,
+          "end": 1550.54
+        },
+        {
+          "word": " do",
+          "start": 1550.54,
+          "end": 1550.68
+        },
+        {
+          "word": " the",
+          "start": 1550.68,
+          "end": 1550.78
+        },
+        {
+          "word": " negotiating",
+          "start": 1550.78,
+          "end": 1551.26
+        },
+        {
+          "word": " and",
+          "start": 1551.26,
+          "end": 1552.04
+        },
+        {
+          "word": " I've",
+          "start": 1552.04,
+          "end": 1552.54
+        },
+        {
+          "word": " said",
+          "start": 1552.54,
+          "end": 1552.7
+        },
+        {
+          "word": " I'll",
+          "start": 1552.7,
+          "end": 1552.86
+        },
+        {
+          "word": " support",
+          "start": 1552.86,
+          "end": 1553.18
+        },
+        {
+          "word": " him",
+          "start": 1553.18,
+          "end": 1553.32
+        },
+        {
+          "word": " anyway",
+          "start": 1553.32,
+          "end": 1553.5
+        },
+        {
+          "word": " I",
+          "start": 1553.5,
+          "end": 1553.74
+        },
+        {
+          "word": " can't",
+          "start": 1553.74,
+          "end": 1553.94
+        },
+        {
+          "word": " even",
+          "start": 1553.94,
+          "end": 1554.08
+        },
+        {
+          "word": " to",
+          "start": 1554.08,
+          "end": 1554.16
+        },
+        {
+          "word": " my",
+          "start": 1554.16,
+          "end": 1554.24
+        },
+        {
+          "word": " visit",
+          "start": 1554.24,
+          "end": 1554.44
+        },
+        {
+          "word": " down",
+          "start": 1554.44,
+          "end": 1554.68
+        },
+        {
+          "word": " here",
+          "start": 1554.68,
+          "end": 1554.86
+        },
+        {
+          "word": " I'm",
+          "start": 1554.86,
+          "end": 1555.08
+        },
+        {
+          "word": " sending",
+          "start": 1555.08,
+          "end": 1555.3
+        },
+        {
+          "word": " him",
+          "start": 1555.3,
+          "end": 1555.4
+        },
+        {
+          "word": " text",
+          "start": 1555.4,
+          "end": 1555.6
+        },
+        {
+          "word": " messages",
+          "start": 1555.6,
+          "end": 1556.04
+        },
+        {
+          "word": " to",
+          "start": 1556.04,
+          "end": 1556.4
+        },
+        {
+          "word": " tell",
+          "start": 1556.4,
+          "end": 1556.58
+        },
+        {
+          "word": " him",
+          "start": 1556.58,
+          "end": 1556.72
+        },
+        {
+          "word": " what's",
+          "start": 1556.72,
+          "end": 1556.96
+        },
+        {
+          "word": " going",
+          "start": 1556.96,
+          "end": 1557.1
+        },
+        {
+          "word": " on",
+          "start": 1557.1,
+          "end": 1557.48
+        },
+        {
+          "word": " to",
+          "start": 1557.48,
+          "end": 1557.64
+        },
+        {
+          "word": " try",
+          "start": 1557.64,
+          "end": 1557.82
+        },
+        {
+          "word": " and",
+          "start": 1557.82,
+          "end": 1557.94
+        },
+        {
+          "word": " support",
+          "start": 1557.94,
+          "end": 1558.3
+        },
+        {
+          "word": " his",
+          "start": 1558.3,
+          "end": 1558.98
+        },
+        {
+          "word": " work",
+          "start": 1558.98,
+          "end": 1559.34
+        },
+        {
+          "word": " because",
+          "start": 1559.34,
+          "end": 1560.06
+        },
+        {
+          "word": " what",
+          "start": 1560.06,
+          "end": 1560.3
+        },
+        {
+          "word": " we",
+          "start": 1560.3,
+          "end": 1560.4
+        },
+        {
+          "word": " want,",
+          "start": 1560.4,
+          "end": 1560.56
+        },
+        {
+          "word": " we",
+          "start": 1560.64,
+          "end": 1560.68
+        },
+        {
+          "word": " both",
+          "start": 1560.68,
+          "end": 1560.86
+        },
+        {
+          "word": " want",
+          "start": 1560.86,
+          "end": 1561.06
+        },
+        {
+          "word": " what's",
+          "start": 1561.06,
+          "end": 1561.26
+        },
+        {
+          "word": " best",
+          "start": 1561.26,
+          "end": 1561.46
+        },
+        {
+          "word": " for",
+          "start": 1561.46,
+          "end": 1561.76
+        },
+        {
+          "word": " Canada",
+          "start": 1561.76,
+          "end": 1562.08
+        },
+        {
+          "word": " where",
+          "start": 1563.24,
+          "end": 1563.72
+        },
+        {
+          "word": " are",
+          "start": 1563.72,
+          "end": 1563.9
+        },
+        {
+          "word": " your",
+          "start": 1563.9,
+          "end": 1564.08
+        },
+        {
+          "word": " elections",
+          "start": 1564.08,
+          "end": 1564.42
+        },
+        {
+          "word": " now?",
+          "start": 1564.42,
+          "end": 1564.74
+        },
+        {
+          "word": " when",
+          "start": 1564.92,
+          "end": 1564.98
+        },
+        {
+          "word": " do",
+          "start": 1564.98,
+          "end": 1565.08
+        },
+        {
+          "word": " you",
+          "start": 1565.08,
+          "end": 1565.14
+        },
+        {
+          "word": " have",
+          "start": 1565.14,
+          "end": 1565.28
+        },
+        {
+          "word": " the",
+          "start": 1565.28,
+          "end": 1565.56
+        },
+        {
+          "word": " next",
+          "start": 1565.56,
+          "end": 1565.7
+        },
+        {
+          "word": " elections?",
+          "start": 1565.7,
+          "end": 1566.26
+        }
+      ],
+      "sentence_count": 2,
+      "starts_with_hook": true,
+      "id": 120,
+      "hook_score": 43,
+      "energy_score": 80,
+      "self_containment_score": 100,
+      "quotability_score": 55.0,
+      "sentiment_score": 24,
+      "question_density_score": 100.0,
+      "composite_score": 74.6,
+      "first_sentence": "no, I believe in the rule of one prime minister at a time so I thought like hell the win I didn't wi",
+      "word_count": 97,
+      "wpm": 217.7,
+      "rank": 10
+    },
+    {
+      "start": 8312.01,
+      "end": 8328.63,
+      "duration": 16.62,
+      "text": "And who watches the Watchmen? In other words, we're constantly told we need to be... We need to be kind of guided by these people from ivory towers. But who are these angels anyway? They're just human beings like everyone else. So when you give them more power and more, you give them the power to impose their will on people, then that ultimately gets abused.",
+      "words": [
+        {
+          "word": " And",
+          "start": 8312.01,
+          "end": 8312.45
+        },
+        {
+          "word": " who",
+          "start": 8312.45,
+          "end": 8312.89
+        },
+        {
+          "word": " watches",
+          "start": 8312.89,
+          "end": 8313.21
+        },
+        {
+          "word": " the",
+          "start": 8313.21,
+          "end": 8313.37
+        },
+        {
+          "word": " Watchmen?",
+          "start": 8313.37,
+          "end": 8313.81
+        },
+        {
+          "word": " In",
+          "start": 8314.13,
+          "end": 8314.33
+        },
+        {
+          "word": " other",
+          "start": 8314.33,
+          "end": 8314.33
+        },
+        {
+          "word": " words,",
+          "start": 8314.33,
+          "end": 8314.57
+        },
+        {
+          "word": " we're",
+          "start": 8314.65,
+          "end": 8314.73
+        },
+        {
+          "word": " constantly",
+          "start": 8314.73,
+          "end": 8315.13
+        },
+        {
+          "word": " told",
+          "start": 8315.13,
+          "end": 8315.45
+        },
+        {
+          "word": " we",
+          "start": 8315.45,
+          "end": 8315.67
+        },
+        {
+          "word": " need",
+          "start": 8315.67,
+          "end": 8315.85
+        },
+        {
+          "word": " to",
+          "start": 8315.85,
+          "end": 8315.85
+        },
+        {
+          "word": " be...",
+          "start": 8315.85,
+          "end": 8316.21
+        },
+        {
+          "word": " We",
+          "start": 8316.21,
+          "end": 8316.41
+        },
+        {
+          "word": " need",
+          "start": 8316.41,
+          "end": 8316.49
+        },
+        {
+          "word": " to",
+          "start": 8316.49,
+          "end": 8316.59
+        },
+        {
+          "word": " be",
+          "start": 8316.59,
+          "end": 8316.69
+        },
+        {
+          "word": " kind",
+          "start": 8316.69,
+          "end": 8316.85
+        },
+        {
+          "word": " of",
+          "start": 8316.85,
+          "end": 8316.97
+        },
+        {
+          "word": " guided",
+          "start": 8316.97,
+          "end": 8317.29
+        },
+        {
+          "word": " by",
+          "start": 8317.29,
+          "end": 8317.59
+        },
+        {
+          "word": " these",
+          "start": 8317.59,
+          "end": 8317.87
+        },
+        {
+          "word": " people",
+          "start": 8317.87,
+          "end": 8318.15
+        },
+        {
+          "word": " from",
+          "start": 8318.15,
+          "end": 8318.37
+        },
+        {
+          "word": " ivory",
+          "start": 8318.37,
+          "end": 8318.61
+        },
+        {
+          "word": " towers.",
+          "start": 8318.61,
+          "end": 8319.05
+        },
+        {
+          "word": " But",
+          "start": 8319.21,
+          "end": 8319.29
+        },
+        {
+          "word": " who",
+          "start": 8319.29,
+          "end": 8319.43
+        },
+        {
+          "word": " are",
+          "start": 8319.43,
+          "end": 8319.57
+        },
+        {
+          "word": " these",
+          "start": 8319.57,
+          "end": 8319.81
+        },
+        {
+          "word": " angels",
+          "start": 8319.81,
+          "end": 8320.07
+        },
+        {
+          "word": " anyway?",
+          "start": 8320.07,
+          "end": 8320.53
+        },
+        {
+          "word": " They're",
+          "start": 8320.59,
+          "end": 8320.79
+        },
+        {
+          "word": " just",
+          "start": 8320.79,
+          "end": 8320.93
+        },
+        {
+          "word": " human",
+          "start": 8320.93,
+          "end": 8321.17
+        },
+        {
+          "word": " beings",
+          "start": 8321.17,
+          "end": 8321.43
+        },
+        {
+          "word": " like",
+          "start": 8321.43,
+          "end": 8321.77
+        },
+        {
+          "word": " everyone",
+          "start": 8321.77,
+          "end": 8322.13
+        },
+        {
+          "word": " else.",
+          "start": 8322.13,
+          "end": 8322.37
+        },
+        {
+          "word": " So",
+          "start": 8322.45,
+          "end": 8322.51
+        },
+        {
+          "word": " when",
+          "start": 8322.51,
+          "end": 8322.59
+        },
+        {
+          "word": " you",
+          "start": 8322.59,
+          "end": 8322.69
+        },
+        {
+          "word": " give",
+          "start": 8322.69,
+          "end": 8322.83
+        },
+        {
+          "word": " them",
+          "start": 8322.83,
+          "end": 8322.99
+        },
+        {
+          "word": " more",
+          "start": 8322.99,
+          "end": 8323.17
+        },
+        {
+          "word": " power",
+          "start": 8323.17,
+          "end": 8323.57
+        },
+        {
+          "word": " and",
+          "start": 8323.57,
+          "end": 8323.79
+        },
+        {
+          "word": " more,",
+          "start": 8323.79,
+          "end": 8323.99
+        },
+        {
+          "word": " you",
+          "start": 8324.33,
+          "end": 8324.53
+        },
+        {
+          "word": " give",
+          "start": 8324.53,
+          "end": 8324.67
+        },
+        {
+          "word": " them",
+          "start": 8324.67,
+          "end": 8324.83
+        },
+        {
+          "word": " the",
+          "start": 8324.83,
+          "end": 8324.95
+        },
+        {
+          "word": " power",
+          "start": 8324.95,
+          "end": 8325.17
+        },
+        {
+          "word": " to",
+          "start": 8325.17,
+          "end": 8325.39
+        },
+        {
+          "word": " impose",
+          "start": 8325.39,
+          "end": 8325.95
+        },
+        {
+          "word": " their",
+          "start": 8325.95,
+          "end": 8326.21
+        },
+        {
+          "word": " will",
+          "start": 8326.21,
+          "end": 8326.39
+        },
+        {
+          "word": " on",
+          "start": 8326.39,
+          "end": 8326.73
+        },
+        {
+          "word": " people,",
+          "start": 8326.73,
+          "end": 8327.15
+        },
+        {
+          "word": " then",
+          "start": 8327.15,
+          "end": 8327.41
+        },
+        {
+          "word": " that",
+          "start": 8327.41,
+          "end": 8327.55
+        },
+        {
+          "word": " ultimately",
+          "start": 8327.55,
+          "end": 8328.01
+        },
+        {
+          "word": " gets",
+          "start": 8328.01,
+          "end": 8328.23
+        },
+        {
+          "word": " abused.",
+          "start": 8328.23,
+          "end": 8328.63
+        }
+      ],
+      "sentence_count": 6,
+      "starts_with_hook": true,
+      "id": 844,
+      "hook_score": 60,
+      "energy_score": 80,
+      "self_containment_score": 100,
+      "quotability_score": 55.0,
+      "sentiment_score": 40,
+      "question_density_score": 33.3,
+      "composite_score": 74.6,
+      "first_sentence": "And who watches the Watchmen? In other words, we're constantly told we need to be",
+      "word_count": 66,
+      "wpm": 238.3,
+      "rank": 11
+    },
+    {
+      "start": 4130.86,
+      "end": 4142.44,
+      "duration": 11.58,
+      "text": "What's that? It is actually a super food and it is actually better for you than honey. Is that right? Yeah, it contains a bunch of polyphenols and a bunch of like healthy nutrients. That's right.",
+      "words": [
+        {
+          "word": " What's",
+          "start": 4130.86,
+          "end": 4131.22
+        },
+        {
+          "word": " that?",
+          "start": 4131.22,
+          "end": 4131.32
+        },
+        {
+          "word": " It",
+          "start": 4131.38,
+          "end": 4131.46
+        },
+        {
+          "word": " is",
+          "start": 4131.46,
+          "end": 4131.68
+        },
+        {
+          "word": " actually",
+          "start": 4131.68,
+          "end": 4132.12
+        },
+        {
+          "word": " a",
+          "start": 4132.12,
+          "end": 4132.26
+        },
+        {
+          "word": " super",
+          "start": 4132.26,
+          "end": 4132.64
+        },
+        {
+          "word": " food",
+          "start": 4132.64,
+          "end": 4132.92
+        },
+        {
+          "word": " and",
+          "start": 4132.92,
+          "end": 4133.36
+        },
+        {
+          "word": " it",
+          "start": 4133.36,
+          "end": 4133.52
+        },
+        {
+          "word": " is",
+          "start": 4133.52,
+          "end": 4133.78
+        },
+        {
+          "word": " actually",
+          "start": 4133.78,
+          "end": 4134.12
+        },
+        {
+          "word": " better",
+          "start": 4134.12,
+          "end": 4134.56
+        },
+        {
+          "word": " for",
+          "start": 4134.56,
+          "end": 4134.88
+        },
+        {
+          "word": " you",
+          "start": 4134.88,
+          "end": 4135.08
+        },
+        {
+          "word": " than",
+          "start": 4135.08,
+          "end": 4135.28
+        },
+        {
+          "word": " honey.",
+          "start": 4135.28,
+          "end": 4135.58
+        },
+        {
+          "word": " Is",
+          "start": 4136.46,
+          "end": 4136.58
+        },
+        {
+          "word": " that",
+          "start": 4136.58,
+          "end": 4136.66
+        },
+        {
+          "word": " right?",
+          "start": 4136.66,
+          "end": 4136.84
+        },
+        {
+          "word": " Yeah,",
+          "start": 4137.06,
+          "end": 4137.2
+        },
+        {
+          "word": " it",
+          "start": 4137.34,
+          "end": 4137.4
+        },
+        {
+          "word": " contains",
+          "start": 4137.4,
+          "end": 4137.72
+        },
+        {
+          "word": " a",
+          "start": 4137.72,
+          "end": 4137.9
+        },
+        {
+          "word": " bunch",
+          "start": 4137.9,
+          "end": 4138.08
+        },
+        {
+          "word": " of",
+          "start": 4138.08,
+          "end": 4138.24
+        },
+        {
+          "word": " polyphenols",
+          "start": 4138.24,
+          "end": 4139.18
+        },
+        {
+          "word": " and",
+          "start": 4139.18,
+          "end": 4139.48
+        },
+        {
+          "word": " a",
+          "start": 4139.48,
+          "end": 4139.7
+        },
+        {
+          "word": " bunch",
+          "start": 4139.7,
+          "end": 4139.9
+        },
+        {
+          "word": " of",
+          "start": 4139.9,
+          "end": 4140.22
+        },
+        {
+          "word": " like",
+          "start": 4140.22,
+          "end": 4140.36
+        },
+        {
+          "word": " healthy",
+          "start": 4140.36,
+          "end": 4140.76
+        },
+        {
+          "word": " nutrients.",
+          "start": 4140.76,
+          "end": 4141.36
+        },
+        {
+          "word": " That's",
+          "start": 4142.06,
+          "end": 4142.3
+        },
+        {
+          "word": " right.",
+          "start": 4142.3,
+          "end": 4142.44
+        }
+      ],
+      "sentence_count": 5,
+      "starts_with_hook": true,
+      "id": 360,
+      "hook_score": 70,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 42.0,
+      "sentiment_score": 40,
+      "question_density_score": 40.0,
+      "composite_score": 74.2,
+      "first_sentence": "What's that? It is actually a super food and it is actually better for you than honey",
+      "word_count": 36,
+      "wpm": 186.5,
+      "rank": 12
+    },
+    {
+      "start": 787.9,
+      "end": 800.22,
+      "duration": 12.32,
+      "text": "Who didn't give him a hug? Who didn't tell him about diet and exercise and changing your surroundings and your lifestyle and just do something? Right. To give you some hope and happiness. Like, seasonal depression? Really?",
+      "words": [
+        {
+          "word": " Who",
+          "start": 787.9,
+          "end": 788.14
+        },
+        {
+          "word": " didn't",
+          "start": 788.14,
+          "end": 788.32
+        },
+        {
+          "word": " give",
+          "start": 788.32,
+          "end": 788.48
+        },
+        {
+          "word": " him",
+          "start": 788.48,
+          "end": 788.64
+        },
+        {
+          "word": " a",
+          "start": 788.64,
+          "end": 788.74
+        },
+        {
+          "word": " hug?",
+          "start": 788.74,
+          "end": 789.0
+        },
+        {
+          "word": " Who",
+          "start": 789.38,
+          "end": 789.46
+        },
+        {
+          "word": " didn't",
+          "start": 789.46,
+          "end": 789.76
+        },
+        {
+          "word": " tell",
+          "start": 789.76,
+          "end": 790.06
+        },
+        {
+          "word": " him",
+          "start": 790.06,
+          "end": 790.18
+        },
+        {
+          "word": " about",
+          "start": 790.18,
+          "end": 790.42
+        },
+        {
+          "word": " diet",
+          "start": 790.42,
+          "end": 790.82
+        },
+        {
+          "word": " and",
+          "start": 790.82,
+          "end": 790.96
+        },
+        {
+          "word": " exercise",
+          "start": 790.96,
+          "end": 791.36
+        },
+        {
+          "word": " and",
+          "start": 791.36,
+          "end": 791.84
+        },
+        {
+          "word": " changing",
+          "start": 791.84,
+          "end": 792.58
+        },
+        {
+          "word": " your",
+          "start": 792.58,
+          "end": 792.92
+        },
+        {
+          "word": " surroundings",
+          "start": 792.92,
+          "end": 793.54
+        },
+        {
+          "word": " and",
+          "start": 793.54,
+          "end": 793.92
+        },
+        {
+          "word": " your",
+          "start": 793.92,
+          "end": 794.0
+        },
+        {
+          "word": " lifestyle",
+          "start": 794.0,
+          "end": 794.52
+        },
+        {
+          "word": " and",
+          "start": 794.52,
+          "end": 794.92
+        },
+        {
+          "word": " just",
+          "start": 794.92,
+          "end": 795.08
+        },
+        {
+          "word": " do",
+          "start": 795.08,
+          "end": 795.22
+        },
+        {
+          "word": " something?",
+          "start": 795.22,
+          "end": 795.68
+        },
+        {
+          "word": " Right.",
+          "start": 795.96,
+          "end": 796.18
+        },
+        {
+          "word": " To",
+          "start": 796.36,
+          "end": 796.42
+        },
+        {
+          "word": " give",
+          "start": 796.42,
+          "end": 796.56
+        },
+        {
+          "word": " you",
+          "start": 796.56,
+          "end": 796.68
+        },
+        {
+          "word": " some",
+          "start": 796.68,
+          "end": 796.84
+        },
+        {
+          "word": " hope",
+          "start": 796.84,
+          "end": 797.14
+        },
+        {
+          "word": " and",
+          "start": 797.14,
+          "end": 797.38
+        },
+        {
+          "word": " happiness.",
+          "start": 797.38,
+          "end": 797.84
+        },
+        {
+          "word": " Like,",
+          "start": 798.08,
+          "end": 798.16
+        },
+        {
+          "word": " seasonal",
+          "start": 798.52,
+          "end": 798.98
+        },
+        {
+          "word": " depression?",
+          "start": 798.98,
+          "end": 799.56
+        },
+        {
+          "word": " Really?",
+          "start": 799.92,
+          "end": 800.22
+        }
+      ],
+      "sentence_count": 6,
+      "starts_with_hook": true,
+      "id": 89,
+      "hook_score": 60,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 40.0,
+      "sentiment_score": 40,
+      "question_density_score": 66.7,
+      "composite_score": 74.1,
+      "first_sentence": "Who didn't give him a hug? Who didn't tell him about diet and exercise and changing your surrounding",
+      "word_count": 37,
+      "wpm": 180.2,
+      "rank": 13
+    },
+    {
+      "start": 1962.71,
+      "end": 1989.99,
+      "duration": 27.28,
+      "text": "yeah he's excellent he did a great job in Montreal you saw him there but I've been to many of us called bunch of his fights is that right? yeah he's excellent yeah he's my buddy is his trainer Crou Allen in Hamilton he's a for Hamilton steel steel town guy and anywhere we're hoping that he has a big win in Winnipeg so well you guys have one of the best gems in the world Tristar in Montreal is that right?",
+      "words": [
+        {
+          "word": " yeah",
+          "start": 1962.71,
+          "end": 1962.83
+        },
+        {
+          "word": " he's",
+          "start": 1962.83,
+          "end": 1963.03
+        },
+        {
+          "word": " excellent",
+          "start": 1963.03,
+          "end": 1963.39
+        },
+        {
+          "word": " he",
+          "start": 1963.39,
+          "end": 1963.91
+        },
+        {
+          "word": " did",
+          "start": 1963.91,
+          "end": 1964.05
+        },
+        {
+          "word": " a",
+          "start": 1964.05,
+          "end": 1964.11
+        },
+        {
+          "word": " great",
+          "start": 1964.11,
+          "end": 1964.27
+        },
+        {
+          "word": " job",
+          "start": 1964.27,
+          "end": 1964.53
+        },
+        {
+          "word": " in",
+          "start": 1964.53,
+          "end": 1964.73
+        },
+        {
+          "word": " Montreal",
+          "start": 1964.73,
+          "end": 1965.01
+        },
+        {
+          "word": " you",
+          "start": 1965.01,
+          "end": 1965.83
+        },
+        {
+          "word": " saw",
+          "start": 1965.83,
+          "end": 1966.25
+        },
+        {
+          "word": " him",
+          "start": 1966.25,
+          "end": 1966.43
+        },
+        {
+          "word": " there",
+          "start": 1966.43,
+          "end": 1966.61
+        },
+        {
+          "word": " but",
+          "start": 1966.61,
+          "end": 1967.05
+        },
+        {
+          "word": " I've",
+          "start": 1967.05,
+          "end": 1967.77
+        },
+        {
+          "word": " been",
+          "start": 1967.77,
+          "end": 1968.15
+        },
+        {
+          "word": " to",
+          "start": 1968.15,
+          "end": 1968.51
+        },
+        {
+          "word": " many",
+          "start": 1968.51,
+          "end": 1968.81
+        },
+        {
+          "word": " of",
+          "start": 1968.81,
+          "end": 1968.95
+        },
+        {
+          "word": " us",
+          "start": 1968.95,
+          "end": 1969.07
+        },
+        {
+          "word": " called",
+          "start": 1969.07,
+          "end": 1969.51
+        },
+        {
+          "word": " bunch",
+          "start": 1969.51,
+          "end": 1970.05
+        },
+        {
+          "word": " of",
+          "start": 1970.05,
+          "end": 1970.15
+        },
+        {
+          "word": " his",
+          "start": 1970.15,
+          "end": 1970.25
+        },
+        {
+          "word": " fights",
+          "start": 1970.25,
+          "end": 1970.53
+        },
+        {
+          "word": " is",
+          "start": 1970.53,
+          "end": 1970.75
+        },
+        {
+          "word": " that",
+          "start": 1970.75,
+          "end": 1970.89
+        },
+        {
+          "word": " right?",
+          "start": 1970.89,
+          "end": 1971.23
+        },
+        {
+          "word": " yeah",
+          "start": 1971.23,
+          "end": 1971.49
+        },
+        {
+          "word": " he's",
+          "start": 1971.49,
+          "end": 1971.85
+        },
+        {
+          "word": " excellent",
+          "start": 1971.85,
+          "end": 1972.13
+        },
+        {
+          "word": " yeah",
+          "start": 1972.13,
+          "end": 1972.31
+        },
+        {
+          "word": " he's",
+          "start": 1972.31,
+          "end": 1972.69
+        },
+        {
+          "word": " my",
+          "start": 1972.69,
+          "end": 1973.07
+        },
+        {
+          "word": " buddy",
+          "start": 1973.07,
+          "end": 1973.35
+        },
+        {
+          "word": " is",
+          "start": 1973.35,
+          "end": 1973.53
+        },
+        {
+          "word": " his",
+          "start": 1973.53,
+          "end": 1973.63
+        },
+        {
+          "word": " trainer",
+          "start": 1973.63,
+          "end": 1974.01
+        },
+        {
+          "word": " Crou",
+          "start": 1974.01,
+          "end": 1975.11
+        },
+        {
+          "word": " Allen",
+          "start": 1975.11,
+          "end": 1975.43
+        },
+        {
+          "word": " in",
+          "start": 1977.55,
+          "end": 1978.11
+        },
+        {
+          "word": " Hamilton",
+          "start": 1978.11,
+          "end": 1978.67
+        },
+        {
+          "word": " he's",
+          "start": 1978.67,
+          "end": 1979.19
+        },
+        {
+          "word": " a",
+          "start": 1979.19,
+          "end": 1979.31
+        },
+        {
+          "word": " for",
+          "start": 1979.31,
+          "end": 1979.47
+        },
+        {
+          "word": " Hamilton",
+          "start": 1979.47,
+          "end": 1979.99
+        },
+        {
+          "word": " steel",
+          "start": 1979.99,
+          "end": 1980.43
+        },
+        {
+          "word": " steel",
+          "start": 1981.01,
+          "end": 1981.29
+        },
+        {
+          "word": " town",
+          "start": 1981.29,
+          "end": 1981.67
+        },
+        {
+          "word": " guy",
+          "start": 1981.67,
+          "end": 1981.95
+        },
+        {
+          "word": " and",
+          "start": 1981.95,
+          "end": 1982.39
+        },
+        {
+          "word": " anywhere",
+          "start": 1982.39,
+          "end": 1983.25
+        },
+        {
+          "word": " we're",
+          "start": 1983.25,
+          "end": 1983.41
+        },
+        {
+          "word": " hoping",
+          "start": 1983.41,
+          "end": 1983.59
+        },
+        {
+          "word": " that",
+          "start": 1983.59,
+          "end": 1983.73
+        },
+        {
+          "word": " he",
+          "start": 1983.73,
+          "end": 1983.83
+        },
+        {
+          "word": " has",
+          "start": 1983.83,
+          "end": 1984.01
+        },
+        {
+          "word": " a",
+          "start": 1984.01,
+          "end": 1984.13
+        },
+        {
+          "word": " big",
+          "start": 1984.13,
+          "end": 1984.27
+        },
+        {
+          "word": " win",
+          "start": 1984.27,
+          "end": 1984.47
+        },
+        {
+          "word": " in",
+          "start": 1984.47,
+          "end": 1984.61
+        },
+        {
+          "word": " Winnipeg",
+          "start": 1984.61,
+          "end": 1985.13
+        },
+        {
+          "word": " so",
+          "start": 1985.13,
+          "end": 1985.93
+        },
+        {
+          "word": " well",
+          "start": 1985.93,
+          "end": 1986.23
+        },
+        {
+          "word": " you",
+          "start": 1986.23,
+          "end": 1986.33
+        },
+        {
+          "word": " guys",
+          "start": 1986.33,
+          "end": 1986.49
+        },
+        {
+          "word": " have",
+          "start": 1986.49,
+          "end": 1986.65
+        },
+        {
+          "word": " one",
+          "start": 1986.65,
+          "end": 1986.95
+        },
+        {
+          "word": " of",
+          "start": 1986.95,
+          "end": 1987.05
+        },
+        {
+          "word": " the",
+          "start": 1987.05,
+          "end": 1987.15
+        },
+        {
+          "word": " best",
+          "start": 1987.15,
+          "end": 1987.41
+        },
+        {
+          "word": " gems",
+          "start": 1987.41,
+          "end": 1987.53
+        },
+        {
+          "word": " in",
+          "start": 1987.53,
+          "end": 1987.73
+        },
+        {
+          "word": " the",
+          "start": 1987.73,
+          "end": 1987.79
+        },
+        {
+          "word": " world",
+          "start": 1987.79,
+          "end": 1988.01
+        },
+        {
+          "word": " Tristar",
+          "start": 1988.01,
+          "end": 1988.67
+        },
+        {
+          "word": " in",
+          "start": 1988.67,
+          "end": 1988.99
+        },
+        {
+          "word": " Montreal",
+          "start": 1988.99,
+          "end": 1989.23
+        },
+        {
+          "word": " is",
+          "start": 1989.23,
+          "end": 1989.69
+        },
+        {
+          "word": " that",
+          "start": 1989.69,
+          "end": 1989.77
+        },
+        {
+          "word": " right?",
+          "start": 1989.77,
+          "end": 1989.99
+        }
+      ],
+      "sentence_count": 2,
+      "starts_with_hook": true,
+      "id": 124,
+      "hook_score": 35,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 30.0,
+      "sentiment_score": 48,
+      "question_density_score": 100.0,
+      "composite_score": 73.9,
+      "first_sentence": "yeah he's excellent he did a great job in Montreal you saw him there but I've been to many of us cal",
+      "word_count": 82,
+      "wpm": 180.4,
+      "rank": 14
+    },
+    {
+      "start": 3326.05,
+      "end": 3341.55,
+      "duration": 15.5,
+      "text": "And how do you do that? Well, when their work permit and their visitor visa runs out, then we have to encourage them to head back lawfully. Right. But you don't want to do it, I style. No. Now I don't think we need to do that.",
+      "words": [
+        {
+          "word": " And",
+          "start": 3326.05,
+          "end": 3326.35
+        },
+        {
+          "word": " how",
+          "start": 3326.35,
+          "end": 3326.51
+        },
+        {
+          "word": " do",
+          "start": 3326.51,
+          "end": 3326.89
+        },
+        {
+          "word": " you",
+          "start": 3326.89,
+          "end": 3326.97
+        },
+        {
+          "word": " do",
+          "start": 3326.97,
+          "end": 3327.09
+        },
+        {
+          "word": " that?",
+          "start": 3327.09,
+          "end": 3327.33
+        },
+        {
+          "word": " Well,",
+          "start": 3328.35,
+          "end": 3328.53
+        },
+        {
+          "word": " when",
+          "start": 3328.55,
+          "end": 3328.69
+        },
+        {
+          "word": " their",
+          "start": 3328.69,
+          "end": 3328.79
+        },
+        {
+          "word": " work",
+          "start": 3328.79,
+          "end": 3329.01
+        },
+        {
+          "word": " permit",
+          "start": 3329.01,
+          "end": 3329.27
+        },
+        {
+          "word": " and",
+          "start": 3329.27,
+          "end": 3329.53
+        },
+        {
+          "word": " their",
+          "start": 3329.53,
+          "end": 3329.79
+        },
+        {
+          "word": " visitor",
+          "start": 3329.79,
+          "end": 3330.15
+        },
+        {
+          "word": " visa",
+          "start": 3330.15,
+          "end": 3330.39
+        },
+        {
+          "word": " runs",
+          "start": 3330.39,
+          "end": 3330.65
+        },
+        {
+          "word": " out,",
+          "start": 3330.65,
+          "end": 3330.91
+        },
+        {
+          "word": " then",
+          "start": 3330.91,
+          "end": 3331.09
+        },
+        {
+          "word": " we",
+          "start": 3331.09,
+          "end": 3331.25
+        },
+        {
+          "word": " have",
+          "start": 3331.25,
+          "end": 3331.37
+        },
+        {
+          "word": " to",
+          "start": 3331.37,
+          "end": 3331.61
+        },
+        {
+          "word": " encourage",
+          "start": 3331.61,
+          "end": 3332.65
+        },
+        {
+          "word": " them",
+          "start": 3332.65,
+          "end": 3332.87
+        },
+        {
+          "word": " to",
+          "start": 3332.87,
+          "end": 3333.05
+        },
+        {
+          "word": " head",
+          "start": 3333.05,
+          "end": 3333.57
+        },
+        {
+          "word": " back",
+          "start": 3333.57,
+          "end": 3334.01
+        },
+        {
+          "word": " lawfully.",
+          "start": 3334.01,
+          "end": 3335.55
+        },
+        {
+          "word": " Right.",
+          "start": 3336.69,
+          "end": 3336.93
+        },
+        {
+          "word": " But",
+          "start": 3337.47,
+          "end": 3337.69
+        },
+        {
+          "word": " you",
+          "start": 3337.69,
+          "end": 3338.19
+        },
+        {
+          "word": " don't",
+          "start": 3338.19,
+          "end": 3338.29
+        },
+        {
+          "word": " want",
+          "start": 3338.29,
+          "end": 3338.43
+        },
+        {
+          "word": " to",
+          "start": 3338.43,
+          "end": 3338.51
+        },
+        {
+          "word": " do",
+          "start": 3338.51,
+          "end": 3338.67
+        },
+        {
+          "word": " it,",
+          "start": 3338.67,
+          "end": 3338.87
+        },
+        {
+          "word": " I",
+          "start": 3338.97,
+          "end": 3339.13
+        },
+        {
+          "word": " style.",
+          "start": 3339.13,
+          "end": 3339.51
+        },
+        {
+          "word": " No.",
+          "start": 3339.67,
+          "end": 3339.79
+        },
+        {
+          "word": " Now",
+          "start": 3340.23,
+          "end": 3340.47
+        },
+        {
+          "word": " I",
+          "start": 3340.47,
+          "end": 3340.53
+        },
+        {
+          "word": " don't",
+          "start": 3340.53,
+          "end": 3340.61
+        },
+        {
+          "word": " think",
+          "start": 3340.61,
+          "end": 3340.75
+        },
+        {
+          "word": " we",
+          "start": 3340.75,
+          "end": 3340.87
+        },
+        {
+          "word": " need",
+          "start": 3340.87,
+          "end": 3341.03
+        },
+        {
+          "word": " to",
+          "start": 3341.03,
+          "end": 3341.15
+        },
+        {
+          "word": " do",
+          "start": 3341.15,
+          "end": 3341.31
+        },
+        {
+          "word": " that.",
+          "start": 3341.31,
+          "end": 3341.55
+        }
+      ],
+      "sentence_count": 6,
+      "starts_with_hook": true,
+      "id": 239,
+      "hook_score": 60,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 45.0,
+      "sentiment_score": 40,
+      "question_density_score": 16.7,
+      "composite_score": 72.7,
+      "first_sentence": "And how do you do that? Well, when their work permit and their visitor visa runs out, then we have t",
+      "word_count": 47,
+      "wpm": 181.9,
+      "rank": 15
+    },
+    {
+      "start": 6758.63,
+      "end": 6770.59,
+      "duration": 11.96,
+      "text": "How do you describe it? How do you describe... So I'm not knowledgeable in this area, but the way he almost looks like he has a Philly Shell. Is that a Philly Shell, what he does, what's one of them?",
+      "words": [
+        {
+          "word": " How",
+          "start": 6758.63,
+          "end": 6758.73
+        },
+        {
+          "word": " do",
+          "start": 6758.73,
+          "end": 6758.81
+        },
+        {
+          "word": " you",
+          "start": 6758.81,
+          "end": 6758.89
+        },
+        {
+          "word": " describe",
+          "start": 6758.89,
+          "end": 6759.27
+        },
+        {
+          "word": " it?",
+          "start": 6759.27,
+          "end": 6759.51
+        },
+        {
+          "word": " How",
+          "start": 6759.63,
+          "end": 6759.77
+        },
+        {
+          "word": " do",
+          "start": 6759.77,
+          "end": 6759.87
+        },
+        {
+          "word": " you",
+          "start": 6759.87,
+          "end": 6759.95
+        },
+        {
+          "word": " describe...",
+          "start": 6759.95,
+          "end": 6762.07
+        },
+        {
+          "word": " So",
+          "start": 6762.69,
+          "end": 6763.05
+        },
+        {
+          "word": " I'm",
+          "start": 6763.05,
+          "end": 6763.41
+        },
+        {
+          "word": " not",
+          "start": 6763.41,
+          "end": 6763.49
+        },
+        {
+          "word": " knowledgeable",
+          "start": 6763.49,
+          "end": 6764.31
+        },
+        {
+          "word": " in",
+          "start": 6764.31,
+          "end": 6764.59
+        },
+        {
+          "word": " this",
+          "start": 6764.59,
+          "end": 6764.75
+        },
+        {
+          "word": " area,",
+          "start": 6764.75,
+          "end": 6764.95
+        },
+        {
+          "word": " but",
+          "start": 6765.07,
+          "end": 6765.09
+        },
+        {
+          "word": " the",
+          "start": 6765.09,
+          "end": 6765.85
+        },
+        {
+          "word": " way",
+          "start": 6765.85,
+          "end": 6766.01
+        },
+        {
+          "word": " he",
+          "start": 6766.01,
+          "end": 6766.25
+        },
+        {
+          "word": " almost",
+          "start": 6766.25,
+          "end": 6766.73
+        },
+        {
+          "word": " looks",
+          "start": 6766.73,
+          "end": 6766.93
+        },
+        {
+          "word": " like",
+          "start": 6766.93,
+          "end": 6767.07
+        },
+        {
+          "word": " he",
+          "start": 6767.07,
+          "end": 6767.17
+        },
+        {
+          "word": " has",
+          "start": 6767.17,
+          "end": 6767.23
+        },
+        {
+          "word": " a",
+          "start": 6767.23,
+          "end": 6767.33
+        },
+        {
+          "word": " Philly",
+          "start": 6767.33,
+          "end": 6767.61
+        },
+        {
+          "word": " Shell.",
+          "start": 6767.61,
+          "end": 6767.93
+        },
+        {
+          "word": " Is",
+          "start": 6768.33,
+          "end": 6768.69
+        },
+        {
+          "word": " that",
+          "start": 6768.69,
+          "end": 6768.79
+        },
+        {
+          "word": " a",
+          "start": 6768.79,
+          "end": 6768.93
+        },
+        {
+          "word": " Philly",
+          "start": 6768.93,
+          "end": 6769.09
+        },
+        {
+          "word": " Shell,",
+          "start": 6769.09,
+          "end": 6769.33
+        },
+        {
+          "word": " what",
+          "start": 6769.45,
+          "end": 6769.51
+        },
+        {
+          "word": " he",
+          "start": 6769.51,
+          "end": 6769.61
+        },
+        {
+          "word": " does,",
+          "start": 6769.61,
+          "end": 6769.79
+        },
+        {
+          "word": " what's",
+          "start": 6770.15,
+          "end": 6770.15
+        },
+        {
+          "word": " one",
+          "start": 6770.15,
+          "end": 6770.23
+        },
+        {
+          "word": " of",
+          "start": 6770.23,
+          "end": 6770.39
+        },
+        {
+          "word": " them?",
+          "start": 6770.39,
+          "end": 6770.59
+        }
+      ],
+      "sentence_count": 4,
+      "starts_with_hook": true,
+      "id": 659,
+      "hook_score": 60,
+      "energy_score": 80,
+      "self_containment_score": 100,
+      "quotability_score": 52.5,
+      "sentiment_score": 40,
+      "question_density_score": 50.0,
+      "composite_score": 72.6,
+      "first_sentence": "How do you describe it? How do you describe",
+      "word_count": 40,
+      "wpm": 200.7,
+      "rank": 16
+    },
+    {
+      "start": 3172.85,
+      "end": 3184.51,
+      "duration": 11.66,
+      "text": "How would you go about implementing this? You got to cut bureaucracy, consultants, which consumed, by the way, $26 billion of spending. How big is your debt in Canada? 1 .3 ish trillion.",
+      "words": [
+        {
+          "word": " How",
+          "start": 3172.85,
+          "end": 3172.95
+        },
+        {
+          "word": " would",
+          "start": 3172.95,
+          "end": 3173.11
+        },
+        {
+          "word": " you",
+          "start": 3173.11,
+          "end": 3173.33
+        },
+        {
+          "word": " go",
+          "start": 3173.33,
+          "end": 3173.53
+        },
+        {
+          "word": " about",
+          "start": 3173.53,
+          "end": 3173.75
+        },
+        {
+          "word": " implementing",
+          "start": 3173.75,
+          "end": 3174.23
+        },
+        {
+          "word": " this?",
+          "start": 3174.23,
+          "end": 3174.53
+        },
+        {
+          "word": " You",
+          "start": 3174.83,
+          "end": 3174.93
+        },
+        {
+          "word": " got",
+          "start": 3174.93,
+          "end": 3175.05
+        },
+        {
+          "word": " to",
+          "start": 3175.05,
+          "end": 3175.15
+        },
+        {
+          "word": " cut",
+          "start": 3175.15,
+          "end": 3175.29
+        },
+        {
+          "word": " bureaucracy,",
+          "start": 3175.29,
+          "end": 3175.89
+        },
+        {
+          "word": " consultants,",
+          "start": 3176.65,
+          "end": 3177.27
+        },
+        {
+          "word": " which",
+          "start": 3177.55,
+          "end": 3178.37
+        },
+        {
+          "word": " consumed,",
+          "start": 3178.37,
+          "end": 3178.77
+        },
+        {
+          "word": " by",
+          "start": 3178.79,
+          "end": 3178.99
+        },
+        {
+          "word": " the",
+          "start": 3178.99,
+          "end": 3179.07
+        },
+        {
+          "word": " way,",
+          "start": 3179.07,
+          "end": 3179.17
+        },
+        {
+          "word": " $26",
+          "start": 3179.23,
+          "end": 3179.67
+        },
+        {
+          "word": " billion",
+          "start": 3179.67,
+          "end": 3180.01
+        },
+        {
+          "word": " of",
+          "start": 3180.01,
+          "end": 3180.57
+        },
+        {
+          "word": " spending.",
+          "start": 3180.57,
+          "end": 3180.89
+        },
+        {
+          "word": " How",
+          "start": 3181.03,
+          "end": 3181.15
+        },
+        {
+          "word": " big",
+          "start": 3181.15,
+          "end": 3181.27
+        },
+        {
+          "word": " is",
+          "start": 3181.27,
+          "end": 3181.43
+        },
+        {
+          "word": " your",
+          "start": 3181.43,
+          "end": 3181.55
+        },
+        {
+          "word": " debt",
+          "start": 3181.55,
+          "end": 3181.77
+        },
+        {
+          "word": " in",
+          "start": 3181.77,
+          "end": 3182.01
+        },
+        {
+          "word": " Canada?",
+          "start": 3182.01,
+          "end": 3182.41
+        },
+        {
+          "word": " 1",
+          "start": 3182.67,
+          "end": 3183.01
+        },
+        {
+          "word": ".3",
+          "start": 3183.01,
+          "end": 3183.89
+        },
+        {
+          "word": " ish",
+          "start": 3183.89,
+          "end": 3184.19
+        },
+        {
+          "word": " trillion.",
+          "start": 3184.19,
+          "end": 3184.51
+        }
+      ],
+      "sentence_count": 4,
+      "starts_with_hook": true,
+      "id": 206,
+      "hook_score": 60,
+      "energy_score": 90,
+      "self_containment_score": 100,
+      "quotability_score": 48.0,
+      "sentiment_score": 40,
+      "question_density_score": 40.0,
+      "composite_score": 72.4,
+      "first_sentence": "How would you go about implementing this? You got to cut bureaucracy, consultants, which consumed, b",
+      "word_count": 33,
+      "wpm": 169.8,
+      "rank": 17
+    },
+    {
+      "start": 4049.3,
+      "end": 4066.0,
+      "duration": 16.7,
+      "text": "Nobody who was there thought this was a moment, like we'd thought nothing of it. We dumped the whole thing, my staff unbeknownst to me was recording my whole walk. We dumped this 50 minute video on the internet and no one noticed it. And like three weeks later, my phone blows up and people say, hey, how about that apple? What are they talking about?",
+      "words": [
+        {
+          "word": " Nobody",
+          "start": 4049.3,
+          "end": 4049.66
+        },
+        {
+          "word": " who",
+          "start": 4049.66,
+          "end": 4049.86
+        },
+        {
+          "word": " was",
+          "start": 4049.86,
+          "end": 4049.96
+        },
+        {
+          "word": " there",
+          "start": 4049.96,
+          "end": 4050.14
+        },
+        {
+          "word": " thought",
+          "start": 4050.14,
+          "end": 4050.42
+        },
+        {
+          "word": " this",
+          "start": 4050.42,
+          "end": 4050.58
+        },
+        {
+          "word": " was",
+          "start": 4050.58,
+          "end": 4050.74
+        },
+        {
+          "word": " a",
+          "start": 4050.74,
+          "end": 4050.86
+        },
+        {
+          "word": " moment,",
+          "start": 4050.86,
+          "end": 4051.2
+        },
+        {
+          "word": " like",
+          "start": 4051.42,
+          "end": 4051.52
+        },
+        {
+          "word": " we'd",
+          "start": 4051.52,
+          "end": 4051.7
+        },
+        {
+          "word": " thought",
+          "start": 4051.7,
+          "end": 4051.84
+        },
+        {
+          "word": " nothing",
+          "start": 4051.84,
+          "end": 4052.26
+        },
+        {
+          "word": " of",
+          "start": 4052.26,
+          "end": 4052.5
+        },
+        {
+          "word": " it.",
+          "start": 4052.5,
+          "end": 4052.68
+        },
+        {
+          "word": " We",
+          "start": 4053.0,
+          "end": 4053.08
+        },
+        {
+          "word": " dumped",
+          "start": 4053.08,
+          "end": 4053.32
+        },
+        {
+          "word": " the",
+          "start": 4053.32,
+          "end": 4053.56
+        },
+        {
+          "word": " whole",
+          "start": 4053.56,
+          "end": 4053.74
+        },
+        {
+          "word": " thing,",
+          "start": 4053.74,
+          "end": 4054.04
+        },
+        {
+          "word": " my",
+          "start": 4054.22,
+          "end": 4054.28
+        },
+        {
+          "word": " staff",
+          "start": 4054.28,
+          "end": 4054.84
+        },
+        {
+          "word": " unbeknownst",
+          "start": 4054.84,
+          "end": 4055.44
+        },
+        {
+          "word": " to",
+          "start": 4055.44,
+          "end": 4055.52
+        },
+        {
+          "word": " me",
+          "start": 4055.52,
+          "end": 4055.6
+        },
+        {
+          "word": " was",
+          "start": 4055.6,
+          "end": 4055.76
+        },
+        {
+          "word": " recording",
+          "start": 4055.76,
+          "end": 4056.1
+        },
+        {
+          "word": " my",
+          "start": 4056.1,
+          "end": 4056.36
+        },
+        {
+          "word": " whole",
+          "start": 4056.36,
+          "end": 4056.56
+        },
+        {
+          "word": " walk.",
+          "start": 4056.56,
+          "end": 4056.84
+        },
+        {
+          "word": " We",
+          "start": 4056.84,
+          "end": 4057.18
+        },
+        {
+          "word": " dumped",
+          "start": 4057.18,
+          "end": 4057.32
+        },
+        {
+          "word": " this",
+          "start": 4057.32,
+          "end": 4057.56
+        },
+        {
+          "word": " 50",
+          "start": 4057.56,
+          "end": 4057.9
+        },
+        {
+          "word": " minute",
+          "start": 4057.9,
+          "end": 4058.1
+        },
+        {
+          "word": " video",
+          "start": 4058.1,
+          "end": 4058.42
+        },
+        {
+          "word": " on",
+          "start": 4058.42,
+          "end": 4058.56
+        },
+        {
+          "word": " the",
+          "start": 4058.56,
+          "end": 4058.64
+        },
+        {
+          "word": " internet",
+          "start": 4058.64,
+          "end": 4058.84
+        },
+        {
+          "word": " and",
+          "start": 4058.84,
+          "end": 4059.06
+        },
+        {
+          "word": " no",
+          "start": 4059.06,
+          "end": 4059.14
+        },
+        {
+          "word": " one",
+          "start": 4059.14,
+          "end": 4059.26
+        },
+        {
+          "word": " noticed",
+          "start": 4059.26,
+          "end": 4059.54
+        },
+        {
+          "word": " it.",
+          "start": 4059.54,
+          "end": 4059.94
+        },
+        {
+          "word": " And",
+          "start": 4060.06,
+          "end": 4060.34
+        },
+        {
+          "word": " like",
+          "start": 4060.34,
+          "end": 4060.44
+        },
+        {
+          "word": " three",
+          "start": 4060.44,
+          "end": 4060.72
+        },
+        {
+          "word": " weeks",
+          "start": 4060.72,
+          "end": 4060.92
+        },
+        {
+          "word": " later,",
+          "start": 4060.92,
+          "end": 4061.32
+        },
+        {
+          "word": " my",
+          "start": 4061.42,
+          "end": 4062.12
+        },
+        {
+          "word": " phone",
+          "start": 4062.12,
+          "end": 4062.36
+        },
+        {
+          "word": " blows",
+          "start": 4062.36,
+          "end": 4062.54
+        },
+        {
+          "word": " up",
+          "start": 4062.54,
+          "end": 4062.82
+        },
+        {
+          "word": " and",
+          "start": 4062.82,
+          "end": 4062.92
+        },
+        {
+          "word": " people",
+          "start": 4062.92,
+          "end": 4063.12
+        },
+        {
+          "word": " say,",
+          "start": 4063.12,
+          "end": 4063.32
+        },
+        {
+          "word": " hey,",
+          "start": 4063.38,
+          "end": 4063.6
+        },
+        {
+          "word": " how",
+          "start": 4063.8,
+          "end": 4063.88
+        },
+        {
+          "word": " about",
+          "start": 4063.88,
+          "end": 4063.98
+        },
+        {
+          "word": " that",
+          "start": 4063.98,
+          "end": 4064.18
+        },
+        {
+          "word": " apple?",
+          "start": 4064.18,
+          "end": 4064.46
+        },
+        {
+          "word": " What",
+          "start": 4064.62,
+          "end": 4064.86
+        },
+        {
+          "word": " are",
+          "start": 4064.86,
+          "end": 4064.94
+        },
+        {
+          "word": " they",
+          "start": 4064.94,
+          "end": 4065.04
+        },
+        {
+          "word": " talking",
+          "start": 4065.04,
+          "end": 4065.7
+        },
+        {
+          "word": " about?",
+          "start": 4065.7,
+          "end": 4066.0
+        }
+      ],
+      "sentence_count": 5,
+      "starts_with_hook": true,
+      "id": 338,
+      "hook_score": 50,
+      "energy_score": 80,
+      "self_containment_score": 100,
+      "quotability_score": 54.0,
+      "sentiment_score": 40,
+      "question_density_score": 40.0,
+      "composite_score": 72.3,
+      "first_sentence": "Nobody who was there thought this was a moment, like we'd thought nothing of it",
+      "word_count": 66,
+      "wpm": 237.1,
+      "rank": 18
+    },
+    {
+      "start": 6347.35,
+      "end": 6363.05,
+      "duration": 15.7,
+      "text": "Did you teach him how to do that? No, no, no. He worked with a type of no coach in Albuquerque and he just really worked on that one technique specifically when he went up to heavyweight because the guys would be, first of all, less agile and mobile and also it was the kind of technique where you could stop a guy with one shot.",
+      "words": [
+        {
+          "word": " Did",
+          "start": 6347.35,
+          "end": 6347.39
+        },
+        {
+          "word": " you",
+          "start": 6347.39,
+          "end": 6347.51
+        },
+        {
+          "word": " teach",
+          "start": 6347.51,
+          "end": 6347.75
+        },
+        {
+          "word": " him",
+          "start": 6347.75,
+          "end": 6347.87
+        },
+        {
+          "word": " how",
+          "start": 6347.87,
+          "end": 6347.95
+        },
+        {
+          "word": " to",
+          "start": 6347.95,
+          "end": 6348.03
+        },
+        {
+          "word": " do",
+          "start": 6348.03,
+          "end": 6348.13
+        },
+        {
+          "word": " that?",
+          "start": 6348.13,
+          "end": 6348.25
+        },
+        {
+          "word": " No,",
+          "start": 6348.27,
+          "end": 6348.53
+        },
+        {
+          "word": " no,",
+          "start": 6348.69,
+          "end": 6348.91
+        },
+        {
+          "word": " no.",
+          "start": 6348.91,
+          "end": 6349.07
+        },
+        {
+          "word": " He",
+          "start": 6349.07,
+          "end": 6349.31
+        },
+        {
+          "word": " worked",
+          "start": 6349.31,
+          "end": 6349.51
+        },
+        {
+          "word": " with",
+          "start": 6349.51,
+          "end": 6349.71
+        },
+        {
+          "word": " a",
+          "start": 6349.71,
+          "end": 6349.79
+        },
+        {
+          "word": " type",
+          "start": 6349.79,
+          "end": 6349.93
+        },
+        {
+          "word": " of",
+          "start": 6349.93,
+          "end": 6350.05
+        },
+        {
+          "word": " no",
+          "start": 6350.05,
+          "end": 6350.17
+        },
+        {
+          "word": " coach",
+          "start": 6350.17,
+          "end": 6350.41
+        },
+        {
+          "word": " in",
+          "start": 6350.41,
+          "end": 6350.59
+        },
+        {
+          "word": " Albuquerque",
+          "start": 6350.59,
+          "end": 6351.09
+        },
+        {
+          "word": " and",
+          "start": 6351.09,
+          "end": 6352.05
+        },
+        {
+          "word": " he",
+          "start": 6352.05,
+          "end": 6352.69
+        },
+        {
+          "word": " just",
+          "start": 6352.69,
+          "end": 6352.85
+        },
+        {
+          "word": " really",
+          "start": 6352.85,
+          "end": 6353.17
+        },
+        {
+          "word": " worked",
+          "start": 6353.17,
+          "end": 6353.41
+        },
+        {
+          "word": " on",
+          "start": 6353.41,
+          "end": 6353.59
+        },
+        {
+          "word": " that",
+          "start": 6353.59,
+          "end": 6353.73
+        },
+        {
+          "word": " one",
+          "start": 6353.73,
+          "end": 6353.97
+        },
+        {
+          "word": " technique",
+          "start": 6353.97,
+          "end": 6354.35
+        },
+        {
+          "word": " specifically",
+          "start": 6354.35,
+          "end": 6355.01
+        },
+        {
+          "word": " when",
+          "start": 6355.01,
+          "end": 6355.35
+        },
+        {
+          "word": " he",
+          "start": 6355.35,
+          "end": 6355.45
+        },
+        {
+          "word": " went",
+          "start": 6355.45,
+          "end": 6355.59
+        },
+        {
+          "word": " up",
+          "start": 6355.59,
+          "end": 6355.75
+        },
+        {
+          "word": " to",
+          "start": 6355.75,
+          "end": 6355.95
+        },
+        {
+          "word": " heavyweight",
+          "start": 6355.95,
+          "end": 6356.45
+        },
+        {
+          "word": " because",
+          "start": 6356.45,
+          "end": 6356.93
+        },
+        {
+          "word": " the",
+          "start": 6356.93,
+          "end": 6357.13
+        },
+        {
+          "word": " guys",
+          "start": 6357.13,
+          "end": 6357.33
+        },
+        {
+          "word": " would",
+          "start": 6357.33,
+          "end": 6357.47
+        },
+        {
+          "word": " be,",
+          "start": 6357.47,
+          "end": 6357.61
+        },
+        {
+          "word": " first",
+          "start": 6357.61,
+          "end": 6357.81
+        },
+        {
+          "word": " of",
+          "start": 6357.81,
+          "end": 6357.93
+        },
+        {
+          "word": " all,",
+          "start": 6357.93,
+          "end": 6358.05
+        },
+        {
+          "word": " less",
+          "start": 6358.25,
+          "end": 6358.37
+        },
+        {
+          "word": " agile",
+          "start": 6358.37,
+          "end": 6358.83
+        },
+        {
+          "word": " and",
+          "start": 6358.83,
+          "end": 6359.03
+        },
+        {
+          "word": " mobile",
+          "start": 6359.03,
+          "end": 6359.29
+        },
+        {
+          "word": " and",
+          "start": 6359.29,
+          "end": 6359.81
+        },
+        {
+          "word": " also",
+          "start": 6359.81,
+          "end": 6360.21
+        },
+        {
+          "word": " it",
+          "start": 6360.21,
+          "end": 6360.49
+        },
+        {
+          "word": " was",
+          "start": 6360.49,
+          "end": 6360.61
+        },
+        {
+          "word": " the",
+          "start": 6360.61,
+          "end": 6360.75
+        },
+        {
+          "word": " kind",
+          "start": 6360.75,
+          "end": 6360.91
+        },
+        {
+          "word": " of",
+          "start": 6360.91,
+          "end": 6361.07
+        },
+        {
+          "word": " technique",
+          "start": 6361.07,
+          "end": 6361.33
+        },
+        {
+          "word": " where",
+          "start": 6361.33,
+          "end": 6361.57
+        },
+        {
+          "word": " you",
+          "start": 6361.57,
+          "end": 6361.63
+        },
+        {
+          "word": " could",
+          "start": 6361.63,
+          "end": 6361.75
+        },
+        {
+          "word": " stop",
+          "start": 6361.75,
+          "end": 6362.09
+        },
+        {
+          "word": " a",
+          "start": 6362.09,
+          "end": 6362.27
+        },
+        {
+          "word": " guy",
+          "start": 6362.27,
+          "end": 6362.39
+        },
+        {
+          "word": " with",
+          "start": 6362.39,
+          "end": 6362.55
+        },
+        {
+          "word": " one",
+          "start": 6362.55,
+          "end": 6362.73
+        },
+        {
+          "word": " shot.",
+          "start": 6362.73,
+          "end": 6363.05
+        }
+      ],
+      "sentence_count": 3,
+      "starts_with_hook": true,
+      "id": 606,
+      "hook_score": 60,
+      "energy_score": 80,
+      "self_containment_score": 100,
+      "quotability_score": 40.0,
+      "sentiment_score": 40,
+      "question_density_score": 33.3,
+      "composite_score": 72.0,
+      "first_sentence": "Did you teach him how to do that? No, no, no",
+      "word_count": 66,
+      "wpm": 252.2,
+      "rank": 19
+    },
+    {
+      "start": 7226.21,
+      "end": 7242.57,
+      "duration": 16.36,
+      "text": "Well, no one understood Jiu Jitsu until hoist came around, you know, other than the person And he was a dad, wasn't it? His dad that introduced it to the family? His dad and his uncle. So it was Carlos Gracie and Ilio Gracie who are the real founders of Brazilian Jiu Jitsu and then Carlson Gracie.",
+      "words": [
+        {
+          "word": " Well,",
+          "start": 7226.21,
+          "end": 7226.37
+        },
+        {
+          "word": " no",
+          "start": 7226.39,
+          "end": 7226.61
+        },
+        {
+          "word": " one",
+          "start": 7226.61,
+          "end": 7226.75
+        },
+        {
+          "word": " understood",
+          "start": 7226.75,
+          "end": 7227.23
+        },
+        {
+          "word": " Jiu",
+          "start": 7227.23,
+          "end": 7227.51
+        },
+        {
+          "word": " Jitsu",
+          "start": 7227.51,
+          "end": 7227.77
+        },
+        {
+          "word": " until",
+          "start": 7227.77,
+          "end": 7228.11
+        },
+        {
+          "word": " hoist",
+          "start": 7228.11,
+          "end": 7228.43
+        },
+        {
+          "word": " came",
+          "start": 7228.43,
+          "end": 7228.59
+        },
+        {
+          "word": " around,",
+          "start": 7228.59,
+          "end": 7228.91
+        },
+        {
+          "word": " you",
+          "start": 7229.29,
+          "end": 7229.39
+        },
+        {
+          "word": " know,",
+          "start": 7229.39,
+          "end": 7229.53
+        },
+        {
+          "word": " other",
+          "start": 7229.63,
+          "end": 7229.73
+        },
+        {
+          "word": " than",
+          "start": 7229.73,
+          "end": 7229.73
+        },
+        {
+          "word": " the",
+          "start": 7229.73,
+          "end": 7229.73
+        },
+        {
+          "word": " person",
+          "start": 7229.73,
+          "end": 7229.73
+        },
+        {
+          "word": " And",
+          "start": 7229.73,
+          "end": 7229.77
+        },
+        {
+          "word": " he",
+          "start": 7229.77,
+          "end": 7229.89
+        },
+        {
+          "word": " was",
+          "start": 7229.89,
+          "end": 7230.01
+        },
+        {
+          "word": " a",
+          "start": 7230.01,
+          "end": 7230.11
+        },
+        {
+          "word": " dad,",
+          "start": 7230.11,
+          "end": 7230.43
+        },
+        {
+          "word": " wasn't",
+          "start": 7230.63,
+          "end": 7230.85
+        },
+        {
+          "word": " it?",
+          "start": 7230.85,
+          "end": 7230.97
+        },
+        {
+          "word": " His",
+          "start": 7231.07,
+          "end": 7231.17
+        },
+        {
+          "word": " dad",
+          "start": 7231.17,
+          "end": 7231.39
+        },
+        {
+          "word": " that",
+          "start": 7231.39,
+          "end": 7231.57
+        },
+        {
+          "word": " introduced",
+          "start": 7231.57,
+          "end": 7231.85
+        },
+        {
+          "word": " it",
+          "start": 7231.85,
+          "end": 7232.13
+        },
+        {
+          "word": " to",
+          "start": 7232.13,
+          "end": 7232.23
+        },
+        {
+          "word": " the",
+          "start": 7232.23,
+          "end": 7232.31
+        },
+        {
+          "word": " family?",
+          "start": 7232.31,
+          "end": 7232.69
+        },
+        {
+          "word": " His",
+          "start": 7232.81,
+          "end": 7233.01
+        },
+        {
+          "word": " dad",
+          "start": 7233.01,
+          "end": 7233.45
+        },
+        {
+          "word": " and",
+          "start": 7233.45,
+          "end": 7233.87
+        },
+        {
+          "word": " his",
+          "start": 7233.87,
+          "end": 7234.37
+        },
+        {
+          "word": " uncle.",
+          "start": 7234.37,
+          "end": 7235.17
+        },
+        {
+          "word": " So",
+          "start": 7235.17,
+          "end": 7235.55
+        },
+        {
+          "word": " it",
+          "start": 7235.55,
+          "end": 7235.87
+        },
+        {
+          "word": " was",
+          "start": 7235.87,
+          "end": 7235.89
+        },
+        {
+          "word": " Carlos",
+          "start": 7235.89,
+          "end": 7236.69
+        },
+        {
+          "word": " Gracie",
+          "start": 7236.69,
+          "end": 7237.31
+        },
+        {
+          "word": " and",
+          "start": 7237.31,
+          "end": 7237.57
+        },
+        {
+          "word": " Ilio",
+          "start": 7237.57,
+          "end": 7237.93
+        },
+        {
+          "word": " Gracie",
+          "start": 7237.93,
+          "end": 7238.47
+        },
+        {
+          "word": " who",
+          "start": 7238.47,
+          "end": 7238.67
+        },
+        {
+          "word": " are",
+          "start": 7238.67,
+          "end": 7238.73
+        },
+        {
+          "word": " the",
+          "start": 7238.73,
+          "end": 7238.83
+        },
+        {
+          "word": " real",
+          "start": 7238.83,
+          "end": 7239.01
+        },
+        {
+          "word": " founders",
+          "start": 7239.01,
+          "end": 7239.59
+        },
+        {
+          "word": " of",
+          "start": 7239.59,
+          "end": 7240.21
+        },
+        {
+          "word": " Brazilian",
+          "start": 7240.21,
+          "end": 7240.67
+        },
+        {
+          "word": " Jiu",
+          "start": 7240.67,
+          "end": 7241.03
+        },
+        {
+          "word": " Jitsu",
+          "start": 7241.03,
+          "end": 7241.21
+        },
+        {
+          "word": " and",
+          "start": 7241.21,
+          "end": 7241.45
+        },
+        {
+          "word": " then",
+          "start": 7241.45,
+          "end": 7241.53
+        },
+        {
+          "word": " Carlson",
+          "start": 7241.53,
+          "end": 7242.07
+        },
+        {
+          "word": " Gracie.",
+          "start": 7242.07,
+          "end": 7242.57
+        }
+      ],
+      "sentence_count": 4,
+      "starts_with_hook": true,
+      "id": 736,
+      "hook_score": 50,
+      "energy_score": 80,
+      "self_containment_score": 100,
+      "quotability_score": 45.0,
+      "sentiment_score": 40,
+      "question_density_score": 50.0,
+      "composite_score": 71.9,
+      "first_sentence": "Well, no one understood Jiu Jitsu until hoist came around, you know, other than the person And he wa",
+      "word_count": 57,
+      "wpm": 209.0,
+      "rank": 20
+    }
+  ]
+}

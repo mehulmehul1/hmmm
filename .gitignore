@@ -1,0 +1,48 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+dist/
+
+# Remotion
+shorts_remotion/.remotion/
+
+# Large video files (download separately)
+shorts_pipeline/full_video.mp4
+shorts_pipeline/clips/*.mp4
+shorts_pipeline/final/*.mp4
+shorts_pipeline/output/**/*.mp4
+shorts_pipeline/output/**/*_frames/
+shorts_remotion/public/clips/*.mp4
+
+# Transcript cache (large)
+shorts_pipeline/clips/*_transcript.json
+
+# Model cache
+.cache/
+models/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Analysis temp files
+shorts_pipeline/analysis/frames/*.jpg
+shorts_pipeline/analysis/temp_clip_*.mp4
+
+# Old/deprecated files
+shorts_pipeline/render_ffmpeg.py
+shorts_pipeline/add_subtitles.py
+
+07_vision_future_shortTEMP_MPY_wvf_snd.mp4
+=0.22.0
+input_video*

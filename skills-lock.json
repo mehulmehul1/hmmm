@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "watch-youtube": {
+      "source": "mikeygonz/skills",
+      "sourceType": "github",
+      "computedHash": "b5c94f6e3c94706b2c7b310a6b72bce8d02d0ea301ab300efb8e89a93730a5e0"
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "id": "03-rogan-emotional",
+  "duration": 10.01,
+  "videoFile": "clips/03_rogan_emotional_vertical.mp4",
+  "segments": [
+    {
+      "start": -1.2,
+      "end": 0.98,
+      "text": " Like, who allowed that to happen?",
+      "words": [
+        {
+          "word": " that",
+          "start": 0.18,
+          "end": 0.5
+        },
+        {
+          "word": " to",
+          "start": 0.5,
+          "end": 0.68
+        },
+        {
+          "word": " happen?",
+          "start": 0.68,
+          "end": 0.98
+        }
+      ]
+    },
+    {
+      "start": 1.4,
+      "end": 2.72,
+      "text": " Who didn't counsel this young guy?",
+      "words": [
+        {
+          "word": " Who",
+          "start": 1.4,
+          "end": 1.5
+        },
+        {
+          "word": " didn't",
+          "start": 1.5,
+          "end": 1.66
+        },
+        {
+          "word": " counsel",
+          "start": 1.66,
+          "end": 2.04
+        },
+        {
+          "word": " this",
+          "start": 2.04,
+          "end": 2.26
+        },
+        {
+          "word": " young",
+          "start": 2.26,
+          "end": 2.42
+        },
+        {
+          "word": " guy?",
+          "start": 2.42,
+          "end": 2.72
+        }
+      ]
+    },
+    {
+      "start": 2.9,
+      "end": 4.0,
+      "text": " Who didn't give him a hug?",
+      "words": [
+        {
+          "word": " Who",
+          "start": 2.9,
+          "end": 3.14
+        },
+        {
+          "word": " didn't",
+          "start": 3.14,
+          "end": 3.32
+        },
+        {
+          "word": " give",
+          "start": 3.32,
+          "end": 3.48
+        },
+        {
+          "word": " him",
+          "start": 3.48,
+          "end": 3.64
+        },
+        {
+          "word": " a",
+          "start": 3.64,
+          "end": 3.74
+        },
+        {
+          "word": " hug?",
+          "start": 3.74,
+          "end": 4.0
+        }
+      ]
+    },
+    {
+      "start": 4.38,
+      "end": 6.36,
+      "text": " Who didn't tell him about diet and exercise",
+      "words": [
+        {
+          "word": " Who",
+          "start": 4.38,
+          "end": 4.46
+        },
+        {
+          "word": " didn't",
+          "start": 4.46,
+          "end": 4.76
+        },
+        {
+          "word": " tell",
+          "start": 4.76,
+          "end": 5.06
+        },
+        {
+          "word": " him",
+          "start": 5.06,
+          "end": 5.18
+        },
+        {
+          "word": " about",
+          "start": 5.18,
+          "end": 5.42
+        },
+        {
+          "word": " diet",
+          "start": 5.42,
+          "end": 5.82
+        },
+        {
+          "word": " and",
+          "start": 5.82,
+          "end": 5.96
+        },
+        {
+          "word": " exercise",
+          "start": 5.96,
+          "end": 6.36
+        }
+      ]
+    },
+    {
+      "start": 6.36,
+      "end": 9.52,
+      "text": " and changing your surroundings and your lifestyle",
+      "words": [
+        {
+          "word": " and",
+          "start": 6.36,
+          "end": 6.84
+        },
+        {
+          "word": " changing",
+          "start": 6.84,
+          "end": 7.58
+        },
+        {
+          "word": " your",
+          "start": 7.58,
+          "end": 7.92
+        },
+        {
+          "word": " surroundings",
+          "start": 7.92,
+          "end": 8.54
+        },
+        {
+          "word": " and",
+          "start": 8.54,
+          "end": 8.92
+        },
+        {
+          "word": " your",
+          "start": 8.92,
+          "end": 9.0
+        },
+        {
+          "word": " lifestyle",
+          "start": 9.0,
+          "end": 9.52
+        }
+      ]
+    },
+    {
+      "start": 9.52,
+      "end": 10.68,
+      "text": " and just do something?",
+      "words": [
+        {
+          "word": " and",
+          "start": 9.52,
+          "end": 9.92
+        }
+      ]
+    }
+  ],
+  "hook": "Who Didn't Give Him A Hug?",
+  "quote": null
+}

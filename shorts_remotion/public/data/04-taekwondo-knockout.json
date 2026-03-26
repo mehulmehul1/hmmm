@@ -1,0 +1,417 @@
+{
+  "id": "04-taekwondo-knockout",
+  "duration": 20.02,
+  "videoFile": "clips/04_taekwondo_knockout_vertical.mp4",
+  "segments": [
+    {
+      "start": -0.41,
+      "end": 0.97,
+      "text": " And what about in Taekwondo?",
+      "words": [
+        {
+          "word": " Taekwondo?",
+          "start": 0.13,
+          "end": 0.97
+        }
+      ]
+    },
+    {
+      "start": 1.37,
+      "end": 4.67,
+      "text": " Like, you told the story once about how you really clocked a guy.",
+      "words": [
+        {
+          "word": " Like,",
+          "start": 1.37,
+          "end": 1.45
+        },
+        {
+          "word": " you",
+          "start": 1.99,
+          "end": 2.19
+        },
+        {
+          "word": " told",
+          "start": 2.19,
+          "end": 2.59
+        },
+        {
+          "word": " the",
+          "start": 2.59,
+          "end": 2.75
+        },
+        {
+          "word": " story",
+          "start": 2.75,
+          "end": 3.01
+        },
+        {
+          "word": " once",
+          "start": 3.01,
+          "end": 3.25
+        },
+        {
+          "word": " about",
+          "start": 3.25,
+          "end": 3.49
+        },
+        {
+          "word": " how",
+          "start": 3.49,
+          "end": 3.65
+        },
+        {
+          "word": " you",
+          "start": 3.65,
+          "end": 3.77
+        },
+        {
+          "word": " really",
+          "start": 3.77,
+          "end": 4.03
+        },
+        {
+          "word": " clocked",
+          "start": 4.03,
+          "end": 4.47
+        },
+        {
+          "word": " a",
+          "start": 4.47,
+          "end": 4.49
+        },
+        {
+          "word": " guy.",
+          "start": 4.49,
+          "end": 4.67
+        }
+      ]
+    },
+    {
+      "start": 4.67,
+      "end": 5.83,
+      "text": " I think it was a real kick or something.",
+      "words": [
+        {
+          "word": " I",
+          "start": 4.67,
+          "end": 4.81
+        },
+        {
+          "word": " think",
+          "start": 4.81,
+          "end": 4.87
+        },
+        {
+          "word": " it",
+          "start": 4.87,
+          "end": 4.95
+        },
+        {
+          "word": " was",
+          "start": 4.95,
+          "end": 5.05
+        },
+        {
+          "word": " a",
+          "start": 5.05,
+          "end": 5.15
+        },
+        {
+          "word": " real",
+          "start": 5.15,
+          "end": 5.33
+        },
+        {
+          "word": " kick",
+          "start": 5.33,
+          "end": 5.53
+        },
+        {
+          "word": " or",
+          "start": 5.53,
+          "end": 5.73
+        },
+        {
+          "word": " something.",
+          "start": 5.73,
+          "end": 5.83
+        }
+      ]
+    },
+    {
+      "start": 6.11,
+      "end": 6.13,
+      "text": " Yeah.",
+      "words": [
+        {
+          "word": " Yeah.",
+          "start": 6.11,
+          "end": 6.13
+        }
+      ]
+    },
+    {
+      "start": 6.51,
+      "end": 7.59,
+      "text": " And that freaked you out.",
+      "words": [
+        {
+          "word": " And",
+          "start": 6.51,
+          "end": 6.65
+        },
+        {
+          "word": " that",
+          "start": 6.65,
+          "end": 6.77
+        },
+        {
+          "word": " freaked",
+          "start": 6.77,
+          "end": 7.17
+        },
+        {
+          "word": " you",
+          "start": 7.17,
+          "end": 7.45
+        },
+        {
+          "word": " out.",
+          "start": 7.45,
+          "end": 7.59
+        }
+      ]
+    },
+    {
+      "start": 7.63,
+      "end": 12.09,
+      "text": " That changed my whole outlook on fighting because I realized that could happen to me.",
+      "words": [
+        {
+          "word": " That",
+          "start": 7.63,
+          "end": 7.79
+        },
+        {
+          "word": " changed",
+          "start": 7.79,
+          "end": 7.95
+        },
+        {
+          "word": " my",
+          "start": 7.95,
+          "end": 8.31
+        },
+        {
+          "word": " whole",
+          "start": 8.31,
+          "end": 8.81
+        },
+        {
+          "word": " outlook",
+          "start": 8.81,
+          "end": 9.59
+        },
+        {
+          "word": " on",
+          "start": 9.59,
+          "end": 9.83
+        },
+        {
+          "word": " fighting",
+          "start": 9.83,
+          "end": 10.17
+        },
+        {
+          "word": " because",
+          "start": 10.17,
+          "end": 10.93
+        },
+        {
+          "word": " I",
+          "start": 10.93,
+          "end": 11.09
+        },
+        {
+          "word": " realized",
+          "start": 11.09,
+          "end": 11.27
+        },
+        {
+          "word": " that",
+          "start": 11.27,
+          "end": 11.49
+        },
+        {
+          "word": " could",
+          "start": 11.49,
+          "end": 11.61
+        },
+        {
+          "word": " happen",
+          "start": 11.61,
+          "end": 11.83
+        },
+        {
+          "word": " to",
+          "start": 11.83,
+          "end": 11.91
+        },
+        {
+          "word": " me.",
+          "start": 11.91,
+          "end": 12.09
+        }
+      ]
+    },
+    {
+      "start": 12.55,
+      "end": 16.93,
+      "text": " And I had knocked people out before, but I'd never knocked anybody out where they didn't",
+      "words": [
+        {
+          "word": " And",
+          "start": 12.55,
+          "end": 12.83
+        },
+        {
+          "word": " I",
+          "start": 12.83,
+          "end": 13.27
+        },
+        {
+          "word": " had",
+          "start": 13.27,
+          "end": 13.41
+        },
+        {
+          "word": " knocked",
+          "start": 13.41,
+          "end": 13.53
+        },
+        {
+          "word": " people",
+          "start": 13.53,
+          "end": 13.89
+        },
+        {
+          "word": " out",
+          "start": 13.89,
+          "end": 14.09
+        },
+        {
+          "word": " before,",
+          "start": 14.09,
+          "end": 14.39
+        },
+        {
+          "word": " but",
+          "start": 14.45,
+          "end": 14.53
+        },
+        {
+          "word": " I'd",
+          "start": 14.53,
+          "end": 14.69
+        },
+        {
+          "word": " never",
+          "start": 14.69,
+          "end": 14.99
+        },
+        {
+          "word": " knocked",
+          "start": 14.99,
+          "end": 15.71
+        },
+        {
+          "word": " anybody",
+          "start": 15.71,
+          "end": 16.03
+        },
+        {
+          "word": " out",
+          "start": 16.03,
+          "end": 16.33
+        },
+        {
+          "word": " where",
+          "start": 16.33,
+          "end": 16.49
+        },
+        {
+          "word": " they",
+          "start": 16.49,
+          "end": 16.63
+        },
+        {
+          "word": " didn't",
+          "start": 16.63,
+          "end": 16.93
+        }
+      ]
+    },
+    {
+      "start": 16.93,
+      "end": 17.35,
+      "text": " get up.",
+      "words": [
+        {
+          "word": " get",
+          "start": 16.93,
+          "end": 17.05
+        },
+        {
+          "word": " up.",
+          "start": 17.05,
+          "end": 17.35
+        }
+      ]
+    },
+    {
+      "start": 17.85,
+      "end": 23.09,
+      "text": " Like, usually they get up and they're wobbly and they get sat down and the medics take",
+      "words": [
+        {
+          "word": " Like,",
+          "start": 17.85,
+          "end": 18.07
+        },
+        {
+          "word": " usually",
+          "start": 18.31,
+          "end": 18.65
+        },
+        {
+          "word": " they",
+          "start": 18.65,
+          "end": 18.85
+        },
+        {
+          "word": " get",
+          "start": 18.85,
+          "end": 19.03
+        },
+        {
+          "word": " up",
+          "start": 19.03,
+          "end": 19.25
+        },
+        {
+          "word": " and",
+          "start": 19.25,
+          "end": 19.41
+        },
+        {
+          "word": " they're",
+          "start": 19.41,
+          "end": 19.59
+        }
+      ]
+    }
+  ],
+  "hook": "The Knockout That Changed Everything",
+  "quote": null
+}

@@ -1,0 +1,381 @@
+{
+  "id": "s04-semantic",
+  "duration": 22.4,
+  "videoFile": "clips/s04-semantic.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.82,
+      "text": " Well, the bottom line is that if you cannot trust a man to govern himself,",
+      "words": [
+        {
+          "word": " Well,",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "word": " the",
+          "start": 0.0,
+          "end": 0.28
+        },
+        {
+          "word": " bottom",
+          "start": 0.28,
+          "end": 1.08
+        },
+        {
+          "word": " line",
+          "start": 1.08,
+          "end": 1.28
+        },
+        {
+          "word": " is",
+          "start": 1.28,
+          "end": 1.46
+        },
+        {
+          "word": " that",
+          "start": 1.46,
+          "end": 1.64
+        },
+        {
+          "word": " if",
+          "start": 1.64,
+          "end": 1.8
+        },
+        {
+          "word": " you",
+          "start": 1.8,
+          "end": 1.94
+        },
+        {
+          "word": " cannot",
+          "start": 1.94,
+          "end": 2.26
+        },
+        {
+          "word": " trust",
+          "start": 2.26,
+          "end": 2.58
+        },
+        {
+          "word": " a",
+          "start": 2.58,
+          "end": 2.78
+        },
+        {
+          "word": " man",
+          "start": 2.78,
+          "end": 2.98
+        },
+        {
+          "word": " to",
+          "start": 2.98,
+          "end": 3.18
+        },
+        {
+          "word": " govern",
+          "start": 3.18,
+          "end": 3.4
+        },
+        {
+          "word": " himself,",
+          "start": 3.4,
+          "end": 3.82
+        }
+      ]
+    },
+    {
+      "start": 4.02,
+      "end": 5.84,
+      "text": " how can you trust him to govern for others?",
+      "words": [
+        {
+          "word": " how",
+          "start": 4.02,
+          "end": 4.12
+        },
+        {
+          "word": " can",
+          "start": 4.12,
+          "end": 4.28
+        },
+        {
+          "word": " you",
+          "start": 4.28,
+          "end": 4.36
+        },
+        {
+          "word": " trust",
+          "start": 4.36,
+          "end": 4.62
+        },
+        {
+          "word": " him",
+          "start": 4.62,
+          "end": 4.82
+        },
+        {
+          "word": " to",
+          "start": 4.82,
+          "end": 4.92
+        },
+        {
+          "word": " govern",
+          "start": 4.92,
+          "end": 5.16
+        },
+        {
+          "word": " for",
+          "start": 5.16,
+          "end": 5.48
+        },
+        {
+          "word": " others?",
+          "start": 5.48,
+          "end": 5.84
+        }
+      ]
+    },
+    {
+      "start": 6.44,
+      "end": 12.68,
+      "text": " Like if you think that human nature is so flawed that people cannot make decisions for themselves,",
+      "words": [
+        {
+          "word": " Like",
+          "start": 6.44,
+          "end": 6.52
+        },
+        {
+          "word": " if",
+          "start": 6.52,
+          "end": 6.78
+        },
+        {
+          "word": " you",
+          "start": 6.78,
+          "end": 7.24
+        },
+        {
+          "word": " think",
+          "start": 7.24,
+          "end": 7.46
+        },
+        {
+          "word": " that",
+          "start": 7.46,
+          "end": 8.44
+        },
+        {
+          "word": " human",
+          "start": 8.44,
+          "end": 9.32
+        },
+        {
+          "word": " nature",
+          "start": 9.32,
+          "end": 9.68
+        },
+        {
+          "word": " is",
+          "start": 9.68,
+          "end": 9.86
+        },
+        {
+          "word": " so",
+          "start": 9.86,
+          "end": 10.04
+        },
+        {
+          "word": " flawed",
+          "start": 10.04,
+          "end": 10.44
+        },
+        {
+          "word": " that",
+          "start": 10.44,
+          "end": 10.68
+        },
+        {
+          "word": " people",
+          "start": 10.68,
+          "end": 10.98
+        },
+        {
+          "word": " cannot",
+          "start": 10.98,
+          "end": 11.36
+        },
+        {
+          "word": " make",
+          "start": 11.36,
+          "end": 11.6
+        },
+        {
+          "word": " decisions",
+          "start": 11.6,
+          "end": 12.02
+        },
+        {
+          "word": " for",
+          "start": 12.02,
+          "end": 12.28
+        },
+        {
+          "word": " themselves,",
+          "start": 12.28,
+          "end": 12.68
+        }
+      ]
+    },
+    {
+      "start": 13.22,
+      "end": 17.56,
+      "text": " then how could you possibly trust human nature to make decisions for other people",
+      "words": [
+        {
+          "word": " then",
+          "start": 13.22,
+          "end": 13.66
+        },
+        {
+          "word": " how",
+          "start": 13.66,
+          "end": 13.86
+        },
+        {
+          "word": " could",
+          "start": 13.86,
+          "end": 14.0
+        },
+        {
+          "word": " you",
+          "start": 14.0,
+          "end": 14.12
+        },
+        {
+          "word": " possibly",
+          "start": 14.12,
+          "end": 14.62
+        },
+        {
+          "word": " trust",
+          "start": 14.62,
+          "end": 15.06
+        },
+        {
+          "word": " human",
+          "start": 15.06,
+          "end": 15.34
+        },
+        {
+          "word": " nature",
+          "start": 15.34,
+          "end": 15.6
+        },
+        {
+          "word": " to",
+          "start": 15.6,
+          "end": 15.76
+        },
+        {
+          "word": " make",
+          "start": 15.76,
+          "end": 15.9
+        },
+        {
+          "word": " decisions",
+          "start": 15.9,
+          "end": 16.34
+        },
+        {
+          "word": " for",
+          "start": 16.34,
+          "end": 16.78
+        },
+        {
+          "word": " other",
+          "start": 16.78,
+          "end": 17.16
+        },
+        {
+          "word": " people",
+          "start": 17.16,
+          "end": 17.56
+        }
+      ]
+    },
+    {
+      "start": 17.56,
+      "end": 19.56,
+      "text": " to impose decisions on their lives?",
+      "words": [
+        {
+          "word": " to",
+          "start": 17.56,
+          "end": 17.8
+        },
+        {
+          "word": " impose",
+          "start": 17.8,
+          "end": 18.1
+        },
+        {
+          "word": " decisions",
+          "start": 18.1,
+          "end": 18.66
+        },
+        {
+          "word": " on",
+          "start": 18.66,
+          "end": 19.0
+        },
+        {
+          "word": " their",
+          "start": 19.0,
+          "end": 19.18
+        },
+        {
+          "word": " lives?",
+          "start": 19.18,
+          "end": 19.56
+        }
+      ]
+    },
+    {
+      "start": 20.6,
+      "end": 22.4,
+      "text": " And who watches the Watchmen?",
+      "words": [
+        {
+          "word": " And",
+          "start": 20.6,
+          "end": 21.04
+        },
+        {
+          "word": " who",
+          "start": 21.04,
+          "end": 21.48
+        },
+        {
+          "word": " watches",
+          "start": 21.48,
+          "end": 21.8
+        },
+        {
+          "word": " the",
+          "start": 21.8,
+          "end": 21.96
+        },
+        {
+          "word": " Watchmen?",
+          "start": 21.96,
+          "end": 22.4
+        }
+      ]
+    }
+  ],
+  "hook": "Trust A Man To Govern Himself",
+  "quote": "How can you trust him to govern for others?"
+}

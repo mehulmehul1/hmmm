@@ -1,0 +1,282 @@
+{
+  "id": "s03-semantic",
+  "duration": 11.78,
+  "videoFile": "clips/s03-semantic.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.86,
+      "text": " I'm like, what are you doing, man?",
+      "words": [
+        {
+          "word": " I'm",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "word": " like,",
+          "start": 0.12,
+          "end": 0.18
+        },
+        {
+          "word": " what",
+          "start": 0.2,
+          "end": 0.32
+        },
+        {
+          "word": " are",
+          "start": 0.32,
+          "end": 0.4
+        },
+        {
+          "word": " you",
+          "start": 0.4,
+          "end": 0.4
+        },
+        {
+          "word": " doing,",
+          "start": 0.4,
+          "end": 0.68
+        },
+        {
+          "word": " man?",
+          "start": 0.68,
+          "end": 0.86
+        }
+      ]
+    },
+    {
+      "start": 1.1,
+      "end": 5.86,
+      "text": " So if you were starting from scratch and you wanted to be a MMA, would you do like, you",
+      "words": [
+        {
+          "word": " So",
+          "start": 1.1,
+          "end": 1.24
+        },
+        {
+          "word": " if",
+          "start": 1.24,
+          "end": 1.34
+        },
+        {
+          "word": " you",
+          "start": 1.34,
+          "end": 1.4
+        },
+        {
+          "word": " were",
+          "start": 1.4,
+          "end": 1.5
+        },
+        {
+          "word": " starting",
+          "start": 1.5,
+          "end": 1.78
+        },
+        {
+          "word": " from",
+          "start": 1.78,
+          "end": 1.98
+        },
+        {
+          "word": " scratch",
+          "start": 1.98,
+          "end": 2.24
+        },
+        {
+          "word": " and",
+          "start": 2.24,
+          "end": 2.76
+        },
+        {
+          "word": " you",
+          "start": 2.76,
+          "end": 2.92
+        },
+        {
+          "word": " wanted",
+          "start": 2.92,
+          "end": 3.08
+        },
+        {
+          "word": " to",
+          "start": 3.08,
+          "end": 3.26
+        },
+        {
+          "word": " be",
+          "start": 3.26,
+          "end": 3.4
+        },
+        {
+          "word": " a",
+          "start": 3.4,
+          "end": 3.66
+        },
+        {
+          "word": " MMA,",
+          "start": 3.66,
+          "end": 4.14
+        },
+        {
+          "word": " would",
+          "start": 4.48,
+          "end": 4.7
+        },
+        {
+          "word": " you",
+          "start": 4.7,
+          "end": 4.86
+        },
+        {
+          "word": " do",
+          "start": 4.86,
+          "end": 5.02
+        },
+        {
+          "word": " like,",
+          "start": 5.02,
+          "end": 5.3
+        },
+        {
+          "word": " you",
+          "start": 5.42,
+          "end": 5.86
+        }
+      ]
+    },
+    {
+      "start": 5.86,
+      "end": 11.26,
+      "text": " go to a Thailand and do a, do like a two months there and then go to Dagestan to learn",
+      "words": [
+        {
+          "word": " go",
+          "start": 5.86,
+          "end": 6.04
+        },
+        {
+          "word": " to",
+          "start": 6.04,
+          "end": 6.34
+        },
+        {
+          "word": " a",
+          "start": 6.34,
+          "end": 6.7
+        },
+        {
+          "word": " Thailand",
+          "start": 6.7,
+          "end": 7.58
+        },
+        {
+          "word": " and",
+          "start": 7.58,
+          "end": 7.86
+        },
+        {
+          "word": " do",
+          "start": 7.86,
+          "end": 8.02
+        },
+        {
+          "word": " a,",
+          "start": 8.02,
+          "end": 8.22
+        },
+        {
+          "word": " do",
+          "start": 8.22,
+          "end": 8.54
+        },
+        {
+          "word": " like",
+          "start": 8.54,
+          "end": 8.72
+        },
+        {
+          "word": " a",
+          "start": 8.72,
+          "end": 8.82
+        },
+        {
+          "word": " two",
+          "start": 8.82,
+          "end": 9.24
+        },
+        {
+          "word": " months",
+          "start": 9.24,
+          "end": 9.5
+        },
+        {
+          "word": " there",
+          "start": 9.5,
+          "end": 9.78
+        },
+        {
+          "word": " and",
+          "start": 9.78,
+          "end": 9.96
+        },
+        {
+          "word": " then",
+          "start": 9.96,
+          "end": 10.06
+        },
+        {
+          "word": " go",
+          "start": 10.06,
+          "end": 10.22
+        },
+        {
+          "word": " to",
+          "start": 10.22,
+          "end": 10.34
+        },
+        {
+          "word": " Dagestan",
+          "start": 10.34,
+          "end": 10.94
+        },
+        {
+          "word": " to",
+          "start": 10.94,
+          "end": 11.14
+        },
+        {
+          "word": " learn",
+          "start": 11.14,
+          "end": 11.26
+        }
+      ]
+    },
+    {
+      "start": 11.26,
+      "end": 11.78,
+      "text": " how to wrestle?",
+      "words": [
+        {
+          "word": " how",
+          "start": 11.26,
+          "end": 11.42
+        },
+        {
+          "word": " to",
+          "start": 11.42,
+          "end": 11.48
+        },
+        {
+          "word": " wrestle?",
+          "start": 11.48,
+          "end": 11.78
+        }
+      ]
+    }
+  ],
+  "hook": "Would You Still Do MMA?",
+  "quote": null
+}

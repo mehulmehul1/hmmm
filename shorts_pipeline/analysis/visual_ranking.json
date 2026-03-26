@@ -1,0 +1,52 @@
+[
+  {
+    "rank": 1,
+    "clip_index": 4,
+    "start": 3565.0,
+    "end": 3575.0,
+    "optimal_duration": 10,
+    "visual_score": 9,
+    "reasoning": "CLIP 4 shows Poilievre with the biggest genuine laugh of all clips — the mid frame captures him mid-laugh, mouth open, eyes crinkled. This is the kind of authentic reaction that stops scrollers. The text 'How can a rational person vote for that?' paired with a politician laughing on JRE is visually magnetic. The 10s duration is perfect — hook question + laugh reaction = complete loop. Rogan's serious face at end adds contrast. Text score (67.3) is lower but the visual energy crushes it.",
+    "hook_text": "Poilievre CACKLES on JRE: 'How can a rational person vote for that?'"
+  },
+  {
+    "rank": 2,
+    "clip_index": 3,
+    "start": 3570.0,
+    "end": 3590.0,
+    "optimal_duration": 15,
+    "visual_score": 8,
+    "reasoning": "CLIP 3 captures Poilievre's laugh (mid frame) plus the full policy pitch with Rogan's endorsement. The laugh at ~3580s is the hook, then Poilievre settles into earnest delivery ('That's my mission... evolution not revolution'). Best 15s cut: start at the laugh, end at 'evolution not revolution' — drops the slow buildup but keeps the viral reaction + quotable closer. Visual match to text is excellent: animated politician matching passionate words. Rogan visibly nodding in end frame adds credibility.",
+    "hook_text": "Canadians do things through evolution, not revolution"
+  },
+  {
+    "rank": 3,
+    "clip_index": 2,
+    "start": 785.0,
+    "end": 795.0,
+    "optimal_duration": 10,
+    "visual_score": 8,
+    "reasoning": "CLIP 2 shows Rogan at peak intensity — gesturing in start, emotional/squinting in end frame. His body language matches the rapid-fire questioning perfectly ('Who didn't give him a hug? Who didn't tell him about diet and exercise?'). The JRE neon sign framing is iconic. High question density (80) creates natural visual rhythm. Already 10s which is ideal. Slight deduction: starts mid-sentence ('Like, who allowed...') which may confuse viewers without context. The emotional weight is visible on Rogan's face.",
+    "hook_text": "Who didn't give him a hug?"
+  },
+  {
+    "rank": 4,
+    "clip_index": 6,
+    "start": 6255.0,
+    "end": 6275.0,
+    "optimal_duration": 20,
+    "visual_score": 6,
+    "reasoning": "CLIP 6 frames show Rogan engaged but not escalating visually — steady contemplative expression across all three frames. The taekwondo knockout story is compelling textually ('that changed my whole outlook on fighting') but the visuals don't match the drama of the words. Rogan is recounting, not re-enacting. High WPM (213) suggests animated delivery but frames don't show it — possible timing mismatch in frame extraction. The story needs 20s to land properly but the visual hook is weaker than others.",
+    "hook_text": "The knockout that changed everything"
+  },
+  {
+    "rank": 5,
+    "clip_index": 1,
+    "start": 2050.0,
+    "end": 2080.0,
+    "optimal_duration": 15,
+    "visual_score": 5,
+    "reasoning": "CLIP 1 has the highest text score (74.6) but the visuals are the weakest. All three frames show Poilievre in the same neutral talking pose — no reaction beats, no laughter, no surprise. The Johnny Faterio story is a slow-burn nostalgia piece, not a visual moment. The 'oh really?' reaction beat should be Rogan, but frames show Poilievre throughout (likely wrong camera angle captured). Cut to 15s to tighten the idol reveal + training story, but this clip needs B-roll or reaction shots to work on Shorts.",
+    "hook_text": "Joe Rogan's idol was a buddy of Poilievre's"
+  }
+]
